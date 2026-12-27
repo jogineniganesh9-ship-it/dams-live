@@ -4,62 +4,122 @@
     "Pincha": {
       "search": "Pincha",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nPincha Project (Reservoir)\nLast Updated on : 27-12-2026 02:34:38 AM\nAndhra Pradesh\nPincha Project\nCurrent Level\n982.42 Feet\nCurrent Storage\n0.08 T.M.C\nInflow\n0 cusecs\nOutflow\n4 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n0.05\n0.06\n0.07\n0.08\n0.09\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 02:34:38 AM\nCurrent Level 982.42 feet\nCurrent Storage 0.08 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nPincha Project-left Canal 0 cusecs\nPincha Project-losses 3 cusecs\nPincha Project-spillway 0 cusecs\nPincha Project-inflow From Catchment 0 cusecs\nPincha Project-inflow_split 0 cusecs\nPincha Project-right Canal 1 cusecs\nPincha Project-drinking 0 cusecs\nTotal Outflow 4 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Gandikota": {
       "search": "Gandikota",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nGandikota Reservoir (Reservoir)\nLast Updated on : 27-12-2026 03:27:36 AM\nAndhra Pradesh\nGandikota Reservoir\nCurrent Level\n684.40 Feet\nCurrent Storage\n14.83 T.M.C\nInflow\n0 cusecs\nOutflow\n1390 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n12\n14\n16\n18\n20\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 03:27:36 AM\nCurrent Level 684.40 feet\nCurrent Storage 14.83 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nGandikota Reservoir-inflow_split 0 cusecs\nGandikota Reservoir-gnss Main Canal 0 cusecs\nGandikota Reservoir-evaporation Losses 80 cusecs\nGandikota Reservoir-inflow From Catchment 0 cusecs\nGandikota Reservoir-gkli 330 cusecs\nGandikota Reservoir-drinking 20 cusecs\nGandikota Reservoir-mylavaram Reservoir 0 cusecs\nGandikota Reservoir-gandikota Cbr 960 cusecs\nTotal Outflow 1,390 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Buggavanka": {
       "search": "Buggavanka",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nBuggavanka Reservoir (Reservoir)\nLast Updated on : 27-12-2026 12:31:37 AM\nAndhra Pradesh\nBuggavanka Reservoir\nCurrent Level\n575.00 Feet\nCurrent Storage\n0.07 T.M.C\nInflow\n0 cusecs\nOutflow\n3 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n0.05\n0.075\n0.1\n0.125\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 12:31:37 AM\nCurrent Level 575.00 feet\nCurrent Storage 0.07 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nBuggavanka Reservoir-losses 3 cusecs\nBuggavanka Reservoir-inflow_split 0 cusecs\nBuggavanka Reservoir-inflow From Catchment 0 cusecs\nBuggavanka Reservoir-left Canal 0 cusecs\nBuggavanka Reservoir-spillway 0 cusecs\nBuggavanka Reservoir-right Canal 0 cusecs\nTotal Outflow 3 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Veligallu": {
       "search": "Veligallu",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nVeligallu Reservoir (Reservoir)\nLast Updated on : 27-12-2026 01:48:24 AM\nAndhra Pradesh\nVeligallu Reservoir\nCurrent Level\n1357.90 Feet\nCurrent Storage\n2.44 T.M.C\nInflow\n0 cusecs\nOutflow\n20 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n2.25\n2.5\n2.75\n3\n3.25\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 01:48:24 AM\nCurrent Level 1357.90 feet\nCurrent Storage 2.44 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nTotal Outflow 20 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nChitravati Balancing Reservoir (Reservoir)\nLast Updated on : 27-12-2026 03:15:00 AM\nAndhra Pradesh\nChitravati Balancing Reservoir\nCurrent Level\n949.39 Feet\nCurrent Storage\n2.58 T.M.C\nInflow\n960 cusecs\nOutflow\n252 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n2\n3\n4\n5\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 03:15:00 AM\nCurrent Level 949.39 feet\nCurrent Storage 2.58 T.M.C\nInflows and Outflows\nTotal Inflow 960 cusecs\nChitravati Balancing Reservoir-inflow_split 960 cusecs\nChitravati Balancing Reservoir-drinking 50 cusecs\nChitravati Balancing Reservoir-inflow From Catchment 0 cusecs\nChitravati Balancing Reservoir-spillway 0 cusecs\nChitravati Balancing Reservoir-ucil 2 cusecs\nChitravati Balancing Reservoir-rmc 200 cusecs\nTotal Outflow 252 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Mylavaram": {
       "search": "Mylavaram",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nMylavaram(pennar) Reservoir (Reservoir)\nLast Updated on : 27-12-2026 12:30:10 AM\nAndhra Pradesh\nMylavaram(pennar) Reservoir\nCurrent Level\n633.76 Feet\nCurrent Storage\n1.94 T.M.C\nInflow\n0 cusecs\nOutflow\n224 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n0\n1\n2\n3\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 12:30:10 AM\nCurrent Level 633.76 feet\nCurrent Storage 1.94 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nMylavaram(pennar) Reservoir-inflow From Catchment 0 cusecs\nMylavaram(pennar) Reservoir-north Canal 35 cusecs\nMylavaram(pennar) Reservoir-rtpp 36 cusecs\nMylavaram(pennar) Reservoir-inflow_split 0 cusecs\nMylavaram(pennar) Reservoir-south Canal 70 cusecs\nMylavaram(pennar) Reservoir-drinking 28 cusecs\nMylavaram(pennar) Reservoir-spillway 0 cusecs\nMylavaram(pennar) Reservoir-evaporation Losses 55 cusecs\nTotal Outflow 224 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nBrahmamsagar Reservoir (Reservoir)\nLast Updated on : 27-12-2026 01:21:50 AM\nAndhra Pradesh\nBrahmamsagar Reservoir\nCurrent Level\n645.07 Feet\nCurrent Storage\n4.12 T.M.C\nInflow\n0 cusecs\nOutflow\n313 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n2\n4\n6\n8\n10\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 01:21:50 AM\nCurrent Level 645.07 feet\nCurrent Storage 4.12 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nBrahmamsagar Reservoir-inflow_split 0 cusecs\nBrahmamsagar Reservoir-drinking 24 cusecs\nBrahmamsagar Reservoir-right Canal 29 cusecs\nBrahmamsagar Reservoir-left Canal 260 cusecs\nBrahmamsagar Reservoir-inflow From Catchment 0 cusecs\nTotal Outflow 313 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Paidipalem": {
       "search": "Paidipalem",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nPaidipalem Balancing Reservoir (Reservoir)\nLast Updated on : 27-12-2026 01:53:21 AM\nAndhra Pradesh\nPaidipalem Balancing Reservoir\nCurrent Level\n876.77 Feet\nCurrent Storage\n2.72 T.M.C\nInflow\n330 cusecs\nOutflow\n220 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n2.5\n3\n3.5\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 01:53:21 AM\nCurrent Level 876.77 feet\nCurrent Storage 2.72 T.M.C\nInflows and Outflows\nTotal Inflow 330 cusecs\nPaidipalem Balancing Reservoir-mcs 0 cusecs\nPaidipalem Balancing Reservoir-inflow From Catchment 0 cusecs\nPaidipalem Balancing Reservoir-head Sluice 200 cusecs\nPaidipalem Balancing Reservoir-inflow_split 330 cusecs\nPaidipalem Balancing Reservoir-ls 20 cusecs\nTotal Outflow 220 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nVamikonda Sagar Reservoir (Reservoir)\nLast Updated on : 27-12-2026 01:37:31 AM\nAndhra Pradesh\nVamikonda Sagar Reservoir\nCurrent Level\n637.39 Feet\nCurrent Storage\n0.42 T.M.C\nInflow\n0 cusecs\nOutflow\n15 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n0.4\n0.5\n0.6\n0.7\n0.8\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 01:37:31 AM\nCurrent Level 637.39 feet\nCurrent Storage 0.42 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nVamikonda Sagar Reservoir-losses 5 cusecs\nVamikonda Sagar Reservoir-lmc 5 cusecs\nVamikonda Sagar Reservoir-inflow From Catchment 0 cusecs\nVamikonda Sagar Reservoir-inflow_split 0 cusecs\nVamikonda Sagar Reservoir-rmc 5 cusecs\nTotal Outflow 15 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nSarvaraja Sagar (Reservoir)\nLast Updated on : 27-12-2026 01:27:55 AM\nAndhra Pradesh\nSarvaraja Sagar\nCurrent Level\n623.36 Feet\nCurrent Storage\n0.28 T.M.C\nInflow\n0 cusecs\nOutflow\n5 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n0.2\n0.3\n0.4\n0.5\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 01:27:55 AM\nCurrent Level 623.36 feet\nCurrent Storage 0.28 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nSarvaraja Sagar-rmc 0 cusecs\nSarvaraja Sagar-inflow_split 0 cusecs\nSarvaraja Sagar-industries 0 cusecs\nSarvaraja Sagar-losses 5 cusecs\nSarvaraja Sagar-inflow From Catchment 0 cusecs\nSarvaraja Sagar-surplus_weir 0 cusecs\nSarvaraja Sagar-lmc 0 cusecs\nTotal Outflow 5 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "TGP SR-I": {
-      "search": "Subsidiary Reservoir -I",
+      "search": "Subsidiary",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nSubsidiary Reservoir -Ii (Reservoir)\nLast Updated on : 27-12-2026 03:43:24 AM\nAndhra Pradesh\nSubsidiary Reservoir -Ii\nCurrent Level\n681.01 Feet\nCurrent Storage\n0.36 T.M.C\nInflow\n0 cusecs\nOutflow\n8 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n0.25\n0.5\n0.75\n1\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 03:43:24 AM\nCurrent Level 681.01 feet\nCurrent Storage 0.36 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nSubsidiary Reservoir -Ii-inflow_split 0 cusecs\nSubsidiary Reservoir -Ii-irrigation 0 cusecs\nSubsidiary Reservoir -Ii-inflow From Catchment 0 cusecs\nSubsidiary Reservoir -Ii-bund -D 0 cusecs\nSubsidiary Reservoir -Ii-losses 8 cusecs\nSubsidiary Reservoir -Ii-bund -C 0 cusecs\nSubsidiary Reservoir -Ii-spbvr 0 cusecs\nTotal Outflow 8 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     },
     "TGP SR-II": {
-      "search": "Subsidiary Reservoir -Ii",
+      "search": "Subsidiary",
       "clicked": true,
-      "page_text": "5 km\n3 mi\nGeoportal\nRainfall\nGround Water\nReservoir\nRiver Gauge\nMore\nMIS\nReservoir\nSelect view\nRESERVOIR\nTimestep *\nDaily\nStart *\nEnd *\nSUBMIT\nLegend\n\u00d7\nHydromet Data\nReservoir Sensors\nFlood\nNormal\nDead Storage\nToggle Dropdown\nSearch Here\n\u00d7\nSource:RSMS,APSDPS,CM core Dashboard & APWRD Mobile Application\nArea of Focus::\nSubsidiary Reservoir -Ii (Reservoir)\nLast Updated on : 27-12-2026 03:43:24 AM\nAndhra Pradesh\nSubsidiary Reservoir -Ii\nCurrent Level\n681.01 Feet\nCurrent Storage\n0.36 T.M.C\nInflow\n0 cusecs\nOutflow\n8 cusecs\nSelect\nStorage\nLevel\nCurrent Storage (T.M.C)\nJun2026\nJul2026\nAug2026\nSep2026\nOct2026\nNov2026\nDec2026\n0.25\n0.5\n0.75\n1\nRELEASE\nTRENDS\nSALIENT FEATURES\nReservoir Details as on : 27-12-2026 03:43:24 AM\nCurrent Level 681.01 feet\nCurrent Storage 0.36 T.M.C\nInflows and Outflows\nTotal Inflow 0 cusecs\nSubsidiary Reservoir -Ii-inflow_split 0 cusecs\nSubsidiary Reservoir -Ii-irrigation 0 cusecs\nSubsidiary Reservoir -Ii-inflow From Catchment 0 cusecs\nSubsidiary Reservoir -Ii-bund -D 0 cusecs\nSubsidiary Reservoir -Ii-losses 8 cusecs\nSubsidiary Reservoir -Ii-bund -C 0 cusecs\nSubsidiary Reservoir -Ii-spbvr 0 cusecs\nTotal Outflow 8 cusecs"
+      "datetime": null,
+      "level_ft": null,
+      "storage_tmc": null,
+      "inflow_cusecs": null,
+      "outflow_cusecs": null,
+      "releases": {}
     }
   }
 }
