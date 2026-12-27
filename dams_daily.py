@@ -33,14 +33,14 @@ DAMS = {
     "Gandikota": "Gandikota",
     "Buggavanka": "Buggavanka",
     "Veligallu": "Veligallu",
-    "Chitravathi": "Chitravathi",
+    "Chitravathi": "Chitravati Balancing Reservoir",
     "Mylavaram": "Mylavaram",
     "Brahmamsagar": "Brahmamsagar",
     "Paidipalem": "Paidipalem",
     "Vamikonda Sagar": "Vamikonda",
-    "Sarvaraya Sagar": "Sarvaraya",
-    "TGP SR-I": "Subsidiary Reservoir No.1",
-    "TGP SR-II": "Subsidiary Reservoir No.2",
+    "Sarvaraya Sagar": "Sarvaraja Sagar",
+    "TGP SR-I": "Subsidiary Reservoir -I",
+    "TGP SR-II": "Subsidiary Reservoir -Ii",
 }
 
 def click_text(driver, text):
