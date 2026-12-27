@@ -1,33 +1,14 @@
-# dams_daily.py - APWRIMS Daily Data Test
-import time
-import os
-import json
-from datetime import datetime
+import json, os, re, time
 from selenium import webdriver
-from selenium.webdriver.common.by import By
 from selenium.webdriver.chrome.options import Options
+from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
 
-# Date ivvakapothe eeroju date
-END_DATE = os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d"))
-START_DATE = os.environ.get("START_DATE", "20260601")
+URL = "MEE_OLD_URL_IKKADA_PASTE_CHEYYANDI"
+END_DATE = os.environ.get("END_DATE", "20261227")
 
-URL = (
-    "https://apwrims.ap.gov.in/gis/reservoir"
-    "?mainGeoportal__viewType=reservoir"
-    "&mainGeoportal__hierarchyType=admin"
-    "&mainGeoportal__hierarchyId=RESERVOIR_GIS_ADMIN_NEW"
-    "&mainGeoportal__applicationName=reservoir"
-    "&mainGeoportal__location=AP%23%236f86292b-dd9a-4987-bb8f-c3940263b349"
-    "&mainGeoportal__lUUID=6f86292b-dd9a-4987-bb8f-c3940263b349"
-    "&mainGeoportal__timestep=DAILY"
-    f"&mainGeoportal__startDate={START_DATE}"
-    f"&mainGeoportal__endDate={END_DATE}"
-    "&mainGeoportal__pType=STATE"
-    "&mainGeoportal__cType=RESERVOIR"
-)
-
-# App peru : Search lo kotte peru - tarvatha marchukondi
 DAMS = {
     "Pincha": "Pincha",
     "Gandikota": "Gandikota",
@@ -39,111 +20,96 @@ DAMS = {
     "Paidipalem": "Paidipalem",
     "Vamikonda Sagar": "Vamikonda",
     "Sarvaraya Sagar": "Sarvaraja Sagar",
-    "TGP SR-I": "Subsidiary Reservoir -I",
-    "TGP SR-II": "Subsidiary Reservoir -Ii",
+    "TGP SR-I": "Subsidiary",
+    "TGP SR-II": "Subsidiary",
 }
+ROW_INDEX = {"TGP SR-I": 1, "TGP SR-II": 0}
 
-def click_text(driver, text):
-    for b in driver.find_elements(By.XPATH, f"//*[contains(text(),'{text}')]"):
+def parse_page(body):
+    def find(p):
+        m = re.search(p, body, re.I)
+        return m.group(1).replace(",", "") if m else None
+    releases = {}
+    for name, val in re.findall(r"\n(.+?)\s+([\d,]+) cusecs", body):
+        if "Total" not in name:
+            releases[name.strip()] = float(val.replace(",", ""))
+    return {
+        "datetime": find(r"Reservoir Details as on : (.+)"),
+        "level_ft": find(r"Current Level ([\d.]+) feet"),
+        "storage_tmc": find(r"Current Storage ([\d.]+) T\.M\.C"),
+        "inflow_cusecs": find(r"Total Inflow ([\d,]+) cusecs"),
+        "outflow_cusecs": find(r"Total Outflow ([\d,]+) cusecs"),
+        "releases": releases,
+    }
+
+opts = Options()
+opts.add_argument("--headless=new")
+opts.add_argument("--no-sandbox")
+opts.add_argument("--disable-dev-shm-usage")
+opts.add_argument("--window-size=1600,1200")
+driver = webdriver.Chrome(options=opts)
+wait = WebDriverWait(driver, 30)
+result = {}
+
+try:
+    driver.get(URL)
+    search = wait.until(EC.presence_of_element_located(
+        (By.XPATH, "//input[contains(@placeholder,'Search')]")))
+    time.sleep(5)
+
+    # End date set cheyyadam
+    iso = f"{END_DATE[:4]}-{END_DATE[4:6]}-{END_DATE[6:]}"
+    driver.execute_script("""
+        const dates = document.querySelectorAll('input[type="date"]');
+        if (dates.length) {
+            const el = dates[dates.length - 1];
+            el.value = arguments[0];
+            el.dispatchEvent(new Event('input', {bubbles:true}));
+            el.dispatchEvent(new Event('change', {bubbles:true}));
+        }
+        document.querySelectorAll('button').forEach(b => {
+            if (b.innerText.trim() === 'SUBMIT') b.click();
+        });
+    """, iso)
+    time.sleep(5)
+
+    for dam_name, search_name in DAMS.items():
+        print(f"=== {dam_name} ===", flush=True)
         try:
-            if b.is_displayed():
-                driver.execute_script("arguments[0].click();", b)
-                print(f"Clicked: {text}")
-                return True
-        except:
-            pass
-    print(f"Click dorakaledhu: {text}")
-    return False
+            search = driver.find_element(
+                By.XPATH, "//input[contains(@placeholder,'Search')]")
+            search.click()
+            search.send_keys(Keys.CONTROL, "a")
+            search.send_keys(Keys.DELETE)
+            search.send_keys(search_name)
+            time.sleep(3)
 
-def find_search_box(driver):
-    inputs = driver.find_elements(By.XPATH, "//input")
-    for inp in inputs:
-        try:
-            if inp.is_displayed() and "Search" in (inp.get_attribute('placeholder') or ""):
-                return inp
-        except:
-            pass
-    for inp in reversed(inputs):
-        if inp.is_displayed():
-            return inp
-    return None
+            row_index = ROW_INDEX.get(dam_name, 0)
+            clicked = driver.execute_script("""
+                const rows = [...document.querySelectorAll('tbody tr')]
+                    .filter(r => r.innerText.trim() &&
+                            !r.innerText.includes('No Data'));
+                console.log(rows.map(r => r.innerText));
+                const row = rows[arguments[0]];
+                if (!row) return false;
+                (row.querySelector('a') || row.cells[1] || row).click();
+                return true;
+            """, row_index)
+            print("Clicked:", clicked, flush=True)
+            time.sleep(4)
 
-def main():
-    print("URL:", URL)
-    opt = Options()
-    opt.add_argument("--headless=new")
-    opt.add_argument("--no-sandbox")
-    opt.add_argument("--disable-dev-shm-usage")
-    opt.add_argument("--window-size=1920,1080")
-    opt.add_argument("--disable-gpu")
-    opt.add_argument("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
-    driver = webdriver.Chrome(options=opt)
-    result = {}
-    try:
-        driver.get(URL)
-        time.sleep(20)
-        try:
-            driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
-            time.sleep(2)
-        except:
-            pass
+            body = driver.find_element(By.TAG_NAME, "body").text
+            result[dam_name] = {"search": search_name, "clicked": clicked,
+                                **parse_page(body)}
+            print(result[dam_name]["level_ft"],
+                  result[dam_name]["storage_tmc"], flush=True)
+        except Exception as e:
+            print("ERROR", dam_name, e, flush=True)
+            result[dam_name] = {"search": search_name, "clicked": False,
+                                "error": str(e)}
+finally:
+    driver.quit()
 
-        click_text(driver, "Submit")
-        time.sleep(10)
-        click_text(driver, "DATA")
-        time.sleep(8)
-
-        for dam_name, search_name in DAMS.items():
-            print(f"\n=== {dam_name} : search '{search_name}' ===")
-            try:
-                box = find_search_box(driver)
-                if not box:
-                    print("Search box ledhu")
-                    continue
-                box.click()
-                box.send_keys(Keys.CONTROL, "a")
-                box.send_keys(Keys.DELETE)
-                box.clear()
-                box.send_keys(search_name)
-                time.sleep(8)
-
-                rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
-                print(f"Rows: {len(rows)}")
-                for tr in rows[:5]:
-                    print(" Row:", [c.text.strip() for c in tr.find_elements(By.TAG_NAME, 'td')])
-
-                # Reservoir name click
-                clicked = False
-                for el in driver.find_elements(By.XPATH, f"//*[contains(text(),'{search_name}')]"):
-                    try:
-                        if el.is_displayed() and el.tag_name not in ('input',):
-                            driver.execute_script("arguments[0].click();", el)
-                            clicked = True
-                            print("Dam click chesanu:", el.text)
-                            break
-                    except:
-                        pass
-                time.sleep(8)
-
-                body = driver.find_element(By.TAG_NAME, "body").text
-                print(body[:3000])
-                result[dam_name] = {"search": search_name, "clicked": clicked, "page_text": body[:5000]}
-
-                # Malli DATA ki velladaniki page reload
-                driver.get(URL)
-                time.sleep(15)
-                click_text(driver, "Submit")
-                time.sleep(8)
-                click_text(driver, "DATA")
-                time.sleep(8)
-            except Exception as e:
-                print(dam_name, "ERROR:", e)
-    finally:
-        driver.quit()
-
-    with open('apwrims_daily.json', 'w', encoding='utf-8') as f:
-        json.dump({"end_date": END_DATE, "dams": result}, f, indent=2)
-    print("\nSaved apwrims_daily.json")
-
-if __name__ == "__main__":
-    main()
+with open("apwrims_daily.json", "w") as f:
+    json.dump({"end_date": END_DATE, "dams": result}, f, indent=2)
+print("Done")
