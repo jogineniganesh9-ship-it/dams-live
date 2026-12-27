@@ -7,7 +7,7 @@ from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.keys import Keys
 
 END_DATE = os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d"))
-START_DATE = os.environ.get("START_DATE", END_DATE)
+START_DATE = os.environ.get("START_DATE", "20260601")
 
 URL = (
     "https://apwrims.ap.gov.in/gis/reservoir"
