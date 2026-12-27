@@ -41,14 +41,16 @@ DAMS = {
 ROW_INDEX = {"TGP SR-I": 1, "TGP SR-II": 0}
 
 def click_text(driver, text):
-    for b in driver.find_elements(By.XPATH, f"//*[contains(text(),'{text}')]"):
-        try:
-            if b.is_displayed():
-                driver.execute_script("arguments[0].click();", b)
-                print(f"Clicked: {text}", flush=True)
-                return True
-        except:
-            pass
+    for _ in range(8):
+        for b in driver.find_elements(By.XPATH, f"//*[contains(text(),'{text}')]"):
+            try:
+                if b.is_displayed():
+                    driver.execute_script("arguments[0].click();", b)
+                    print(f"Clicked: {text}", flush=True)
+                    return True
+            except:
+                pass
+        time.sleep(5)
     print(f"Click dorakaledhu: {text}", flush=True)
     return False
 
@@ -84,9 +86,9 @@ def parse_page(body):
 
 def open_data(driver):
     click_text(driver, "Submit")
-    time.sleep(5)
+    time.sleep(8)
     click_text(driver, "DATA")
-    time.sleep(4)
+    time.sleep(6)
 
 def main():
     print("URL:", URL, flush=True)
@@ -101,10 +103,10 @@ def main():
     result = {}
     try:
         driver.get(URL)
-        time.sleep(15)
+        time.sleep(20)
         try:
             driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
-            time.sleep(1)
+            time.sleep(2)
         except:
             pass
         open_data(driver)
@@ -116,7 +118,7 @@ def main():
                 if not box:
                     print("Search box ledhu, reload chesthunna", flush=True)
                     driver.get(URL)
-                    time.sleep(15)
+                    time.sleep(20)
                     open_data(driver)
                     box = find_search_box(driver)
                 box.click()
@@ -124,7 +126,7 @@ def main():
                 box.send_keys(Keys.DELETE)
                 box.clear()
                 box.send_keys(search_name)
-                time.sleep(6)
+                time.sleep(8)
 
                 rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
                 print(f"Rows: {len(rows)}", flush=True)
@@ -132,15 +134,20 @@ def main():
                 clicked = False
                 row_index = ROW_INDEX.get(dam_name, 0)
                 if len(rows) > row_index:
-                    for el in rows[row_index].find_elements(By.XPATH, ".//*"):
+                    cells = rows[row_index].find_elements(By.TAG_NAME, 'td')
+                    name_cell = cells[1] if len(cells) > 1 else rows[row_index]
+                    candidates = []
+                    for el in name_cell.find_elements(By.XPATH, ".//*"):
                         try:
-                            if search_name.lower() in el.text.lower() and el.is_displayed():
-                                driver.execute_script("arguments[0].click();", el)
-                                clicked = True
-                                print("Dam click chesanu:", el.text, flush=True)
-                                break
+                            if el.is_displayed() and el.text.strip():
+                                candidates.append(el)
                         except:
                             pass
+                    if candidates:
+                        target = min(candidates, key=lambda e: len(e.text.strip()))
+                        driver.execute_script("arguments[0].click();", target)
+                        clicked = True
+                        print("Dam click chesanu:", target.text, flush=True)
                 time.sleep(8)
 
                 body = driver.find_element(By.TAG_NAME, "body").text
@@ -153,10 +160,10 @@ def main():
 
                 if not click_text(driver, "DATA"):
                     driver.get(URL)
-                    time.sleep(15)
+                    time.sleep(20)
                     open_data(driver)
                 else:
-                    time.sleep(3)
+                    time.sleep(4)
             except Exception as e:
                 print(dam_name, "ERROR:", e, flush=True)
                 result[dam_name] = {"search": search_name, "clicked": False,
