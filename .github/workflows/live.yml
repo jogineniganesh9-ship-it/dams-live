@@ -24,4 +24,5 @@ jobs:
           git config user.email "github-actions@github.com"
           git add apwrims_live.json
           git diff --cached --quiet || git commit -m "APWRIMS live update"
+          git pull --rebase
           git push
