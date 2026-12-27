@@ -3,8 +3,6 @@ from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
 
 END_DATE = os.environ.get("END_DATE", "20261227")
 URL = (
@@ -55,26 +53,40 @@ def parse_page(body):
         "releases": releases,
     }
 
+def find_search(driver):
+    for _ in range(18):
+        inputs = driver.find_elements(By.TAG_NAME, "input")
+        for el in inputs:
+            ph = (el.get_attribute("placeholder") or "").lower()
+            if "search" in ph and el.is_displayed():
+                return el
+        time.sleep(5)
+    print("Inputs:", driver.execute_script("""
+        return [...document.querySelectorAll('input')]
+            .map(i => [i.placeholder, i.type, i.name, i.id].join('|'));
+    """), flush=True)
+    print(driver.find_element(By.TAG_NAME, "body").text[:1000], flush=True)
+    raise Exception("Search box dorakaledhu")
+
 opts = Options()
 opts.add_argument("--headless=new")
 opts.add_argument("--no-sandbox")
 opts.add_argument("--disable-dev-shm-usage")
 opts.add_argument("--window-size=1600,1200")
 driver = webdriver.Chrome(options=opts)
-wait = WebDriverWait(driver, 30)
 result = {}
 
 try:
     driver.get(URL)
-    wait.until(EC.presence_of_element_located(
-        (By.XPATH, "//input[contains(@placeholder,'Search')]")))
-    time.sleep(5)
+    print("Title:", driver.title, flush=True)
+    find_search(driver)
+    print("Search box dorikindi", flush=True)
+    time.sleep(3)
 
     for dam_name, search_name in DAMS.items():
         print(f"=== {dam_name} ===", flush=True)
         try:
-            search = driver.find_element(
-                By.XPATH, "//input[contains(@placeholder,'Search')]")
+            search = find_search(driver)
             search.click()
             search.send_keys(Keys.CONTROL, "a")
             search.send_keys(Keys.DELETE)
