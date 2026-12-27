@@ -7,7 +7,7 @@ from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.keys import Keys
 
 END_DATE = os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d"))
-START_DATE = os.environ.get("START_DATE", "20260601")
+START_DATE = os.environ.get("START_DATE", END_DATE)
 
 URL = (
     "https://apwrims.ap.gov.in/gis/reservoir"
@@ -124,7 +124,7 @@ def main():
                 box.send_keys(Keys.DELETE)
                 box.clear()
                 box.send_keys(search_name)
-                time.sleep(4)
+                time.sleep(6)
 
                 rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
                 print(f"Rows: {len(rows)}", flush=True)
@@ -132,20 +132,25 @@ def main():
                 clicked = False
                 row_index = ROW_INDEX.get(dam_name, 0)
                 if len(rows) > row_index:
-                    cells = rows[row_index].find_elements(By.TAG_NAME, 'td')
-                    target = cells[1] if len(cells) > 1 else rows[row_index]
-                    driver.execute_script("arguments[0].click();", target)
-                    clicked = True
-                    print("Dam click chesanu", flush=True)
-                time.sleep(4)
+                    for el in rows[row_index].find_elements(By.XPATH, ".//*"):
+                        try:
+                            if search_name.lower() in el.text.lower() and el.is_displayed():
+                                driver.execute_script("arguments[0].click();", el)
+                                clicked = True
+                                print("Dam click chesanu:", el.text, flush=True)
+                                break
+                        except:
+                            pass
+                time.sleep(8)
 
                 body = driver.find_element(By.TAG_NAME, "body").text
                 result[dam_name] = {"search": search_name, "clicked": clicked,
                                     **parse_page(body)}
                 print(result[dam_name]["level_ft"],
                       result[dam_name]["storage_tmc"], flush=True)
+                if not result[dam_name]["level_ft"]:
+                    print(body[:2000], flush=True)
 
-                # Reload ledhu, malli DATA click
                 if not click_text(driver, "DATA"):
                     driver.get(URL)
                     time.sleep(15)
