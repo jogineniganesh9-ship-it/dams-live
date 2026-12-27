@@ -1,0 +1,33 @@
+name: APWRIMS Daily Test
+
+on:
+  workflow_dispatch:
+    inputs:
+      end_date:
+        description: "End Date YYYYMMDD"
+        required: true
+        default: "20261227"
+
+permissions:
+  contents: write
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Run Daily Bot
+        env:
+          END_DATE: ${{ inputs.end_date }}
+        run: python dams_daily.py
+      - name: Save JSON
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add apwrims_daily.json
+          git diff --cached --quiet || git commit -m "APWRIMS daily test"
+          git push
