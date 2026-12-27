@@ -40,6 +40,13 @@ DAMS = {
 }
 ROW_INDEX = {"TGP SR-I": 1, "TGP SR-II": 0}
 
+def wait_overlay(driver):
+    for _ in range(12):
+        overlays = driver.find_elements(By.CSS_SELECTOR, ".ngx-overlay")
+        if not any(o.is_displayed() for o in overlays):
+            return
+        time.sleep(3)
+
 def click_text(driver, text):
     for _ in range(8):
         for b in driver.find_elements(By.XPATH, f"//*[contains(text(),'{text}')]"):
@@ -73,7 +80,7 @@ def parse_page(body):
         return m.group(1).replace(",", "") if m else None
     releases = {}
     for name, val in re.findall(r"\n(.+?)\s+([\d,]+) cusecs", body):
-        if "Total" not in name:
+        if "Total" not in name and name.strip() not in ("Inflow", "Outflow"):
             releases[name.strip()] = float(val.replace(",", ""))
     return {
         "datetime": find(r"Reservoir Details as on : (.+)"),
@@ -87,8 +94,45 @@ def parse_page(body):
 def open_data(driver):
     click_text(driver, "Submit")
     time.sleep(8)
+    wait_overlay(driver)
     click_text(driver, "DATA")
     time.sleep(6)
+    wait_overlay(driver)
+
+def get_dam(driver, dam_name, search_name):
+    wait_overlay(driver)
+    box = find_search_box(driver)
+    if not box:
+        raise Exception("Search box ledhu")
+    driver.execute_script("arguments[0].click();", box)
+    box.send_keys(Keys.CONTROL, "a")
+    box.send_keys(Keys.DELETE)
+    box.clear()
+    box.send_keys(search_name)
+    time.sleep(8)
+    wait_overlay(driver)
+
+    rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
+    print(f"Rows: {len(rows)}", flush=True)
+    row_index = ROW_INDEX.get(dam_name, 0)
+    if len(rows) <= row_index:
+        raise Exception("Row dorakaledhu")
+    cells = rows[row_index].find_elements(By.TAG_NAME, 'td')
+    name_cell = cells[1] if len(cells) > 1 else rows[row_index]
+    candidates = []
+    for el in name_cell.find_elements(By.XPATH, ".//*"):
+        try:
+            if el.is_displayed() and el.text.strip():
+                candidates.append(el)
+        except:
+            pass
+    target = min(candidates, key=lambda e: len(e.text.strip()))
+    driver.execute_script("arguments[0].click();", target)
+    print("Dam click chesanu:", target.text, flush=True)
+    time.sleep(8)
+    wait_overlay(driver)
+    body = driver.find_element(By.TAG_NAME, "body").text
+    return {"search": search_name, "clicked": True, **parse_page(body)}
 
 def main():
     print("URL:", URL, flush=True)
@@ -113,61 +157,29 @@ def main():
 
         for dam_name, search_name in DAMS.items():
             print(f"\n=== {dam_name} : search '{search_name}' ===", flush=True)
-            try:
-                box = find_search_box(driver)
-                if not box:
-                    print("Search box ledhu, reload chesthunna", flush=True)
-                    driver.get(URL)
-                    time.sleep(20)
-                    open_data(driver)
-                    box = find_search_box(driver)
-                box.click()
-                box.send_keys(Keys.CONTROL, "a")
-                box.send_keys(Keys.DELETE)
-                box.clear()
-                box.send_keys(search_name)
-                time.sleep(8)
-
-                rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
-                print(f"Rows: {len(rows)}", flush=True)
-
-                clicked = False
-                row_index = ROW_INDEX.get(dam_name, 0)
-                if len(rows) > row_index:
-                    cells = rows[row_index].find_elements(By.TAG_NAME, 'td')
-                    name_cell = cells[1] if len(cells) > 1 else rows[row_index]
-                    candidates = []
-                    for el in name_cell.find_elements(By.XPATH, ".//*"):
-                        try:
-                            if el.is_displayed() and el.text.strip():
-                                candidates.append(el)
-                        except:
-                            pass
-                    if candidates:
-                        target = min(candidates, key=lambda e: len(e.text.strip()))
-                        driver.execute_script("arguments[0].click();", target)
-                        clicked = True
-                        print("Dam click chesanu:", target.text, flush=True)
-                time.sleep(8)
-
-                body = driver.find_element(By.TAG_NAME, "body").text
-                result[dam_name] = {"search": search_name, "clicked": clicked,
-                                    **parse_page(body)}
-                print(result[dam_name]["level_ft"],
-                      result[dam_name]["storage_tmc"], flush=True)
-                if not result[dam_name]["level_ft"]:
-                    print(body[:2000], flush=True)
-
-                if not click_text(driver, "DATA"):
-                    driver.get(URL)
-                    time.sleep(20)
-                    open_data(driver)
-                else:
-                    time.sleep(4)
-            except Exception as e:
-                print(dam_name, "ERROR:", e, flush=True)
-                result[dam_name] = {"search": search_name, "clicked": False,
-                                    "error": str(e)}
+            for attempt in range(3):
+                try:
+                    result[dam_name] = get_dam(driver, dam_name, search_name)
+                    print(result[dam_name]["level_ft"],
+                          result[dam_name]["storage_tmc"], flush=True)
+                    break
+                except Exception as e:
+                    print(f"Try {attempt+1} ERROR:", str(e)[:120], flush=True)
+                    result[dam_name] = {"search": search_name, "clicked": False,
+                                        "error": str(e)[:200]}
+                    time.sleep(5)
+                    wait_overlay(driver)
+                    if not find_search_box(driver):
+                        click_text(driver, "DATA")
+                        time.sleep(6)
+                        wait_overlay(driver)
+            if not click_text(driver, "DATA"):
+                driver.get(URL)
+                time.sleep(20)
+                open_data(driver)
+            else:
+                time.sleep(4)
+                wait_overlay(driver)
     finally:
         driver.quit()
 
