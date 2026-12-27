@@ -22,7 +22,7 @@ DAMS = {
     "Paidipalem": "Paidipalem",
     "Vamikonda Sagar": "Vamikonda",
     "Sarvaraya Sagar": "Sarvaraya",
-    "TGP SR-I": "Subsidiary Reservoir",
+    "TGP SR-I": "NTR TGP Subsidary Reservoir No.1-sw",
     "TGP SR-II": "Subsidiary Reservoir",
 }
 
