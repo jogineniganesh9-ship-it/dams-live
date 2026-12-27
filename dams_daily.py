@@ -1,4 +1,4 @@
-# dams_daily.py - APWRIMS Daily, 7 days trend
+# dams_daily.py - APWRIMS Daily, 7 days trend, fast
 import time, os, json, re
 from datetime import datetime
 from selenium import webdriver
@@ -41,14 +41,14 @@ DAMS = {
 ROW_INDEX = {"TGP SR-I": 1, "TGP SR-II": 0}
 
 def wait_overlay(driver):
-    for _ in range(12):
+    for _ in range(30):
         overlays = driver.find_elements(By.CSS_SELECTOR, ".ngx-overlay")
         if not any(o.is_displayed() for o in overlays):
             return
-        time.sleep(3)
+        time.sleep(1)
 
 def click_text(driver, text):
-    for _ in range(8):
+    for _ in range(20):
         for b in driver.find_elements(By.XPATH, f"//*[contains(text(),'{text}')]"):
             try:
                 if b.is_displayed():
@@ -57,13 +57,12 @@ def click_text(driver, text):
                     return True
             except:
                 pass
-        time.sleep(5)
+        time.sleep(2)
     print(f"Click dorakaledhu: {text}", flush=True)
     return False
 
 def parse_trend(body):
-    dates = []
-    rows = {}
+    dates, rows = [], {}
     for line in body.split("\n"):
         line = line.strip()
         if line.startswith("Reservoir Details") and "-" in line:
@@ -93,23 +92,50 @@ def parse_trend(body):
         days.append(day)
     return days
 
-def open_data(driver):
-    click_text(driver, "Submit")
-    time.sleep(8)
-    wait_overlay(driver)
-    click_text(driver, "DATA")
-    time.sleep(6)
-    wait_overlay(driver)
-
-def get_dam(driver, dam_name, search_name):
-    box = None
+def find_search_box(driver):
     for inp in driver.find_elements(By.XPATH, "//input"):
         try:
             if inp.is_displayed() and "Search" in (inp.get_attribute('placeholder') or ""):
-                box = inp
-                break
+                return inp
         except:
             pass
+    return None
+
+def wait_search_box(driver):
+    for _ in range(20):
+        if find_search_box(driver):
+            return True
+        time.sleep(1)
+    return False
+
+def open_data(driver):
+    click_text(driver, "Submit")
+    wait_overlay(driver)
+    click_text(driver, "DATA")
+    wait_overlay(driver)
+    wait_search_box(driver)
+
+def go_back(driver):
+    for _ in range(10):
+        for b in driver.find_elements(
+                By.XPATH, "//*[normalize-space(text())='Andhra Pradesh']"):
+            try:
+                if b.is_displayed():
+                    driver.execute_script("arguments[0].click();", b)
+                    print("Clicked: Andhra Pradesh", flush=True)
+                    wait_overlay(driver)
+                    if wait_search_box(driver):
+                        return True
+            except:
+                pass
+        time.sleep(1)
+    print("Andhra Pradesh dorakaledhu, DATA click chesthunna", flush=True)
+    click_text(driver, "DATA")
+    wait_overlay(driver)
+    return wait_search_box(driver)
+
+def get_dam(driver, dam_name, search_name):
+    box = find_search_box(driver)
     if not box:
         raise Exception("Search box ledhu")
     driver.execute_script("arguments[0].click();", box)
@@ -117,18 +143,21 @@ def get_dam(driver, dam_name, search_name):
     box.send_keys(Keys.DELETE)
     box.clear()
     box.send_keys(search_name)
-    time.sleep(8)
-    wait_overlay(driver)
 
-    rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
+    rows = []
+    for _ in range(20):
+        time.sleep(1)
+        wait_overlay(driver)
+        rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
+        if len(rows) > ROW_INDEX.get(dam_name, 0):
+            break
     print(f"Rows: {len(rows)}", flush=True)
     row_index = ROW_INDEX.get(dam_name, 0)
     if len(rows) <= row_index:
         raise Exception("Row dorakaledhu")
     cells = rows[row_index].find_elements(By.TAG_NAME, 'td')
-    name_cell = cells[1]
     candidates = []
-    for el in name_cell.find_elements(By.XPATH, ".//*"):
+    for el in cells[1].find_elements(By.XPATH, ".//*"):
         try:
             if el.is_displayed() and el.text.strip():
                 candidates.append(el)
@@ -137,21 +166,21 @@ def get_dam(driver, dam_name, search_name):
     target = min(candidates, key=lambda e: len(e.text.strip()))
     print("Click chesthunna:", target.text, flush=True)
     driver.execute_script("arguments[0].click();", target)
-    time.sleep(8)
     wait_overlay(driver)
 
     click_text(driver, "Trend")
-    time.sleep(8)
     wait_overlay(driver)
 
-    body = driver.find_element(By.TAG_NAME, "body").text
-    days = parse_trend(body)
-    if not days:
-        print(body[:2000], flush=True)
-        raise Exception("Trend data ledhu")
-    return {"search": search_name, "clicked": True, "days": days}
+    for _ in range(20):
+        body = driver.find_element(By.TAG_NAME, "body").text
+        days = parse_trend(body)
+        if days:
+            return {"search": search_name, "clicked": True, "days": days}
+        time.sleep(1)
+    raise Exception("Trend data ledhu")
 
 def main():
+    start = time.time()
     print("URL:", URL, flush=True)
     opt = Options()
     opt.add_argument("--headless=new")
@@ -164,41 +193,34 @@ def main():
     result = {}
     try:
         driver.get(URL)
-        time.sleep(20)
+        time.sleep(15)
         driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
-        time.sleep(2)
+        time.sleep(1)
         open_data(driver)
 
         for dam_name, search_name in DAMS.items():
-            print(f"\n=== {dam_name} : search '{search_name}' ===", flush=True)
+            print(f"\n=== {dam_name} [{time.time()-start:.0f}s] ===", flush=True)
             for attempt in range(3):
                 try:
                     result[dam_name] = get_dam(driver, dam_name, search_name)
-                    print("Days:", len(result[dam_name]["days"]),
-                          result[dam_name]["days"][0], flush=True)
+                    print("Days:", len(result[dam_name]["days"]), flush=True)
                     break
                 except Exception as e:
                     print(f"Try {attempt+1} ERROR:", str(e)[:120], flush=True)
                     result[dam_name] = {"search": search_name, "clicked": False,
                                         "error": str(e)[:200]}
-                    time.sleep(5)
                     wait_overlay(driver)
-                    click_text(driver, "DATA")
-                    time.sleep(6)
-                    wait_overlay(driver)
-            if not click_text(driver, "DATA"):
+                    go_back(driver)
+            if not go_back(driver):
                 driver.get(URL)
-                time.sleep(20)
+                time.sleep(15)
                 open_data(driver)
-            else:
-                time.sleep(4)
-                wait_overlay(driver)
     finally:
         driver.quit()
 
     with open('apwrims_daily.json', 'w', encoding='utf-8') as f:
         json.dump({"end_date": END_DATE, "dams": result}, f, indent=2)
-    print("\nSaved apwrims_daily.json", flush=True)
+    print(f"\nSaved. TOTAL: {time.time()-start:.0f}s", flush=True)
 
 if __name__ == "__main__":
     main()
