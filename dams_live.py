@@ -16,7 +16,7 @@ DAMS = {
     "Gandikota": "Gandikota",
     "Buggavanka": "Buggavanka",
     "Veligallu": "Veligallu",
-    "Chitravathi": "Chitravathi",
+    "Chitravathi": "Chitravathi Balancing Reservoir-sw",
     "Mylavaram": "Mylavaram",
     "Brahmamsagar": "Brahmamsagar",
     "Paidipalem": "Paidipalem",
