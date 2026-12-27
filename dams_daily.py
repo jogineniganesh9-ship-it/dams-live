@@ -6,8 +6,21 @@ from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
-URL = "MEE_OLD_URL_IKKADA_PASTE_CHEYYANDI"
 END_DATE = os.environ.get("END_DATE", "20261227")
+URL = (
+    "https://apwrims.ap.gov.in/gis/reservoir"
+    "?mainGeoportal__viewType=reservoir"
+    "&mainGeoportal__hierarchyType=admin"
+    "&mainGeoportal__hierarchyId=RESERVOIR_GIS_ADMIN_NEW"
+    "&mainGeoportal__applicationName=reservoir"
+    "&mainGeoportal__location=AP%23%236f86292b-dd9a-4987-bb8f-c3940263b349"
+    "&mainGeoportal__lUUID=6f86292b-dd9a-4987-bb8f-c3940263b349"
+    "&mainGeoportal__timestep=DAILY"
+    "&mainGeoportal__startDate=20260601"
+    f"&mainGeoportal__endDate={END_DATE}"
+    "&mainGeoportal__pType=STATE"
+    "&mainGeoportal__cType=RESERVOIR"
+)
 
 DAMS = {
     "Pincha": "Pincha",
@@ -53,24 +66,8 @@ result = {}
 
 try:
     driver.get(URL)
-    search = wait.until(EC.presence_of_element_located(
+    wait.until(EC.presence_of_element_located(
         (By.XPATH, "//input[contains(@placeholder,'Search')]")))
-    time.sleep(5)
-
-    # End date set cheyyadam
-    iso = f"{END_DATE[:4]}-{END_DATE[4:6]}-{END_DATE[6:]}"
-    driver.execute_script("""
-        const dates = document.querySelectorAll('input[type="date"]');
-        if (dates.length) {
-            const el = dates[dates.length - 1];
-            el.value = arguments[0];
-            el.dispatchEvent(new Event('input', {bubbles:true}));
-            el.dispatchEvent(new Event('change', {bubbles:true}));
-        }
-        document.querySelectorAll('button').forEach(b => {
-            if (b.innerText.trim() === 'SUBMIT') b.click();
-        });
-    """, iso)
     time.sleep(5)
 
     for dam_name, search_name in DAMS.items():
@@ -89,7 +86,6 @@ try:
                 const rows = [...document.querySelectorAll('tbody tr')]
                     .filter(r => r.innerText.trim() &&
                             !r.innerText.includes('No Data'));
-                console.log(rows.map(r => r.innerText));
                 const row = rows[arguments[0]];
                 if (!row) return false;
                 (row.querySelector('a') || row.cells[1] || row).click();
