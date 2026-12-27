@@ -20,7 +20,7 @@ DAMS = {
     "Mylavaram": "Mylavaram",
     "Brahmamsagar": "Brahmamsagar",
     "Paidipalem": "Paidipalem",
-    "Vamikonda Sagar": "Vamikonda",
+    "Vamikonda Sagar": "Vamikond Sagar Reservoir-sw",
     "Sarvaraya Sagar": "Sarvaraja Sagar-sw",
     "TGP SR-I": "NTR TGP Subsidary Reservoir No.1-sw",
     "TGP SR-II": "Subsidiary Reservoir",
