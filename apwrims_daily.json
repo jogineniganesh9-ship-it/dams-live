@@ -6,6 +6,22 @@
       "clicked": true,
       "days": [
         {
+          "date": "28-12-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "3",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "0",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "1",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.40",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4"
+        },
+        {
           "date": "27-12-2026",
           "releases": {
             "Pincha Project-left Canal": "0",
@@ -107,6 +123,22 @@
       "search": "Gandikota",
       "clicked": true,
       "days": [
+        {
+          "date": "28-12-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "3",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "0",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "1",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.40",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4"
+        },
         {
           "date": "27-12-2026",
           "releases": {
@@ -318,6 +350,21 @@
       "clicked": true,
       "days": [
         {
+          "date": "28-12-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "3",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "0",
+            "Buggavanka Reservoir-left Canal": "0",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "574.80",
+          "storage_tmc": "0.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "3"
+        },
+        {
           "date": "27-12-2026",
           "releases": {
             "Buggavanka Reservoir-losses": "3",
@@ -413,6 +460,14 @@
       "search": "Chitravati Balancing Reservoir",
       "clicked": true,
       "days": [
+        {
+          "date": "28-12-2026",
+          "releases": {},
+          "level_ft": "1357.87",
+          "storage_tmc": "2.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
         {
           "date": "27-12-2026",
           "releases": {},
@@ -866,6 +921,20 @@
       "clicked": true,
       "days": [
         {
+          "date": "28-12-2026",
+          "releases": {
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
+          },
+          "level_ft": "637.37",
+          "storage_tmc": "0.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
           "date": "27-12-2026",
           "releases": {
             "Vamikonda Sagar Reservoir-losses": "5",
@@ -955,6 +1024,22 @@
       "search": "Subsidiary",
       "clicked": true,
       "days": [
+        {
+          "date": "28-12-2026",
+          "releases": {
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "5",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
+          },
+          "level_ft": "623.36",
+          "storage_tmc": "0.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
         {
           "date": "27-12-2026",
           "releases": {
