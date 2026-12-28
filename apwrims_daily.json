@@ -242,6 +242,23 @@
       "clicked": true,
       "days": [
         {
+          "date": "28-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "960"
+          },
+          "level_ft": "684.27",
+          "storage_tmc": "14.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,390"
+        },
+        {
           "date": "27-12-2026",
           "releases": {
             "Gandikota Reservoir-inflow_split": "0",
@@ -619,6 +636,23 @@
       "clicked": true,
       "days": [
         {
+          "date": "28-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.60",
+          "storage_tmc": "1.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
           "date": "27-12-2026",
           "releases": {
             "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
@@ -830,6 +864,20 @@
       "search": "Vamikonda",
       "clicked": true,
       "days": [
+        {
+          "date": "28-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.70",
+          "storage_tmc": "2.73",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "220"
+        },
         {
           "date": "27-12-2026",
           "releases": {
