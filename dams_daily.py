@@ -38,7 +38,24 @@ DAMS = {
     "TGP SR-I": "Subsidiary",
     "TGP SR-II": "Subsidiary",
 }
+# Subsidiary search chesthe paina SR-II, kinda SR-I vasthundhi
 ROW_INDEX = {"TGP SR-I": 1, "TGP SR-II": 0}
+
+# Trend releases lo ee peru unte ne aa dam data correct ani ardham
+EXPECTED = {
+    "Pincha": "pincha",
+    "Gandikota": "gandikota",
+    "Buggavanka": "buggavanka",
+    "Veligallu": "veligallu",
+    "Chitravathi": "chitravati",
+    "Mylavaram": "mylavaram",
+    "Brahmamsagar": "brahmamsagar",
+    "Paidipalem": "paidipalem",
+    "Vamikonda Sagar": "vamikonda",
+    "Sarvaraya Sagar": "sarvaraja",
+    "TGP SR-I": "subsidiary reservoir -i-",
+    "TGP SR-II": "subsidiary reservoir -ii-",
+}
 
 def wait_overlay(driver):
     for _ in range(30):
@@ -92,6 +109,21 @@ def parse_trend(body):
         days.append(day)
     return days
 
+def data_correct(dam_name, days):
+    # releases lo ee dam pere undha ledha chusthundhi
+    # pazha dam data aithe peru match avvadu, wait chesthundhi
+    if not days:
+        return False
+    expected = EXPECTED[dam_name]
+    for day in days:
+        keys = " ".join(day["releases"].keys()).lower()
+        if expected in keys:
+            return True
+    # Veligallu ki releases empty ga ravochu, appudu level undha chalu
+    if dam_name == "Veligallu" and all(not d["releases"] for d in days):
+        return bool(days[0].get("level_ft"))
+    return False
+
 def find_search_box(driver):
     for inp in driver.find_elements(By.XPATH, "//input"):
         try:
@@ -134,6 +166,17 @@ def go_back(driver):
     wait_overlay(driver)
     return wait_search_box(driver)
 
+def pick_row(driver, dam_name, rows):
+    # Subsidiary aithe row text lo -II / -I chusi select chesthundhi
+    if dam_name in ("TGP SR-I", "TGP SR-II"):
+        pattern = r"-\s*II\b" if dam_name == "TGP SR-II" else r"-\s*I(?!I)"
+        for r in rows:
+            if re.search(pattern, r.text):
+                print("Row text:", r.text.replace("\n", " | ")[:120], flush=True)
+                return r
+        print("Row text lo I/II dorakaledhu, index vaduthunna", flush=True)
+    return rows[ROW_INDEX.get(dam_name, 0)]
+
 def get_dam(driver, dam_name, search_name):
     box = find_search_box(driver)
     if not box:
@@ -152,10 +195,10 @@ def get_dam(driver, dam_name, search_name):
         if len(rows) > ROW_INDEX.get(dam_name, 0):
             break
     print(f"Rows: {len(rows)}", flush=True)
-    row_index = ROW_INDEX.get(dam_name, 0)
-    if len(rows) <= row_index:
+    if len(rows) <= ROW_INDEX.get(dam_name, 0):
         raise Exception("Row dorakaledhu")
-    cells = rows[row_index].find_elements(By.TAG_NAME, 'td')
+    row = pick_row(driver, dam_name, rows)
+    cells = row.find_elements(By.TAG_NAME, 'td')
     candidates = []
     for el in cells[1].find_elements(By.XPATH, ".//*"):
         try:
@@ -167,17 +210,22 @@ def get_dam(driver, dam_name, search_name):
     print("Click chesthunna:", target.text, flush=True)
     driver.execute_script("arguments[0].click();", target)
     wait_overlay(driver)
+    time.sleep(2)
 
     click_text(driver, "Trend")
     wait_overlay(driver)
 
-    for _ in range(20):
+    # Ikkade main fix: correct dam data vache varaku wait
+    for i in range(30):
         body = driver.find_element(By.TAG_NAME, "body").text
         days = parse_trend(body)
-        if days:
+        if data_correct(dam_name, days):
+            print(f"Correct data vachindhi ({i}s wait)", flush=True)
             return {"search": search_name, "clicked": True, "days": days}
+        if i % 5 == 4:
+            print("Inka pazha data undhi, wait chesthunna...", flush=True)
         time.sleep(1)
-    raise Exception("Trend data ledhu")
+    raise Exception(f"{dam_name} correct data raledhu (pazha data ne undhi)")
 
 def main():
     start = time.time()
