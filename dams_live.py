@@ -18,7 +18,7 @@ DAMS = {
     "Veligallu": "Veligallu",
     "Chitravathi": "Chitravathi Balancing Reservoir-sw",
     "Mylavaram": "Mylavaram",
-    "Brahmamsagar": "Brahmamsagar",
+    "Brahmamsagar": "Brahmam Sagar Reservoir (SPVBR)",
     "Paidipalem": "Paidipalem",
     "Vamikonda Sagar": "Vamikond Sagar Reservoir-sw",
     "Sarvaraya Sagar": "Sarvaraja Sagar-sw",
