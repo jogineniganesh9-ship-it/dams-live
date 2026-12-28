@@ -1069,12 +1069,103 @@
       ]
     },
     "TGP SR-I": {
-      "search": "Subsidiary",
-      "clicked": false,
-      "error": "TGP SR-I correct data raledhu (pazha data ne undhi)"
+      "search": "Subsidiary Reservoir -I",
+      "clicked": true,
+      "days": [
+        {
+          "date": "27-12-2026",
+          "releases": {
+            "Subsidiary Reservoir -I-inflow_split": "0",
+            "Subsidiary Reservoir -I-inflow From Catchment": "0",
+            "Subsidiary Reservoir -I-losses": "6",
+            "Subsidiary Reservoir -I-cmp": "0",
+            "Subsidiary Reservoir -I-bund -B": "0",
+            "Subsidiary Reservoir -I-bund -A": "0"
+          },
+          "level_ft": "680.65",
+          "storage_tmc": "0.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "6"
+        },
+        {
+          "date": "26-12-2026",
+          "releases": {
+            "Subsidiary Reservoir -I-inflow_split": "0",
+            "Subsidiary Reservoir -I-inflow From Catchment": "0",
+            "Subsidiary Reservoir -I-losses": "6",
+            "Subsidiary Reservoir -I-cmp": "0",
+            "Subsidiary Reservoir -I-bund -B": "0",
+            "Subsidiary Reservoir -I-bund -A": "0"
+          },
+          "level_ft": "680.68",
+          "storage_tmc": "0.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "6"
+        },
+        {
+          "date": "25-12-2026",
+          "releases": {
+            "Subsidiary Reservoir -I-inflow_split": "0",
+            "Subsidiary Reservoir -I-inflow From Catchment": "0",
+            "Subsidiary Reservoir -I-losses": "8",
+            "Subsidiary Reservoir -I-cmp": "0",
+            "Subsidiary Reservoir -I-bund -B": "0",
+            "Subsidiary Reservoir -I-bund -A": "0"
+          },
+          "level_ft": "680.72",
+          "storage_tmc": "0.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "8"
+        },
+        {
+          "date": "24-12-2026",
+          "releases": {
+            "Subsidiary Reservoir -I-inflow_split": "0",
+            "Subsidiary Reservoir -I-inflow From Catchment": "0",
+            "Subsidiary Reservoir -I-losses": "14",
+            "Subsidiary Reservoir -I-cmp": "0",
+            "Subsidiary Reservoir -I-bund -B": "0",
+            "Subsidiary Reservoir -I-bund -A": "0"
+          },
+          "level_ft": "680.75",
+          "storage_tmc": "0.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "14"
+        },
+        {
+          "date": "23-12-2026",
+          "releases": {
+            "Subsidiary Reservoir -I-inflow_split": "0",
+            "Subsidiary Reservoir -I-inflow From Catchment": "0",
+            "Subsidiary Reservoir -I-losses": "14",
+            "Subsidiary Reservoir -I-cmp": "0",
+            "Subsidiary Reservoir -I-bund -B": "0",
+            "Subsidiary Reservoir -I-bund -A": "0"
+          },
+          "level_ft": "680.83",
+          "storage_tmc": "0.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "14"
+        },
+        {
+          "date": "22-12-2026",
+          "releases": {
+            "Subsidiary Reservoir -I-inflow_split": "0",
+            "Subsidiary Reservoir -I-inflow From Catchment": "0",
+            "Subsidiary Reservoir -I-losses": "14",
+            "Subsidiary Reservoir -I-cmp": "0",
+            "Subsidiary Reservoir -I-bund -B": "0",
+            "Subsidiary Reservoir -I-bund -A": "0"
+          },
+          "level_ft": "680.91",
+          "storage_tmc": "0.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "14"
+        }
+      ]
     },
     "TGP SR-II": {
-      "search": "Subsidiary",
+      "search": "Subsidiary Reservoir -Ii",
       "clicked": true,
       "days": [
         {
