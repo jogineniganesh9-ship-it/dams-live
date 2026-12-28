@@ -1,27 +1,43 @@
-name: daily
+name: APWRIMS Daily
+
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: '30 1 * * *'
   workflow_dispatch:
-concurrency:
-  group: daily
-  cancel-in-progress: false
+    inputs:
+      start_date:
+        description: 'Start date YYYYMMDD'
+        required: false
+        default: ''
+      end_date:
+        description: 'End date YYYYMMDD'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
 jobs:
-  daily:
+  scrape:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.11'
       - run: pip install selenium
-      - run: python dams_daily.py
-      - run: |
+      - name: Run scraper
+        env:
+          START_DATE: ${{ inputs.start_date }}
+          END_DATE: ${{ inputs.end_date }}
+        run: |
+          if [ -z "$START_DATE" ]; then unset START_DATE; fi
+          if [ -z "$END_DATE" ]; then unset END_DATE; fi
+          python dams_daily.py
+      - name: Commit data
+        run: |
           git config user.name "github-actions"
-          git config user.email "github-actions@github.com"
+          git config user.email "actions@github.com"
           git add apwrims_daily.json
-          git diff --cached --quiet || git commit -m "Update dam data"
-          git pull --rebase
+          git diff --cached --quiet || git commit -m "Update daily data"
           git push
