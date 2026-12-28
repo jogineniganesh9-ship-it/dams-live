@@ -39,7 +39,6 @@ DAMS = {
     "TGP SR-II": "Subsidiary Reservoir -Ii",
 }
 
-# Trend releases lo ee peru unte ne aa dam data correct ani ardham
 EXPECTED = {
     "Pincha": "pincha",
     "Gandikota": "gandikota",
@@ -108,8 +107,6 @@ def parse_trend(body):
     return days
 
 def data_correct(dam_name, days):
-    # releases lo ee dam pere undha ledha chusthundhi
-    # pazha dam data aithe peru match avvadu, wait chesthundhi
     if not days:
         return False
     expected = EXPECTED[dam_name]
@@ -117,7 +114,6 @@ def data_correct(dam_name, days):
         keys = " ".join(day["releases"].keys()).lower()
         if expected in keys:
             return True
-    # Veligallu ki releases empty ga ravochu, appudu level undha chalu
     if dam_name == "Veligallu" and all(not d["releases"] for d in days):
         return bool(days[0].get("level_ft"))
     return False
@@ -165,11 +161,9 @@ def go_back(driver):
     return wait_search_box(driver)
 
 def pick_row(driver, dam_name, rows):
-    # Exact peru unna row ne select chesthundhi
     if dam_name == "TGP SR-II":
         pattern = r"Subsidiary Reservoir\s*-\s*Ii\b"
     elif dam_name == "TGP SR-I":
-        # -I tarvatha i undakudadhu, lekapothe -Ii kuda match avuthundhi
         pattern = r"Subsidiary Reservoir\s*-\s*I(?!i)"
     else:
         return rows[0]
@@ -180,23 +174,36 @@ def pick_row(driver, dam_name, rows):
             return r
     raise Exception(f"{dam_name} exact row dorakaledhu")
 
-def get_dam(driver, dam_name, search_name):
+def type_search(driver, search_name):
     box = find_search_box(driver)
     if not box:
         raise Exception("Search box ledhu")
     driver.execute_script("arguments[0].click();", box)
+    time.sleep(1)
     box.send_keys(Keys.CONTROL, "a")
     box.send_keys(Keys.DELETE)
     box.clear()
-    box.send_keys(search_name)
+    time.sleep(2)
+    wait_overlay(driver)
+    for ch in search_name:
+        box.send_keys(ch)
+        time.sleep(0.15)
 
+def get_dam(driver, dam_name, search_name):
+    type_search(driver, search_name)
     rows = []
-    for _ in range(20):
+    first_word = search_name.split()[0]
+    for i in range(40):
         time.sleep(1)
         wait_overlay(driver)
         rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
+        if not rows:
+            rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{first_word}')]")
         if rows:
             break
+        if i in (14, 27):
+            print("Rows raledhu, malli type chesthunna", flush=True)
+            type_search(driver, search_name)
     print(f"Rows: {len(rows)}", flush=True)
     if not rows:
         raise Exception("Row dorakaledhu")
@@ -218,7 +225,6 @@ def get_dam(driver, dam_name, search_name):
     click_text(driver, "Trend")
     wait_overlay(driver)
 
-    # Correct dam data vache varaku wait, pazha data teesukodhu
     for i in range(30):
         body = driver.find_element(By.TAG_NAME, "body").text
         days = parse_trend(body)
@@ -241,7 +247,14 @@ def main():
     opt.add_argument("--disable-gpu")
     opt.add_argument("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
     driver = webdriver.Chrome(options=opt)
+    # Pazha manchi data load chesthundhi, error vasthe adhe untundhi
     result = {}
+    if os.path.exists('apwrims_daily.json'):
+        try:
+            with open('apwrims_daily.json', encoding='utf-8') as f:
+                result = json.load(f).get("dams", {})
+        except:
+            result = {}
     try:
         driver.get(URL)
         time.sleep(15)
@@ -258,8 +271,7 @@ def main():
                     break
                 except Exception as e:
                     print(f"Try {attempt+1} ERROR:", str(e)[:120], flush=True)
-                    result[dam_name] = {"search": search_name, "clicked": False,
-                                        "error": str(e)[:200]}
+                    # Error ni JSON lo rayadhu, pazha data ne untundhi
                     wait_overlay(driver)
                     go_back(driver)
             if not go_back(driver):
