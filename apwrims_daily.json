@@ -1,119 +1,119 @@
 {
-  "end_date": "20260915",
+  "end_date": "20261229",
   "dams": {
     "Pincha": {
       "search": "Pincha",
       "clicked": true,
       "days": [
         {
-          "date": "15-09-2026",
+          "date": "29-12-2026",
           "releases": {
             "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
+            "Pincha Project-losses": "3",
             "Pincha Project-spillway": "0",
             "Pincha Project-inflow From Catchment": "0",
             "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "2",
+            "Pincha Project-right Canal": "1",
             "Pincha Project-drinking": "0"
           },
-          "level_ft": "979.80",
-          "storage_tmc": "0.06",
+          "level_ft": "982.37",
+          "storage_tmc": "0.08",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "4"
         },
         {
-          "date": "14-09-2026",
+          "date": "28-12-2026",
           "releases": {
             "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
+            "Pincha Project-losses": "3",
             "Pincha Project-spillway": "0",
             "Pincha Project-inflow From Catchment": "0",
             "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "2",
+            "Pincha Project-right Canal": "1",
             "Pincha Project-drinking": "0"
           },
-          "level_ft": "979.85",
-          "storage_tmc": "0.06",
+          "level_ft": "982.40",
+          "storage_tmc": "0.08",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "4"
         },
         {
-          "date": "13-09-2026",
+          "date": "27-12-2026",
           "releases": {
             "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "3",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "2",
-            "Pincha Project-drinking": "0"
-          },
-          "level_ft": "979.85",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "3",
-          "outflow_cusecs": "3"
-        },
-        {
-          "date": "12-09-2026",
-          "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
+            "Pincha Project-losses": "3",
             "Pincha Project-spillway": "0",
             "Pincha Project-inflow From Catchment": "0",
             "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "2",
+            "Pincha Project-right Canal": "1",
             "Pincha Project-drinking": "0"
           },
-          "level_ft": "979.85",
-          "storage_tmc": "0.06",
+          "level_ft": "982.42",
+          "storage_tmc": "0.08",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "4"
         },
         {
-          "date": "11-09-2026",
+          "date": "26-12-2026",
           "releases": {
             "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
+            "Pincha Project-losses": "3",
             "Pincha Project-spillway": "0",
             "Pincha Project-inflow From Catchment": "0",
             "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "2",
+            "Pincha Project-right Canal": "1",
             "Pincha Project-drinking": "0"
           },
-          "level_ft": "979.90",
-          "storage_tmc": "0.06",
+          "level_ft": "982.47",
+          "storage_tmc": "0.08",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "4"
         },
         {
-          "date": "10-09-2026",
+          "date": "25-12-2026",
           "releases": {
             "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
+            "Pincha Project-losses": "3",
             "Pincha Project-spillway": "0",
             "Pincha Project-inflow From Catchment": "0",
             "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "2",
+            "Pincha Project-right Canal": "1",
             "Pincha Project-drinking": "0"
           },
-          "level_ft": "979.95",
-          "storage_tmc": "0.06",
+          "level_ft": "982.50",
+          "storage_tmc": "0.08",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "4"
         },
         {
-          "date": "09-09-2026",
+          "date": "24-12-2026",
           "releases": {
             "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
+            "Pincha Project-losses": "3",
             "Pincha Project-spillway": "0",
             "Pincha Project-inflow From Catchment": "0",
             "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "2",
+            "Pincha Project-right Canal": "1",
             "Pincha Project-drinking": "0"
           },
-          "level_ft": "980.00",
-          "storage_tmc": "0.06",
+          "level_ft": "982.55",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "23-12-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "2",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "0",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "1",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.60",
+          "storage_tmc": "0.08",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
         }
@@ -124,123 +124,123 @@
       "clicked": true,
       "days": [
         {
-          "date": "15-09-2026",
-          "releases": {
-            "Gandikota Reservoir-inflow_split": "2,450",
-            "Gandikota Reservoir-gnss Main Canal": "0",
-            "Gandikota Reservoir-evaporation Losses": "130",
-            "Gandikota Reservoir-inflow From Catchment": "0",
-            "Gandikota Reservoir-gkli": "0",
-            "Gandikota Reservoir-drinking": "20",
-            "Gandikota Reservoir-mylavaram Reservoir": "0",
-            "Gandikota Reservoir-gandikota Cbr": "0"
-          },
-          "level_ft": "683.79",
-          "storage_tmc": "14.14",
-          "inflow_cusecs": "2,450",
-          "outflow_cusecs": "150"
-        },
-        {
-          "date": "14-09-2026",
-          "releases": {
-            "Gandikota Reservoir-inflow_split": "1,800",
-            "Gandikota Reservoir-gnss Main Canal": "0",
-            "Gandikota Reservoir-evaporation Losses": "130",
-            "Gandikota Reservoir-inflow From Catchment": "0",
-            "Gandikota Reservoir-gkli": "0",
-            "Gandikota Reservoir-drinking": "20",
-            "Gandikota Reservoir-mylavaram Reservoir": "0",
-            "Gandikota Reservoir-gandikota Cbr": "0"
-          },
-          "level_ft": "683.66",
-          "storage_tmc": "13.99",
-          "inflow_cusecs": "1,800",
-          "outflow_cusecs": "150"
-        },
-        {
-          "date": "13-09-2026",
+          "date": "29-12-2026",
           "releases": {
             "Gandikota Reservoir-inflow_split": "0",
             "Gandikota Reservoir-gnss Main Canal": "0",
-            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-evaporation Losses": "80",
             "Gandikota Reservoir-inflow From Catchment": "0",
-            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-gkli": "330",
             "Gandikota Reservoir-drinking": "20",
             "Gandikota Reservoir-mylavaram Reservoir": "0",
-            "Gandikota Reservoir-gandikota Cbr": "0"
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
           },
-          "level_ft": "683.59",
-          "storage_tmc": "13.92",
+          "level_ft": "684.17",
+          "storage_tmc": "14.59",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "150"
+          "outflow_cusecs": "1,430"
         },
         {
-          "date": "12-09-2026",
+          "date": "28-12-2026",
           "releases": {
             "Gandikota Reservoir-inflow_split": "0",
             "Gandikota Reservoir-gnss Main Canal": "0",
-            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-evaporation Losses": "80",
             "Gandikota Reservoir-inflow From Catchment": "0",
-            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-gkli": "330",
             "Gandikota Reservoir-drinking": "20",
             "Gandikota Reservoir-mylavaram Reservoir": "0",
-            "Gandikota Reservoir-gandikota Cbr": "0"
+            "Gandikota Reservoir-gandikota Cbr": "960"
           },
-          "level_ft": "683.59",
-          "storage_tmc": "13.93",
+          "level_ft": "684.27",
+          "storage_tmc": "14.71",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "150"
+          "outflow_cusecs": "1,390"
         },
         {
-          "date": "11-09-2026",
+          "date": "27-12-2026",
           "releases": {
             "Gandikota Reservoir-inflow_split": "0",
             "Gandikota Reservoir-gnss Main Canal": "0",
-            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-evaporation Losses": "80",
             "Gandikota Reservoir-inflow From Catchment": "0",
-            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-gkli": "330",
             "Gandikota Reservoir-drinking": "20",
             "Gandikota Reservoir-mylavaram Reservoir": "0",
-            "Gandikota Reservoir-gandikota Cbr": "0"
+            "Gandikota Reservoir-gandikota Cbr": "960"
           },
-          "level_ft": "683.61",
-          "storage_tmc": "13.94",
+          "level_ft": "684.40",
+          "storage_tmc": "14.83",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "150"
+          "outflow_cusecs": "1,390"
         },
         {
-          "date": "10-09-2026",
+          "date": "26-12-2026",
           "releases": {
             "Gandikota Reservoir-inflow_split": "0",
             "Gandikota Reservoir-gnss Main Canal": "0",
-            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-evaporation Losses": "80",
             "Gandikota Reservoir-inflow From Catchment": "0",
-            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-gkli": "330",
             "Gandikota Reservoir-drinking": "20",
             "Gandikota Reservoir-mylavaram Reservoir": "0",
-            "Gandikota Reservoir-gandikota Cbr": "0"
+            "Gandikota Reservoir-gandikota Cbr": "960"
           },
-          "level_ft": "683.61",
-          "storage_tmc": "13.96",
+          "level_ft": "684.50",
+          "storage_tmc": "14.95",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "150"
+          "outflow_cusecs": "1,390"
         },
         {
-          "date": "09-09-2026",
+          "date": "25-12-2026",
           "releases": {
             "Gandikota Reservoir-inflow_split": "0",
             "Gandikota Reservoir-gnss Main Canal": "0",
-            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-evaporation Losses": "80",
             "Gandikota Reservoir-inflow From Catchment": "0",
-            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "960"
+          },
+          "level_ft": "684.61",
+          "storage_tmc": "15.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,390"
+        },
+        {
+          "date": "24-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "960"
+          },
+          "level_ft": "684.73",
+          "storage_tmc": "15.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,390"
+        },
+        {
+          "date": "23-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
             "Gandikota Reservoir-drinking": "20",
             "Gandikota Reservoir-mylavaram Reservoir": "0",
             "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "683.63",
-          "storage_tmc": "13.97",
+          "level_ft": "684.81",
+          "storage_tmc": "15.31",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "150"
+          "outflow_cusecs": "430"
         }
       ]
     },
@@ -249,7 +249,7 @@
       "clicked": true,
       "days": [
         {
-          "date": "15-09-2026",
+          "date": "29-12-2026",
           "releases": {
             "Buggavanka Reservoir-losses": "3",
             "Buggavanka Reservoir-inflow_split": "0",
@@ -258,13 +258,13 @@
             "Buggavanka Reservoir-spillway": "0",
             "Buggavanka Reservoir-right Canal": "0"
           },
-          "level_ft": "577.90",
-          "storage_tmc": "0.08",
+          "level_ft": "574.80",
+          "storage_tmc": "0.06",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
         },
         {
-          "date": "14-09-2026",
+          "date": "28-12-2026",
           "releases": {
             "Buggavanka Reservoir-losses": "3",
             "Buggavanka Reservoir-inflow_split": "0",
@@ -273,13 +273,13 @@
             "Buggavanka Reservoir-spillway": "0",
             "Buggavanka Reservoir-right Canal": "0"
           },
-          "level_ft": "577.90",
-          "storage_tmc": "0.08",
+          "level_ft": "574.80",
+          "storage_tmc": "0.06",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
         },
         {
-          "date": "13-09-2026",
+          "date": "27-12-2026",
           "releases": {
             "Buggavanka Reservoir-losses": "3",
             "Buggavanka Reservoir-inflow_split": "0",
@@ -288,13 +288,13 @@
             "Buggavanka Reservoir-spillway": "0",
             "Buggavanka Reservoir-right Canal": "0"
           },
-          "level_ft": "577.90",
-          "storage_tmc": "0.09",
+          "level_ft": "575.00",
+          "storage_tmc": "0.07",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
         },
         {
-          "date": "12-09-2026",
+          "date": "26-12-2026",
           "releases": {
             "Buggavanka Reservoir-losses": "3",
             "Buggavanka Reservoir-inflow_split": "0",
@@ -303,13 +303,13 @@
             "Buggavanka Reservoir-spillway": "0",
             "Buggavanka Reservoir-right Canal": "0"
           },
-          "level_ft": "578.10",
-          "storage_tmc": "0.09",
+          "level_ft": "575.00",
+          "storage_tmc": "0.07",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
         },
         {
-          "date": "11-09-2026",
+          "date": "25-12-2026",
           "releases": {
             "Buggavanka Reservoir-losses": "3",
             "Buggavanka Reservoir-inflow_split": "0",
@@ -318,13 +318,13 @@
             "Buggavanka Reservoir-spillway": "0",
             "Buggavanka Reservoir-right Canal": "0"
           },
-          "level_ft": "578.10",
-          "storage_tmc": "0.09",
+          "level_ft": "575.00",
+          "storage_tmc": "0.07",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
         },
         {
-          "date": "10-09-2026",
+          "date": "24-12-2026",
           "releases": {
             "Buggavanka Reservoir-losses": "3",
             "Buggavanka Reservoir-inflow_split": "0",
@@ -333,13 +333,13 @@
             "Buggavanka Reservoir-spillway": "0",
             "Buggavanka Reservoir-right Canal": "0"
           },
-          "level_ft": "578.20",
-          "storage_tmc": "0.09",
+          "level_ft": "575.00",
+          "storage_tmc": "0.07",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
         },
         {
-          "date": "09-09-2026",
+          "date": "23-12-2026",
           "releases": {
             "Buggavanka Reservoir-losses": "3",
             "Buggavanka Reservoir-inflow_split": "0",
@@ -348,8 +348,8 @@
             "Buggavanka Reservoir-spillway": "0",
             "Buggavanka Reservoir-right Canal": "0"
           },
-          "level_ft": "578.20",
-          "storage_tmc": "0.09",
+          "level_ft": "575.00",
+          "storage_tmc": "0.07",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
         }
@@ -360,60 +360,60 @@
       "clicked": true,
       "days": [
         {
-          "date": "15-09-2026",
+          "date": "29-12-2026",
           "releases": {},
-          "level_ft": "1363.58",
-          "storage_tmc": "2.99",
+          "level_ft": "1357.87",
+          "storage_tmc": "2.43",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "160"
+          "outflow_cusecs": "20"
         },
         {
-          "date": "14-09-2026",
+          "date": "28-12-2026",
           "releases": {},
-          "level_ft": "1363.58",
-          "storage_tmc": "2.99",
+          "level_ft": "1357.87",
+          "storage_tmc": "2.43",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "160"
+          "outflow_cusecs": "20"
         },
         {
-          "date": "13-09-2026",
+          "date": "27-12-2026",
           "releases": {},
-          "level_ft": "1363.74",
-          "storage_tmc": "3.01",
+          "level_ft": "1357.90",
+          "storage_tmc": "2.44",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "160"
+          "outflow_cusecs": "20"
         },
         {
-          "date": "12-09-2026",
+          "date": "26-12-2026",
           "releases": {},
-          "level_ft": "1363.87",
-          "storage_tmc": "3.02",
+          "level_ft": "1357.94",
+          "storage_tmc": "2.44",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "160"
+          "outflow_cusecs": "20"
         },
         {
-          "date": "11-09-2026",
+          "date": "25-12-2026",
           "releases": {},
-          "level_ft": "1364.04",
-          "storage_tmc": "3.04",
+          "level_ft": "1357.94",
+          "storage_tmc": "2.44",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "160"
+          "outflow_cusecs": "20"
         },
         {
-          "date": "10-09-2026",
+          "date": "24-12-2026",
           "releases": {},
-          "level_ft": "1364.24",
-          "storage_tmc": "3.06",
+          "level_ft": "1357.97",
+          "storage_tmc": "2.44",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "140"
+          "outflow_cusecs": "20"
         },
         {
-          "date": "09-09-2026",
+          "date": "23-12-2026",
           "releases": {},
-          "level_ft": "1364.37",
-          "storage_tmc": "3.07",
+          "level_ft": "1357.97",
+          "storage_tmc": "2.44",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "140"
+          "outflow_cusecs": "20"
         }
       ]
     },
@@ -422,109 +422,109 @@
       "clicked": true,
       "days": [
         {
-          "date": "15-09-2026",
+          "date": "29-12-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "960",
+            "Chitravati Balancing Reservoir-drinking": "50",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "200"
+          },
+          "level_ft": "949.88",
+          "storage_tmc": "2.67",
+          "inflow_cusecs": "960",
+          "outflow_cusecs": "252"
+        },
+        {
+          "date": "28-12-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "960",
+            "Chitravati Balancing Reservoir-drinking": "50",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "200"
+          },
+          "level_ft": "949.65",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "960",
+          "outflow_cusecs": "252"
+        },
+        {
+          "date": "27-12-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "960",
+            "Chitravati Balancing Reservoir-drinking": "50",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "200"
+          },
+          "level_ft": "949.39",
+          "storage_tmc": "2.58",
+          "inflow_cusecs": "960",
+          "outflow_cusecs": "252"
+        },
+        {
+          "date": "26-12-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "960",
+            "Chitravati Balancing Reservoir-drinking": "50",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "200"
+          },
+          "level_ft": "949.06",
+          "storage_tmc": "2.53",
+          "inflow_cusecs": "960",
+          "outflow_cusecs": "252"
+        },
+        {
+          "date": "25-12-2026",
           "releases": {
             "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-drinking": "50",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "200"
+          },
+          "level_ft": "948.86",
+          "storage_tmc": "2.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "252"
+        },
+        {
+          "date": "24-12-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "50",
             "Chitravati Balancing Reservoir-inflow From Catchment": "0",
             "Chitravati Balancing Reservoir-spillway": "0",
             "Chitravati Balancing Reservoir-ucil": "2",
             "Chitravati Balancing Reservoir-rmc": "0"
           },
-          "level_ft": "954.37",
-          "storage_tmc": "3.47",
+          "level_ft": "949.06",
+          "storage_tmc": "2.53",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "40"
+          "outflow_cusecs": "52"
         },
         {
-          "date": "14-09-2026",
+          "date": "23-12-2026",
           "releases": {
             "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-drinking": "50",
             "Chitravati Balancing Reservoir-inflow From Catchment": "0",
             "Chitravati Balancing Reservoir-spillway": "0",
             "Chitravati Balancing Reservoir-ucil": "2",
             "Chitravati Balancing Reservoir-rmc": "0"
           },
-          "level_ft": "954.41",
-          "storage_tmc": "3.47",
+          "level_ft": "949.09",
+          "storage_tmc": "2.54",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "40"
-        },
-        {
-          "date": "13-09-2026",
-          "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "38",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "30"
-          },
-          "level_ft": "954.47",
-          "storage_tmc": "3.38",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "70"
-        },
-        {
-          "date": "12-09-2026",
-          "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "38",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "30"
-          },
-          "level_ft": "954.54",
-          "storage_tmc": "3.50",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "70"
-        },
-        {
-          "date": "11-09-2026",
-          "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "38",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "30"
-          },
-          "level_ft": "954.57",
-          "storage_tmc": "3.50",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "70"
-        },
-        {
-          "date": "10-09-2026",
-          "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "38",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "30"
-          },
-          "level_ft": "954.63",
-          "storage_tmc": "3.52",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "70"
-        },
-        {
-          "date": "09-09-2026",
-          "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "38",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "180"
-          },
-          "level_ft": "954.77",
-          "storage_tmc": "3.55",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "220"
+          "outflow_cusecs": "52"
         }
       ]
     },
@@ -533,123 +533,123 @@
       "clicked": true,
       "days": [
         {
-          "date": "15-09-2026",
+          "date": "29-12-2026",
           "releases": {
             "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
-            "Mylavaram(pennar) Reservoir-north Canal": "10",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
             "Mylavaram(pennar) Reservoir-rtpp": "36",
             "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
             "Mylavaram(pennar) Reservoir-drinking": "28",
             "Mylavaram(pennar) Reservoir-spillway": "0",
             "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "632.12",
-          "storage_tmc": "1.74",
+          "level_ft": "633.43",
+          "storage_tmc": "1.90",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "229"
+          "outflow_cusecs": "224"
         },
         {
-          "date": "14-09-2026",
+          "date": "28-12-2026",
           "releases": {
             "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
-            "Mylavaram(pennar) Reservoir-north Canal": "10",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
             "Mylavaram(pennar) Reservoir-rtpp": "36",
             "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
             "Mylavaram(pennar) Reservoir-drinking": "28",
             "Mylavaram(pennar) Reservoir-spillway": "0",
             "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "632.22",
-          "storage_tmc": "1.75",
+          "level_ft": "633.60",
+          "storage_tmc": "1.92",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "229"
+          "outflow_cusecs": "224"
         },
         {
-          "date": "13-09-2026",
+          "date": "27-12-2026",
           "releases": {
             "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
-            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
             "Mylavaram(pennar) Reservoir-rtpp": "36",
             "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
             "Mylavaram(pennar) Reservoir-drinking": "28",
             "Mylavaram(pennar) Reservoir-spillway": "0",
             "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "632.35",
-          "storage_tmc": "1.76",
+          "level_ft": "633.76",
+          "storage_tmc": "1.94",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "269"
+          "outflow_cusecs": "224"
         },
         {
-          "date": "12-09-2026",
+          "date": "26-12-2026",
           "releases": {
             "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
-            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
             "Mylavaram(pennar) Reservoir-rtpp": "36",
             "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
             "Mylavaram(pennar) Reservoir-drinking": "28",
             "Mylavaram(pennar) Reservoir-spillway": "0",
             "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "632.48",
-          "storage_tmc": "1.78",
+          "level_ft": "633.92",
+          "storage_tmc": "1.96",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "269"
+          "outflow_cusecs": "224"
         },
         {
-          "date": "11-09-2026",
+          "date": "25-12-2026",
           "releases": {
             "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
-            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
             "Mylavaram(pennar) Reservoir-rtpp": "36",
             "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
             "Mylavaram(pennar) Reservoir-drinking": "28",
             "Mylavaram(pennar) Reservoir-spillway": "0",
             "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "632.58",
-          "storage_tmc": "1.79",
+          "level_ft": "634.09",
+          "storage_tmc": "1.98",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "269"
+          "outflow_cusecs": "224"
         },
         {
-          "date": "10-09-2026",
+          "date": "24-12-2026",
           "releases": {
             "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
-            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
             "Mylavaram(pennar) Reservoir-rtpp": "36",
             "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
             "Mylavaram(pennar) Reservoir-drinking": "28",
             "Mylavaram(pennar) Reservoir-spillway": "0",
             "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "632.71",
-          "storage_tmc": "1.81",
+          "level_ft": "634.25",
+          "storage_tmc": "2.00",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "269"
+          "outflow_cusecs": "339"
         },
         {
-          "date": "09-09-2026",
+          "date": "23-12-2026",
           "releases": {
             "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
-            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
             "Mylavaram(pennar) Reservoir-rtpp": "36",
             "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
             "Mylavaram(pennar) Reservoir-drinking": "28",
             "Mylavaram(pennar) Reservoir-spillway": "0",
             "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "632.84",
-          "storage_tmc": "1.82",
+          "level_ft": "634.51",
+          "storage_tmc": "2.02",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "269"
+          "outflow_cusecs": "339"
         }
       ]
     },
