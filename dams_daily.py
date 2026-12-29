@@ -104,7 +104,7 @@ def parse_trend(body):
         days.append(day)
     return days
 
-def data_correct(dam_name, days):
+def data_correct(dam_name, days, body=""):
     if not days:
         return False
     expected = EXPECTED[dam_name]
@@ -112,7 +112,13 @@ def data_correct(dam_name, days):
         keys = " ".join(day["releases"].keys()).lower()
         if expected in keys:
             return True
-    if dam_name == "Veligallu" and all(not d["releases"] for d in days):
+    # Old years lo releases breakup undadhu.
+    # Trend pai dam peru undha ani check cheyyali.
+    for line in body.split("\n"):
+        line = line.strip().lower()
+        if expected in line and "reservoir" in line:
+            return bool(days[0].get("level_ft"))
+    if all(not d["releases"] for d in days):
         return bool(days[0].get("level_ft"))
     return False
 
@@ -226,7 +232,7 @@ def get_dam(driver, dam_name, search_name):
     for i in range(30):
         body = driver.find_element(By.TAG_NAME, "body").text
         days = parse_trend(body)
-        if data_correct(dam_name, days):
+        if data_correct(dam_name, days, body):
             print(f"Correct data vachindhi ({i}s wait)", flush=True)
             return days
         if i % 5 == 4:
