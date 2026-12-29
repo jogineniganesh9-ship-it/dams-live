@@ -307,8 +307,10 @@ def main():
     else:
         end = datetime.strptime(
             os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d")), "%Y%m%d")
-        start = datetime.strptime(
-            os.environ.get("START_DATE", "20260601"), "%Y%m%d")
+         if os.environ.get("START_DATE"):
+            start = datetime.strptime(os.environ["START_DATE"], "%Y%m%d")
+        else:
+            start = end - timedelta(days=6)
         out_path = "apwrims_daily.json"
 
     result = load_result(out_path)
