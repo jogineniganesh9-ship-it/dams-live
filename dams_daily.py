@@ -1,4 +1,4 @@
-# dams_daily.py - APWRIMS Daily + Backfill (7 days choppuna)
+# dams_daily.py - APWRIMS Daily + Backfill (6 days choppuna)
 import time, os, json, re
 from datetime import datetime, timedelta
 from selenium import webdriver
@@ -289,8 +289,6 @@ def expected_dates(start, end):
     return dates
 
 def missing_dates(result, start, end):
-    # Anni dates vachaya ledha check chesthundhi.
-    # Data ne leni dam ni vadilesthundhi.
     want = expected_dates(start, end)
     missing = {}
     for dam_name in DAMS:
@@ -303,11 +301,8 @@ def missing_dates(result, start, end):
             missing[dam_name] = miss
     return missing
 
-def scrape_window(driver, start, end, result):
-    # Trend konni sarlu modhati date chupinchadhu,
-    # andhuke okka roju mundhu nunchi adugutham
-    url_start = start - timedelta(days=1)
-    url = make_url(url_start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
+def scrape_window(driver, start, end, result, only_dams=None):
+    url = make_url(start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
     print(f"\n##### {start.date()} to {end.date()} #####", flush=True)
     print("URL:", url, flush=True)
     driver.get(url)
@@ -316,7 +311,9 @@ def scrape_window(driver, start, end, result):
     time.sleep(1)
     open_data(driver)
 
-    for dam_name, search_name in DAMS.items():
+    dams = only_dams if only_dams else list(DAMS.keys())
+    for dam_name in dams:
+        search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
         for attempt in range(3):
             try:
@@ -334,10 +331,32 @@ def scrape_window(driver, start, end, result):
             time.sleep(15)
             open_data(driver)
 
+def fill_missing(driver, result, start, end, out_path):
+    # Miss ayina date kosam matrame, aa dam matrame malli adugutham
+    for round_no in range(2):
+        missing = missing_dates(result, start, end)
+        if not missing:
+            print("MISS ayina dates levu, anni vachayi", flush=True)
+            return
+        print(f"MISS ayina dates (round {round_no+1}):", missing, flush=True)
+        for dam_name, miss in missing.items():
+            for date_str in miss:
+                day = datetime.strptime(date_str, "%d-%m-%Y")
+                print(f"\n--- {dam_name} {date_str} kosam malli ---",
+                      flush=True)
+                scrape_window(driver, day - timedelta(days=1),
+                              day + timedelta(days=1), result,
+                              only_dams=[dam_name])
+                save_result(out_path, result)
+    missing = missing_dates(result, start, end)
+    print("Inka MISS ayina dates:", missing if missing else "levu",
+          flush=True)
+
 def windows(start, end):
+    # 6 rojulu choppuna
     cur = start
     while cur <= end:
-        win_end = min(cur + timedelta(days=6), end)
+        win_end = min(cur + timedelta(days=5), end)
         yield cur, win_end
         cur = win_end + timedelta(days=1)
 
@@ -356,7 +375,7 @@ def main():
         if os.environ.get("START_DATE"):
             start = datetime.strptime(os.environ["START_DATE"], "%Y%m%d")
         else:
-            start = end - timedelta(days=6)
+            start = end - timedelta(days=5)
         out_path = "apwrims_daily.json"
 
     result = load_result(out_path)
@@ -372,16 +391,9 @@ def main():
     driver = webdriver.Chrome(options=opt)
     try:
         for win_start, win_end in windows(start, end):
-            for attempt in range(3):
-                scrape_window(driver, win_start, win_end, result)
-                save_result(out_path, result)
-                missing = missing_dates(result, win_start, win_end)
-                if not missing:
-                    print("MISS ayina dates levu, anni vachayi", flush=True)
-                    break
-                print("MISS ayina dates:", missing, flush=True)
-                if attempt < 2:
-                    print("Malli try chesthunna...", flush=True)
+            scrape_window(driver, win_start, win_end, result)
+            save_result(out_path, result)
+            fill_missing(driver, result, win_start, win_end, out_path)
     finally:
         driver.quit()
 
