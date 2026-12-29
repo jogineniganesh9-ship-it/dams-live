@@ -332,7 +332,8 @@ def scrape_window(driver, start, end, result, only_dams=None):
             open_data(driver)
 
 def fill_missing(driver, result, start, end, out_path):
-    # Miss ayina date kosam matrame, aa dam matrame malli adugutham
+    # Miss ayina date ni END DATE ga isthe vasthundhi,
+    # andhuke aa date varaku 6 rojulu adugutham
     for round_no in range(2):
         missing = missing_dates(result, start, end)
         if not missing:
@@ -342,11 +343,10 @@ def fill_missing(driver, result, start, end, out_path):
         for dam_name, miss in missing.items():
             for date_str in miss:
                 day = datetime.strptime(date_str, "%d-%m-%Y")
-                print(f"\n--- {dam_name} {date_str} kosam malli ---",
+                print(f"\n--- {dam_name} {date_str} end date ga ---",
                       flush=True)
-                scrape_window(driver, day - timedelta(days=1),
-                              day + timedelta(days=1), result,
-                              only_dams=[dam_name])
+                scrape_window(driver, day - timedelta(days=5), day,
+                              result, only_dams=[dam_name])
                 save_result(out_path, result)
     missing = missing_dates(result, start, end)
     print("Inka MISS ayina dates:", missing if missing else "levu",
