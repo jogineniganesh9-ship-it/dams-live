@@ -282,7 +282,6 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
     wait_overlay(driver)
     time.sleep(2)
 
-    # Trend ni 3 sarlu varaku click cheyyali, appude poorthi data vasthundhi
     days = []
     body = ""
     for click_try in range(3):
@@ -437,7 +436,6 @@ def scrape_window(driver, start, end, result, only_dams=None):
     time.sleep(1)
     open_data(driver)
 
-    # Start date radhu kabatti, ravalsina dates end-start
     expected_days = max((end - start).days, 1)
     for dam_name in todo:
         search_name = DAMS[dam_name]
@@ -478,6 +476,10 @@ def fill_missing(driver, result, start, end, out_path):
     print_missing(result, start, end, "Okasari vethikina taruvatha")
 
 def windows(start, end):
+    # Start, end okate date ayithe, danni end date ga petti 7 days search
+    if start == end:
+        yield start - timedelta(days=6), end
+        return
     # Data vachina chivari date ne taruvatha window start ga teesukuntundhi
     cur = start
     while cur < end:
