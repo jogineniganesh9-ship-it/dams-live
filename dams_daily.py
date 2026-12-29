@@ -36,6 +36,12 @@ EXPECTED = {
     "TGP SR-II": "subsidiary reservoir -ii-",
 }
 
+# Ee dams ki ee date nunchi matrame data undhi, anthakumundu No Data
+DATA_FROM = {
+    "Vamikonda Sagar": datetime(2019, 8, 2),
+    "Sarvaraya Sagar": datetime(2019, 8, 4),
+}
+
 def make_url(start, end):
     return (
         "https://apwrims.ap.gov.in/gis/reservoir"
@@ -73,18 +79,7 @@ def click_text(driver, text):
     print(f"Click dorakaledhu: {text}", flush=True)
     return False
 
-def parse_trend(body):
-    dates, rows = [], {}
-    for line in body.split("\n"):
-        line = line.strip()
-        if line.startswith("Reservoir Details") and "-" in line:
-            found = re.findall(r"\d{2}-\d{2}-\d{4}", line)
-            if len(found) > 1:
-                dates = found
-        elif "(feet)" in line or "(T.M.C)" in line or "(Cusecs)" in line:
-            m = re.match(r"(.+?\((?:feet|T\.M\.C|Cusecs)\))\s+([\d.,\s-]+)$", line)
-            if m:
-                rows[m.group(1)] = m.group(2).split()
+def build_days(dates, rows):
     days = []
     for i, date in enumerate(dates):
         day = {"date": date, "releases": {}}
@@ -103,6 +98,61 @@ def parse_trend(body):
                 day["releases"][name.replace(" (Cusecs)", "")] = vals[i]
         days.append(day)
     return days
+
+def parse_trend(body):
+    dates, rows = [], {}
+    for line in body.split("\n"):
+        line = line.strip()
+        if line.startswith("Reservoir Details") and "-" in line:
+            found = re.findall(r"\d{2}-\d{2}-\d{4}", line)
+            if len(found) > 1:
+                dates = found
+        elif "(feet)" in line or "(T.M.C)" in line or "(Cusecs)" in line:
+            m = re.match(r"(.+?\((?:feet|T\.M\.C|Cusecs)\))\s+([\d.,\s-]+)$", line)
+            if m:
+                rows[m.group(1)] = m.group(2).split()
+    days = build_days(dates, rows)
+    if days and days[0].get("level_ft"):
+        return days
+
+    # Pincha laaga dates, values vere lines lo vasthe ee vidhamga chadavali
+    lines = [l.strip() for l in body.split("\n") if l.strip()]
+    start = 0
+    for i, line in enumerate(lines):
+        if line.startswith("Reservoir Details"):
+            start = i
+            break
+    lines = lines[start:]
+
+    dates = []
+    for line in lines:
+        for d in re.findall(r"\d{2}-\d{2}-\d{4}", line):
+            if d not in dates:
+                dates.append(d)
+        if dates and ("(feet)" in line or "(T.M.C)" in line):
+            break
+    if not dates:
+        return days
+
+    rows = {}
+    i = 0
+    while i < len(lines):
+        m = re.match(r"^(.+?\((?:feet|T\.M\.C|Cusecs)\))$", lines[i])
+        if not m:
+            i += 1
+            continue
+        label = m.group(1)
+        vals = []
+        i += 1
+        while i < len(lines) and len(vals) < len(dates):
+            if re.match(r"^-?[\d,]+(\.\d+)?$", lines[i]) or lines[i] == "-":
+                vals.append(lines[i])
+                i += 1
+            else:
+                break
+        if vals:
+            rows[label] = vals
+    return build_days(dates, rows)
 
 def header_matches(dam_name, search_name, body):
     expected = EXPECTED[dam_name]
@@ -238,6 +288,12 @@ def get_dam(driver, dam_name, search_name):
         if data_correct(dam_name, days, body, search_name):
             print(f"Correct data vachindhi ({i}s wait)", flush=True)
             return days
+        if (i >= 5 and not days
+                and "No Data Available" in body
+                and header_matches(dam_name, search_name, body)):
+            print(f"{dam_name} ki ee dates lo No Data Available, vadilesthunna",
+                  flush=True)
+            return []
         if i % 5 == 4:
             print("Inka pazha data undhi, wait chesthunna...", flush=True)
         time.sleep(1)
@@ -287,7 +343,15 @@ def missing_dates(result, start, end):
     missing = {}
     for dam_name in DAMS:
         have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
-        miss = [d for d in want if d not in have]
+        miss = []
+        for d in want:
+            if d in have:
+                continue
+            # Data start date kanna mundhu dates miss kadhu
+            from_date = DATA_FROM.get(dam_name)
+            if from_date and datetime.strptime(d, "%d-%m-%Y") < from_date:
+                continue
+            miss.append(d)
         if miss:
             missing[dam_name] = miss
     return missing
@@ -303,23 +367,41 @@ def print_missing(result, start, end, title):
     return missing
 
 def dam_has_window_data(result, dam_name, start, end):
+    # Ee window motham data start date kanna mundhe ayithe search vadhu
+    from_date = DATA_FROM.get(dam_name)
+    if from_date and end < from_date:
+        return True
     # Search chesthe start date radhu, start+1 nunchi end varaku vasthundhi
-    # Aa dates anni already unte, malli search avasaram ledhu
     if start == end:
         want = expected_dates(start, end)
     else:
         want = expected_dates(start + timedelta(days=1), end)
+    if from_date:
+        want = [d for d in want
+                if datetime.strptime(d, "%d-%m-%Y") >= from_date]
     have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
     return all(d in have for d in want)
+
+def open_url(driver, url):
+    for attempt in range(5):
+        try:
+            driver.get(url)
+            return True
+        except Exception as e:
+            print(f"Page open kaledhu (try {attempt+1}/5): {str(e)[:100]}",
+                  flush=True)
+            time.sleep(30)
+    print("5 sarlu try chesina page open kaledhu, ee window vadilesthunna",
+          flush=True)
+    return False
 
 def scrape_window(driver, start, end, result, only_dams=None):
     dams = only_dams if only_dams else list(DAMS.keys())
 
-    # Already data unna dams ni teeseyandi
     todo = []
     for dam_name in dams:
         if dam_has_window_data(result, dam_name, start, end):
-            print(f"{dam_name}: ee dates data already undhi, search vadhu",
+            print(f"{dam_name}: ee dates data already undhi / data ledhu, search vadhu",
                   flush=True)
         else:
             todo.append(dam_name)
@@ -330,7 +412,8 @@ def scrape_window(driver, start, end, result, only_dams=None):
     url = make_url(start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
     print(f"\n##### {start.date()} to {end.date()} #####", flush=True)
     print("URL:", url, flush=True)
-    driver.get(url)
+    if not open_url(driver, url):
+        return
     time.sleep(15)
     driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
     time.sleep(1)
@@ -339,7 +422,6 @@ def scrape_window(driver, start, end, result, only_dams=None):
     for dam_name in todo:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
-        # Okasari matrame try, 2-3 sarlu vadhu
         try:
             days = get_dam(driver, dam_name, search_name)
             merge_days(result, dam_name, search_name, days)
@@ -351,13 +433,12 @@ def scrape_window(driver, start, end, result, only_dams=None):
             wait_overlay(driver)
             go_back(driver)
         if not go_back(driver):
-            driver.get(url)
+            if not open_url(driver, url):
+                return
             time.sleep(15)
             open_data(driver)
 
 def fill_missing(driver, result, start, end, out_path):
-    # Miss ayina date ni END DATE ga isthe vasthundhi
-    # Okka round matrame, 7 days gap tho
     missing = print_missing(result, start, end, "Miss dates kosam vethakadam")
     if not missing:
         return
@@ -377,7 +458,6 @@ def fill_missing(driver, result, start, end, out_path):
     print_missing(result, start, end, "Okasari vethikina taruvatha")
 
 def windows(start, end):
-    # 7 days gap: start nunchi start+6 varaku
     cur = start
     while cur <= end:
         win_end = min(cur + timedelta(days=6), end)
