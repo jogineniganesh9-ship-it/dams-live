@@ -1249,7 +1249,7 @@
       "clicked": true,
       "days": [
         {
-          "date": "15-09-2026",
+          "date": "09-09-2026",
           "releases": {
             "Vamikonda Sagar Reservoir-losses": "5",
             "Vamikonda Sagar Reservoir-lmc": "15",
@@ -1257,13 +1257,13 @@
             "Vamikonda Sagar Reservoir-inflow_split": "0",
             "Vamikonda Sagar Reservoir-rmc": "5"
           },
-          "level_ft": "640.62",
-          "storage_tmc": "0.58",
+          "level_ft": "640.83",
+          "storage_tmc": "0.59",
           "inflow_cusecs": "0",
           "outflow_cusecs": "25"
         },
         {
-          "date": "14-09-2026",
+          "date": "10-09-2026",
           "releases": {
             "Vamikonda Sagar Reservoir-losses": "5",
             "Vamikonda Sagar Reservoir-lmc": "15",
@@ -1271,13 +1271,13 @@
             "Vamikonda Sagar Reservoir-inflow_split": "0",
             "Vamikonda Sagar Reservoir-rmc": "5"
           },
-          "level_ft": "640.66",
-          "storage_tmc": "0.58",
+          "level_ft": "640.80",
+          "storage_tmc": "0.59",
           "inflow_cusecs": "0",
           "outflow_cusecs": "25"
         },
         {
-          "date": "13-09-2026",
+          "date": "11-09-2026",
           "releases": {
             "Vamikonda Sagar Reservoir-losses": "5",
             "Vamikonda Sagar Reservoir-lmc": "15",
@@ -1285,7 +1285,7 @@
             "Vamikonda Sagar Reservoir-inflow_split": "0",
             "Vamikonda Sagar Reservoir-rmc": "5"
           },
-          "level_ft": "640.70",
+          "level_ft": "640.76",
           "storage_tmc": "0.58",
           "inflow_cusecs": "0",
           "outflow_cusecs": "25"
@@ -1305,7 +1305,7 @@
           "outflow_cusecs": "25"
         },
         {
-          "date": "11-09-2026",
+          "date": "13-09-2026",
           "releases": {
             "Vamikonda Sagar Reservoir-losses": "5",
             "Vamikonda Sagar Reservoir-lmc": "15",
@@ -1313,13 +1313,13 @@
             "Vamikonda Sagar Reservoir-inflow_split": "0",
             "Vamikonda Sagar Reservoir-rmc": "5"
           },
-          "level_ft": "640.76",
+          "level_ft": "640.70",
           "storage_tmc": "0.58",
           "inflow_cusecs": "0",
           "outflow_cusecs": "25"
         },
         {
-          "date": "10-09-2026",
+          "date": "14-09-2026",
           "releases": {
             "Vamikonda Sagar Reservoir-losses": "5",
             "Vamikonda Sagar Reservoir-lmc": "15",
@@ -1327,13 +1327,13 @@
             "Vamikonda Sagar Reservoir-inflow_split": "0",
             "Vamikonda Sagar Reservoir-rmc": "5"
           },
-          "level_ft": "640.80",
-          "storage_tmc": "0.59",
+          "level_ft": "640.66",
+          "storage_tmc": "0.58",
           "inflow_cusecs": "0",
           "outflow_cusecs": "25"
         },
         {
-          "date": "09-09-2026",
+          "date": "15-09-2026",
           "releases": {
             "Vamikonda Sagar Reservoir-losses": "5",
             "Vamikonda Sagar Reservoir-lmc": "15",
@@ -1341,8 +1341,8 @@
             "Vamikonda Sagar Reservoir-inflow_split": "0",
             "Vamikonda Sagar Reservoir-rmc": "5"
           },
-          "level_ft": "640.83",
-          "storage_tmc": "0.59",
+          "level_ft": "640.62",
+          "storage_tmc": "0.58",
           "inflow_cusecs": "0",
           "outflow_cusecs": "25"
         }
@@ -1353,7 +1353,7 @@
       "clicked": true,
       "days": [
         {
-          "date": "15-09-2026",
+          "date": "09-09-2026",
           "releases": {
             "Sarvaraja Sagar-rmc": "0",
             "Sarvaraja Sagar-inflow_split": "0",
@@ -1363,13 +1363,13 @@
             "Sarvaraja Sagar-surplus_weir": "0",
             "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "623.62",
+          "level_ft": "623.67",
           "storage_tmc": "0.29",
           "inflow_cusecs": "0",
           "outflow_cusecs": "5"
         },
         {
-          "date": "14-09-2026",
+          "date": "10-09-2026",
           "releases": {
             "Sarvaraja Sagar-rmc": "0",
             "Sarvaraja Sagar-inflow_split": "0",
@@ -1379,39 +1379,7 @@
             "Sarvaraja Sagar-surplus_weir": "0",
             "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "623.62",
-          "storage_tmc": "0.29",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "5"
-        },
-        {
-          "date": "13-09-2026",
-          "releases": {
-            "Sarvaraja Sagar-rmc": "0",
-            "Sarvaraja Sagar-inflow_split": "0",
-            "Sarvaraja Sagar-industries": "0",
-            "Sarvaraja Sagar-losses": "5",
-            "Sarvaraja Sagar-inflow From Catchment": "0",
-            "Sarvaraja Sagar-surplus_weir": "0",
-            "Sarvaraja Sagar-lmc": "0"
-          },
-          "level_ft": "623.64",
-          "storage_tmc": "0.29",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "5"
-        },
-        {
-          "date": "12-09-2026",
-          "releases": {
-            "Sarvaraja Sagar-rmc": "0",
-            "Sarvaraja Sagar-inflow_split": "0",
-            "Sarvaraja Sagar-industries": "0",
-            "Sarvaraja Sagar-losses": "5",
-            "Sarvaraja Sagar-inflow From Catchment": "0",
-            "Sarvaraja Sagar-surplus_weir": "0",
-            "Sarvaraja Sagar-lmc": "0"
-          },
-          "level_ft": "623.64",
+          "level_ft": "623.67",
           "storage_tmc": "0.29",
           "inflow_cusecs": "0",
           "outflow_cusecs": "5"
@@ -1433,7 +1401,7 @@
           "outflow_cusecs": "5"
         },
         {
-          "date": "10-09-2026",
+          "date": "12-09-2026",
           "releases": {
             "Sarvaraja Sagar-rmc": "0",
             "Sarvaraja Sagar-inflow_split": "0",
@@ -1443,13 +1411,13 @@
             "Sarvaraja Sagar-surplus_weir": "0",
             "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "623.67",
+          "level_ft": "623.64",
           "storage_tmc": "0.29",
           "inflow_cusecs": "0",
           "outflow_cusecs": "5"
         },
         {
-          "date": "09-09-2026",
+          "date": "13-09-2026",
           "releases": {
             "Sarvaraja Sagar-rmc": "0",
             "Sarvaraja Sagar-inflow_split": "0",
@@ -1459,7 +1427,39 @@
             "Sarvaraja Sagar-surplus_weir": "0",
             "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "623.67",
+          "level_ft": "623.64",
+          "storage_tmc": "0.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "14-09-2026",
+          "releases": {
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "5",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
+          },
+          "level_ft": "623.62",
+          "storage_tmc": "0.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "15-09-2026",
+          "releases": {
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "5",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
+          },
+          "level_ft": "623.62",
           "storage_tmc": "0.29",
           "inflow_cusecs": "0",
           "outflow_cusecs": "5"
