@@ -332,8 +332,7 @@ def scrape_window(driver, start, end, result, only_dams=None):
             open_data(driver)
 
 def fill_missing(driver, result, start, end, out_path):
-    # Miss ayina date ni END DATE ga isthe vasthundhi,
-    # andhuke aa date varaku 6 rojulu adugutham
+    # Miss ayina date ni END DATE ga isthe vasthundhi
     for round_no in range(2):
         missing = missing_dates(result, start, end)
         if not missing:
@@ -353,7 +352,6 @@ def fill_missing(driver, result, start, end, out_path):
           flush=True)
 
 def windows(start, end):
-    # 6 rojulu choppuna
     cur = start
     while cur <= end:
         win_end = min(cur + timedelta(days=5), end)
@@ -365,10 +363,17 @@ def main():
     backfill_year = os.environ.get("BACKFILL_YEAR", "").strip()
 
     if backfill_year:
+        # Year ni 4 bhagalu: 1=Jan-Mar, 2=Apr-Jun, 3=Jul-Sep, 4=Oct-Dec
         year = int(backfill_year)
-        start = datetime(year, 1, 1)
-        end = min(datetime(year, 12, 31), datetime.now())
-        out_path = f"data/{year}.json"
+        part = int(os.environ.get("BACKFILL_PART", "1"))
+        start_month = (part - 1) * 3 + 1
+        start = datetime(year, start_month, 1)
+        if part == 4:
+            end = datetime(year, 12, 31)
+        else:
+            end = datetime(year, start_month + 3, 1) - timedelta(days=1)
+        end = min(end, datetime.now())
+        out_path = f"data/{year}_{part}.json"
     else:
         end = datetime.strptime(
             os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d")), "%Y%m%d")
