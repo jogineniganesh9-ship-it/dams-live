@@ -307,7 +307,7 @@ def main():
     else:
         end = datetime.strptime(
             os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d")), "%Y%m%d")
-         if os.environ.get("START_DATE"):
+        if os.environ.get("START_DATE"):
             start = datetime.strptime(os.environ["START_DATE"], "%Y%m%d")
         else:
             start = end - timedelta(days=6)
