@@ -104,7 +104,17 @@ def parse_trend(body):
         days.append(day)
     return days
 
-def data_correct(dam_name, days, body=""):
+def header_matches(dam_name, search_name, body):
+    expected = EXPECTED[dam_name]
+    for line in body.split("\n"):
+        line = line.strip().lower()
+        if "reservoir" not in line:
+            continue
+        if search_name.lower() in line or expected in line:
+            return True
+    return False
+
+def data_correct(dam_name, days, body="", search_name=""):
     if not days:
         return False
     expected = EXPECTED[dam_name]
@@ -112,12 +122,8 @@ def data_correct(dam_name, days, body=""):
         keys = " ".join(day["releases"].keys()).lower()
         if expected in keys:
             return True
-    # Old years lo releases breakup undadhu.
-    # Trend pai dam peru undha ani check cheyyali.
-    for line in body.split("\n"):
-        line = line.strip().lower()
-        if expected in line and "reservoir" in line:
-            return bool(days[0].get("level_ft"))
+    if header_matches(dam_name, search_name, body):
+        return bool(days[0].get("level_ft"))
     if all(not d["releases"] for d in days):
         return bool(days[0].get("level_ft"))
     return False
@@ -232,9 +238,12 @@ def get_dam(driver, dam_name, search_name):
     for i in range(30):
         body = driver.find_element(By.TAG_NAME, "body").text
         days = parse_trend(body)
-        if data_correct(dam_name, days, body):
+        if data_correct(dam_name, days, body, search_name):
             print(f"Correct data vachindhi ({i}s wait)", flush=True)
             return days
+        if i >= 8 and not days and header_matches(dam_name, search_name, body):
+            print(f"{dam_name} ki ee dates lo data ledhu, vadilesthunna", flush=True)
+            return []
         if i % 5 == 4:
             print("Inka pazha data undhi, wait chesthunna...", flush=True)
         time.sleep(1)
@@ -271,8 +280,34 @@ def save_result(path, result):
     total = sum(len(v.get("days", [])) for v in result.values())
     print(f"Saved {path}: {total} records", flush=True)
 
+def expected_dates(start, end):
+    dates = []
+    cur = start
+    while cur <= end:
+        dates.append(cur.strftime("%d-%m-%Y"))
+        cur += timedelta(days=1)
+    return dates
+
+def missing_dates(result, start, end):
+    # Anni dates vachaya ledha check chesthundhi.
+    # Data ne leni dam ni vadilesthundhi.
+    want = expected_dates(start, end)
+    missing = {}
+    for dam_name in DAMS:
+        have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
+        got = [d for d in want if d in have]
+        if not got:
+            continue
+        miss = [d for d in want if d not in have]
+        if miss:
+            missing[dam_name] = miss
+    return missing
+
 def scrape_window(driver, start, end, result):
-    url = make_url(start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
+    # Trend konni sarlu modhati date chupinchadhu,
+    # andhuke okka roju mundhu nunchi adugutham
+    url_start = start - timedelta(days=1)
+    url = make_url(url_start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
     print(f"\n##### {start.date()} to {end.date()} #####", flush=True)
     print("URL:", url, flush=True)
     driver.get(url)
@@ -287,7 +322,8 @@ def scrape_window(driver, start, end, result):
             try:
                 days = get_dam(driver, dam_name, search_name)
                 merge_days(result, dam_name, search_name, days)
-                print("Days:", len(days), flush=True)
+                print("Days:", len(days),
+                      [d["date"] for d in days], flush=True)
                 break
             except Exception as e:
                 print(f"Try {attempt+1} ERROR:", str(e)[:120], flush=True)
@@ -336,13 +372,23 @@ def main():
     driver = webdriver.Chrome(options=opt)
     try:
         for win_start, win_end in windows(start, end):
-            scrape_window(driver, win_start, win_end, result)
-            # Prathi 7 rojula taruvatha save, madhyalo aagipoyina data pothundhi kadhu
-            save_result(out_path, result)
+            for attempt in range(3):
+                scrape_window(driver, win_start, win_end, result)
+                save_result(out_path, result)
+                missing = missing_dates(result, win_start, win_end)
+                if not missing:
+                    print("MISS ayina dates levu, anni vachayi", flush=True)
+                    break
+                print("MISS ayina dates:", missing, flush=True)
+                if attempt < 2:
+                    print("Malli try chesthunna...", flush=True)
     finally:
         driver.quit()
 
     save_result(out_path, result)
+    missing = missing_dates(result, start, end)
+    print("FINAL MISS ayina dates:", missing if missing else "levu",
+          flush=True)
     print(f"\nTOTAL: {time.time()-start_time:.0f}s", flush=True)
 
 if __name__ == "__main__":
