@@ -232,15 +232,12 @@ def get_dam(driver, dam_name, search_name):
     click_text(driver, "Trend")
     wait_overlay(driver)
 
-    for i in range(30):
+    for i in range(40):
         body = driver.find_element(By.TAG_NAME, "body").text
         days = parse_trend(body)
         if data_correct(dam_name, days, body, search_name):
             print(f"Correct data vachindhi ({i}s wait)", flush=True)
             return days
-        if i >= 8 and not days and header_matches(dam_name, search_name, body):
-            print(f"{dam_name} ki ee dates lo data ledhu, vadilesthunna", flush=True)
-            return []
         if i % 5 == 4:
             print("Inka pazha data undhi, wait chesthunna...", flush=True)
         time.sleep(1)
@@ -305,7 +302,31 @@ def print_missing(result, start, end, title):
         print(f"  {dam_name} ({len(miss)}): {', '.join(miss)}", flush=True)
     return missing
 
+def dam_has_window_data(result, dam_name, start, end):
+    # Search chesthe start date radhu, start+1 nunchi end varaku vasthundhi
+    # Aa dates anni already unte, malli search avasaram ledhu
+    if start == end:
+        want = expected_dates(start, end)
+    else:
+        want = expected_dates(start + timedelta(days=1), end)
+    have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
+    return all(d in have for d in want)
+
 def scrape_window(driver, start, end, result, only_dams=None):
+    dams = only_dams if only_dams else list(DAMS.keys())
+
+    # Already data unna dams ni teeseyandi
+    todo = []
+    for dam_name in dams:
+        if dam_has_window_data(result, dam_name, start, end):
+            print(f"{dam_name}: ee dates data already undhi, search vadhu",
+                  flush=True)
+        else:
+            todo.append(dam_name)
+    if not todo:
+        print("Anni dams ki ee dates data undhi, window skip", flush=True)
+        return
+
     url = make_url(start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
     print(f"\n##### {start.date()} to {end.date()} #####", flush=True)
     print("URL:", url, flush=True)
@@ -315,8 +336,7 @@ def scrape_window(driver, start, end, result, only_dams=None):
     time.sleep(1)
     open_data(driver)
 
-    dams = only_dams if only_dams else list(DAMS.keys())
-    for dam_name in dams:
+    for dam_name in todo:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
         # Okasari matrame try, 2-3 sarlu vadhu
@@ -343,7 +363,6 @@ def fill_missing(driver, result, start, end, out_path):
         return
     for dam_name, miss in missing.items():
         for date_str in miss:
-            # Mundhu search lo ee date vachindha chudandi, vasthe malli vadhu
             have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
             if date_str in have:
                 print(f"{dam_name} {date_str} mundhe vachindhi, skip",
@@ -370,7 +389,6 @@ def main():
     backfill_year = os.environ.get("BACKFILL_YEAR", "").strip()
 
     if backfill_year:
-        # Year ni 4 bhagalu: 1=Jan-Mar, 2=Apr-Jun, 3=Jul-Sep, 4=Oct-Dec
         year = int(backfill_year)
         part = int(os.environ.get("BACKFILL_PART", "1"))
         start_month = (part - 1) * 3 + 1
