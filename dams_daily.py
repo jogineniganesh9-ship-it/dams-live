@@ -1,28 +1,10 @@
-# dams_daily.py - APWRIMS Daily, 7 days trend, fast
+# dams_daily.py - APWRIMS Daily + Backfill (7 days choppuna)
 import time, os, json, re
-from datetime import datetime
+from datetime import datetime, timedelta
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.keys import Keys
-
-END_DATE = os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d"))
-START_DATE = os.environ.get("START_DATE", "20260601")
-
-URL = (
-    "https://apwrims.ap.gov.in/gis/reservoir"
-    "?mainGeoportal__viewType=reservoir"
-    "&mainGeoportal__hierarchyType=admin"
-    "&mainGeoportal__hierarchyId=RESERVOIR_GIS_ADMIN_NEW"
-    "&mainGeoportal__applicationName=reservoir"
-    "&mainGeoportal__location=AP%23%236f86292b-dd9a-4987-bb8f-c3940263b349"
-    "&mainGeoportal__lUUID=6f86292b-dd9a-4987-bb8f-c3940263b349"
-    "&mainGeoportal__timestep=DAILY"
-    f"&mainGeoportal__startDate={START_DATE}"
-    f"&mainGeoportal__endDate={END_DATE}"
-    "&mainGeoportal__pType=STATE"
-    "&mainGeoportal__cType=RESERVOIR"
-)
 
 DAMS = {
     "Pincha": "Pincha",
@@ -53,6 +35,22 @@ EXPECTED = {
     "TGP SR-I": "subsidiary reservoir -i-",
     "TGP SR-II": "subsidiary reservoir -ii-",
 }
+
+def make_url(start, end):
+    return (
+        "https://apwrims.ap.gov.in/gis/reservoir"
+        "?mainGeoportal__viewType=reservoir"
+        "&mainGeoportal__hierarchyType=admin"
+        "&mainGeoportal__hierarchyId=RESERVOIR_GIS_ADMIN_NEW"
+        "&mainGeoportal__applicationName=reservoir"
+        "&mainGeoportal__location=AP%23%236f86292b-dd9a-4987-bb8f-c3940263b349"
+        "&mainGeoportal__lUUID=6f86292b-dd9a-4987-bb8f-c3940263b349"
+        "&mainGeoportal__timestep=DAILY"
+        f"&mainGeoportal__startDate={start}"
+        f"&mainGeoportal__endDate={end}"
+        "&mainGeoportal__pType=STATE"
+        "&mainGeoportal__cType=RESERVOIR"
+    )
 
 def wait_overlay(driver):
     for _ in range(30):
@@ -230,15 +228,92 @@ def get_dam(driver, dam_name, search_name):
         days = parse_trend(body)
         if data_correct(dam_name, days):
             print(f"Correct data vachindhi ({i}s wait)", flush=True)
-            return {"search": search_name, "clicked": True, "days": days}
+            return days
         if i % 5 == 4:
             print("Inka pazha data undhi, wait chesthunna...", flush=True)
         time.sleep(1)
     raise Exception(f"{dam_name} correct data raledhu (pazha data ne undhi)")
 
+def merge_days(result, dam_name, search_name, new_days):
+    old = result.get(dam_name, {}).get("days", [])
+    by_date = {d["date"]: d for d in old}
+    for d in new_days:
+        by_date[d["date"]] = d
+    days = sorted(by_date.values(),
+                  key=lambda d: datetime.strptime(d["date"], "%d-%m-%Y"))
+    result[dam_name] = {"search": search_name, "clicked": True, "days": days}
+
+def load_result(path):
+    if os.path.exists(path):
+        try:
+            with open(path, encoding='utf-8') as f:
+                return json.load(f).get("dams", {})
+        except:
+            return {}
+    return {}
+
+def save_result(path, result):
+    folder = os.path.dirname(path)
+    if folder:
+        os.makedirs(folder, exist_ok=True)
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump({"dams": result}, f, indent=2)
+    total = sum(len(v.get("days", [])) for v in result.values())
+    print(f"Saved {path}: {total} records", flush=True)
+
+def scrape_window(driver, start, end, result):
+    url = make_url(start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
+    print(f"\n##### {start.date()} to {end.date()} #####", flush=True)
+    print("URL:", url, flush=True)
+    driver.get(url)
+    time.sleep(15)
+    driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
+    time.sleep(1)
+    open_data(driver)
+
+    for dam_name, search_name in DAMS.items():
+        print(f"\n=== {dam_name} ===", flush=True)
+        for attempt in range(3):
+            try:
+                days = get_dam(driver, dam_name, search_name)
+                merge_days(result, dam_name, search_name, days)
+                print("Days:", len(days), flush=True)
+                break
+            except Exception as e:
+                print(f"Try {attempt+1} ERROR:", str(e)[:120], flush=True)
+                wait_overlay(driver)
+                go_back(driver)
+        if not go_back(driver):
+            driver.get(url)
+            time.sleep(15)
+            open_data(driver)
+
+def windows(start, end):
+    cur = start
+    while cur <= end:
+        win_end = min(cur + timedelta(days=6), end)
+        yield cur, win_end
+        cur = win_end + timedelta(days=1)
+
 def main():
-    start = time.time()
-    print("URL:", URL, flush=True)
+    start_time = time.time()
+    backfill_year = os.environ.get("BACKFILL_YEAR", "").strip()
+
+    if backfill_year:
+        year = int(backfill_year)
+        start = datetime(year, 1, 1)
+        end = min(datetime(year, 12, 31), datetime.now())
+        out_path = f"data/{year}.json"
+    else:
+        end = datetime.strptime(
+            os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d")), "%Y%m%d")
+        start = datetime.strptime(
+            os.environ.get("START_DATE", "20260601"), "%Y%m%d")
+        out_path = "apwrims_daily.json"
+
+    result = load_result(out_path)
+    print(f"Start: {start.date()}, End: {end.date()}, File: {out_path}", flush=True)
+
     opt = Options()
     opt.add_argument("--headless=new")
     opt.add_argument("--no-sandbox")
@@ -247,43 +322,16 @@ def main():
     opt.add_argument("--disable-gpu")
     opt.add_argument("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
     driver = webdriver.Chrome(options=opt)
-    # Pazha manchi data load chesthundhi, error vasthe adhe untundhi
-    result = {}
-    if os.path.exists('apwrims_daily.json'):
-        try:
-            with open('apwrims_daily.json', encoding='utf-8') as f:
-                result = json.load(f).get("dams", {})
-        except:
-            result = {}
     try:
-        driver.get(URL)
-        time.sleep(15)
-        driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
-        time.sleep(1)
-        open_data(driver)
-
-        for dam_name, search_name in DAMS.items():
-            print(f"\n=== {dam_name} [{time.time()-start:.0f}s] ===", flush=True)
-            for attempt in range(3):
-                try:
-                    result[dam_name] = get_dam(driver, dam_name, search_name)
-                    print("Days:", len(result[dam_name]["days"]), flush=True)
-                    break
-                except Exception as e:
-                    print(f"Try {attempt+1} ERROR:", str(e)[:120], flush=True)
-                    # Error ni JSON lo rayadhu, pazha data ne untundhi
-                    wait_overlay(driver)
-                    go_back(driver)
-            if not go_back(driver):
-                driver.get(URL)
-                time.sleep(15)
-                open_data(driver)
+        for win_start, win_end in windows(start, end):
+            scrape_window(driver, win_start, win_end, result)
+            # Prathi 7 rojula taruvatha save, madhyalo aagipoyina data pothundhi kadhu
+            save_result(out_path, result)
     finally:
         driver.quit()
 
-    with open('apwrims_daily.json', 'w', encoding='utf-8') as f:
-        json.dump({"end_date": END_DATE, "dams": result}, f, indent=2)
-    print(f"\nSaved. TOTAL: {time.time()-start:.0f}s", flush=True)
+    save_result(out_path, result)
+    print(f"\nTOTAL: {time.time()-start_time:.0f}s", flush=True)
 
 if __name__ == "__main__":
     main()
