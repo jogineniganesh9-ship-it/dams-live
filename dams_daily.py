@@ -1,4 +1,4 @@
-# dams_daily.py - APWRIMS Daily + Backfill (7 days choppuna)
+# dams_daily.py - APWRIMS Daily + Backfill (Trend kinda data, prathi date check)
 import time, os, json, re
 from datetime import datetime, timedelta
 from selenium import webdriver
@@ -323,11 +323,30 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
             break
     raise Exception(f"{dam_name} correct data raledhu (pazha data ne undhi)")
 
+def same_day(old, new):
+    for key in ("level_ft", "storage_tmc", "inflow_cusecs", "outflow_cusecs"):
+        if str(old.get(key, "")) != str(new.get(key, "")):
+            return False
+    return old.get("releases", {}) == new.get("releases", {})
+
 def merge_days(result, dam_name, search_name, new_days):
     old = result.get(dam_name, {}).get("days", [])
     by_date = {d["date"]: d for d in old}
     for d in new_days:
-        by_date[d["date"]] = d
+        pazhadhi = by_date.get(d["date"])
+        if pazhadhi is None:
+            print(f"  KOTTHADHI {d['date']}: level {d.get('level_ft')}",
+                  flush=True)
+            by_date[d["date"]] = d
+        elif same_day(pazhadhi, d):
+            print(f"  MATCH {d['date']}: level {d.get('level_ft')}, "
+                  "unna data ne unchutha", flush=True)
+            # Match ayyindhi, pazhadhe unchali
+        else:
+            print(f"  MATCH KALEDHU {d['date']}: pazha level "
+                  f"{pazhadhi.get('level_ft')} -> kottha level "
+                  f"{d.get('level_ft')}, kotthadhi peduthunna", flush=True)
+            by_date[d["date"]] = d
     days = sorted(by_date.values(),
                   key=lambda d: datetime.strptime(d["date"], "%d-%m-%Y"))
     result[dam_name] = {"search": search_name, "clicked": True, "days": days}
@@ -385,20 +404,6 @@ def print_missing(result, start, end, title):
         print(f"  {dam_name} ({len(miss)}): {', '.join(miss)}", flush=True)
     return missing
 
-def dam_has_window_data(result, dam_name, start, end):
-    from_date = DATA_FROM.get(dam_name)
-    if from_date and end < from_date:
-        return True
-    if start == end:
-        want = expected_dates(start, end)
-    else:
-        want = expected_dates(start + timedelta(days=1), end)
-    if from_date:
-        want = [d for d in want
-                if datetime.strptime(d, "%d-%m-%Y") >= from_date]
-    have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
-    return all(d in have for d in want)
-
 def open_url(driver, url):
     for attempt in range(5):
         try:
@@ -415,15 +420,19 @@ def open_url(driver, url):
 def scrape_window(driver, start, end, result, only_dams=None):
     dams = only_dams if only_dams else list(DAMS.keys())
 
+    # Data unna kuda prathi dam, prathi date check cheyyali, skip cheyyakudadhu
     todo = []
     for dam_name in dams:
-        if dam_has_window_data(result, dam_name, start, end):
-            print(f"{dam_name}: ee dates data already undhi / data ledhu, search vadhu",
+        from_date = DATA_FROM.get(dam_name)
+        if from_date and end < from_date:
+            print(f"{dam_name}: ee dates ki data ledhu "
+                  f"({from_date.date()} nunchi vasthundhi), search vadhu",
                   flush=True)
         else:
             todo.append(dam_name)
     if not todo:
-        print("Anni dams ki ee dates data undhi, window skip", flush=True)
+        print("Ee window lo check cheyyalsina dams levu, window skip",
+              flush=True)
         return
 
     url = make_url(start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
