@@ -100,6 +100,13 @@ def build_days(dates, rows):
     return days
 
 def parse_trend(body):
+    # Virigina dates ni kalapandi: "12-01-\n2017" -> "12-01-2017"
+    body = re.sub(r"(\d{2}-\d{2}-)\s*\n\s*(\d{4})", r"\1\2", body)
+    body = re.sub(r"(\d{2}-)\s*\n\s*(\d{2}-\d{4})", r"\1\2", body)
+    # Virigina labels ni kalapandi: "Current Level\n(feet)" -> okate line
+    body = re.sub(r"\n\s*(\((?:feet|T\.M\.C|Cusecs)\))", r" \1", body)
+    body = body.replace("Reservoir\nDetails", "Reservoir Details")
+
     dates, rows = [], {}
     for line in body.split("\n"):
         line = line.strip()
@@ -298,9 +305,13 @@ def get_dam(driver, dam_name, search_name):
             print("Inka pazha data undhi, wait chesthunna...", flush=True)
         time.sleep(1)
     print("DEBUG days:", days[:2], flush=True)
-    print("DEBUG lines:", [l for l in body.split("\n")
-          if "Reservoir" in l or "(Cusecs)" in l or "(feet)" in l][:20],
-          flush=True)
+    lines = [l.strip() for l in body.split("\n") if l.strip()]
+    for i, line in enumerate(lines):
+        if line.startswith("Reservoir Details"):
+            print("DEBUG table lines:", flush=True)
+            for l in lines[i:i+60]:
+                print("  |", repr(l), flush=True)
+            break
     raise Exception(f"{dam_name} correct data raledhu (pazha data ne undhi)")
 
 def merge_days(result, dam_name, search_name, new_days):
@@ -347,7 +358,6 @@ def missing_dates(result, start, end):
         for d in want:
             if d in have:
                 continue
-            # Data start date kanna mundhu dates miss kadhu
             from_date = DATA_FROM.get(dam_name)
             if from_date and datetime.strptime(d, "%d-%m-%Y") < from_date:
                 continue
@@ -367,11 +377,9 @@ def print_missing(result, start, end, title):
     return missing
 
 def dam_has_window_data(result, dam_name, start, end):
-    # Ee window motham data start date kanna mundhe ayithe search vadhu
     from_date = DATA_FROM.get(dam_name)
     if from_date and end < from_date:
         return True
-    # Search chesthe start date radhu, start+1 nunchi end varaku vasthundhi
     if start == end:
         want = expected_dates(start, end)
     else:
