@@ -468,19 +468,20 @@ def fill_missing(driver, result, start, end, out_path):
                       flush=True)
                 continue
             day = datetime.strptime(date_str, "%d-%m-%Y")
-            print(f"\n--- {dam_name} {date_str} end date ga (7 days) ---",
+            print(f"\n--- {dam_name} {date_str} kosam, "
+                  f"{(day + timedelta(days=1)).strftime('%d-%m-%Y')} end date ga ---",
                   flush=True)
-            scrape_window(driver, day - timedelta(days=6), day,
+            scrape_window(driver, day - timedelta(days=5),
+                          day + timedelta(days=1),
                           result, only_dams=[dam_name])
             save_result(out_path, result)
     print_missing(result, start, end, "Okasari vethikina taruvatha")
 
 def windows(start, end):
-    # Start, end okate date ayithe, danni end date ga petti 7 days search
+    # Okate date ayithe, taruvatha date end date ga, miss date madhyalo vasthundhi
     if start == end:
-        yield start - timedelta(days=6), end
+        yield start - timedelta(days=5), end + timedelta(days=1)
         return
-    # Data vachina chivari date ne taruvatha window start ga teesukuntundhi
     cur = start
     while cur < end:
         win_end = min(cur + timedelta(days=6), end)
