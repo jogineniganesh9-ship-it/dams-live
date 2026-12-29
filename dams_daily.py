@@ -36,7 +36,6 @@ EXPECTED = {
     "TGP SR-II": "subsidiary reservoir -ii-",
 }
 
-# Ee dams ki ee date nunchi matrame data undhi, anthakumundu No Data
 DATA_FROM = {
     "Vamikonda Sagar": datetime(2019, 8, 2),
     "Sarvaraya Sagar": datetime(2019, 8, 4),
@@ -100,10 +99,8 @@ def build_days(dates, rows):
     return days
 
 def parse_trend(body):
-    # Virigina dates ni kalapandi: "12-01-\n2017" -> "12-01-2017"
     body = re.sub(r"(\d{2}-\d{2}-)\s*\n\s*(\d{4})", r"\1\2", body)
     body = re.sub(r"(\d{2}-)\s*\n\s*(\d{2}-\d{4})", r"\1\2", body)
-    # Virigina labels ni kalapandi: "Current Level\n(feet)" -> okate line
     body = re.sub(r"\n\s*(\((?:feet|T\.M\.C|Cusecs)\))", r" \1", body)
     body = body.replace("Reservoir\nDetails", "Reservoir Details")
 
@@ -122,7 +119,6 @@ def parse_trend(body):
     if days and days[0].get("level_ft"):
         return days
 
-    # Pincha laaga dates, values vere lines lo vasthe ee vidhamga chadavali
     lines = [l.strip() for l in body.split("\n") if l.strip()]
     start = 0
     for i, line in enumerate(lines):
@@ -256,7 +252,7 @@ def type_search(driver, search_name):
         box.send_keys(ch)
         time.sleep(0.15)
 
-def get_dam(driver, dam_name, search_name):
+def get_dam(driver, dam_name, search_name, expected_days=0):
     type_search(driver, search_name)
     rows = []
     first_word = search_name.split()[0]
@@ -286,24 +282,38 @@ def get_dam(driver, dam_name, search_name):
     wait_overlay(driver)
     time.sleep(2)
 
-    click_text(driver, "Trend")
-    wait_overlay(driver)
+    # Trend ni 3 sarlu varaku click cheyyali, appude poorthi data vasthundhi
+    days = []
+    body = ""
+    for click_try in range(3):
+        click_text(driver, "Trend")
+        wait_overlay(driver)
+        print(f"Trend click {click_try+1}/3", flush=True)
 
-    for i in range(40):
-        body = driver.find_element(By.TAG_NAME, "body").text
-        days = parse_trend(body)
-        if data_correct(dam_name, days, body, search_name):
-            print(f"Correct data vachindhi ({i}s wait)", flush=True)
-            return days
-        if (i >= 5 and not days
-                and "No Data Available" in body
-                and header_matches(dam_name, search_name, body)):
-            print(f"{dam_name} ki ee dates lo No Data Available, vadilesthunna",
-                  flush=True)
-            return []
-        if i % 5 == 4:
-            print("Inka pazha data undhi, wait chesthunna...", flush=True)
-        time.sleep(1)
+        for i in range(15):
+            body = driver.find_element(By.TAG_NAME, "body").text
+            days = parse_trend(body)
+            if data_correct(dam_name, days, body, search_name):
+                if len(days) >= expected_days:
+                    print(f"Correct data vachindhi (click {click_try+1}, {i}s wait)",
+                          flush=True)
+                    return days
+                print(f"Dates takkuva vachayi ({len(days)}/{expected_days}), "
+                      "Trend malli click chesthunna...", flush=True)
+                break
+            if (click_try == 2 and i >= 5 and not days
+                    and "No Data Available" in body
+                    and header_matches(dam_name, search_name, body)):
+                print(f"{dam_name} ki ee dates lo No Data Available, vadilesthunna",
+                      flush=True)
+                return []
+            time.sleep(1)
+        print("Data raledhu, Trend malli click chesthunna...", flush=True)
+
+    if days and data_correct(dam_name, days, body, search_name):
+        print(f"3 clicks ayyayi, vachina {len(days)} dates teesukuntunna",
+              flush=True)
+        return days
     print("DEBUG days:", days[:2], flush=True)
     lines = [l.strip() for l in body.split("\n") if l.strip()]
     for i, line in enumerate(lines):
@@ -427,11 +437,13 @@ def scrape_window(driver, start, end, result, only_dams=None):
     time.sleep(1)
     open_data(driver)
 
+    # Start date radhu kabatti, ravalsina dates end-start
+    expected_days = max((end - start).days, 1)
     for dam_name in todo:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
         try:
-            days = get_dam(driver, dam_name, search_name)
+            days = get_dam(driver, dam_name, search_name, expected_days)
             merge_days(result, dam_name, search_name, days)
             print("Days:", len(days),
                   [d["date"] for d in days], flush=True)
@@ -466,11 +478,12 @@ def fill_missing(driver, result, start, end, out_path):
     print_missing(result, start, end, "Okasari vethikina taruvatha")
 
 def windows(start, end):
+    # Data vachina chivari date ne taruvatha window start ga teesukuntundhi
     cur = start
-    while cur <= end:
+    while cur < end:
         win_end = min(cur + timedelta(days=6), end)
         yield cur, win_end
-        cur = win_end + timedelta(days=1)
+        cur = win_end
 
 def main():
     start_time = time.time()
