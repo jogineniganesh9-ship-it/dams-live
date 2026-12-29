@@ -232,6 +232,10 @@ def get_dam(driver, dam_name, search_name):
         if i % 5 == 4:
             print("Inka pazha data undhi, wait chesthunna...", flush=True)
         time.sleep(1)
+    print("DEBUG days:", days[:2], flush=True)
+    print("DEBUG lines:", [l for l in body.split("\n")
+          if "Reservoir" in l or "(Cusecs)" in l or "(feet)" in l][:20],
+          flush=True)
     raise Exception(f"{dam_name} correct data raledhu (pazha data ne undhi)")
 
 def merge_days(result, dam_name, search_name, new_days):
