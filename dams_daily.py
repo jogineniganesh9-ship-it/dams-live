@@ -1,4 +1,4 @@
-# dams_daily.py - APWRIMS Daily + Backfill (6 days choppuna)
+# dams_daily.py - APWRIMS Daily + Backfill (7 days choppuna)
 import time, os, json, re
 from datetime import datetime, timedelta
 from selenium import webdriver
@@ -211,9 +211,6 @@ def get_dam(driver, dam_name, search_name):
             rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{first_word}')]")
         if rows:
             break
-        if i in (14, 27):
-            print("Rows raledhu, malli type chesthunna", flush=True)
-            type_search(driver, search_name)
     print(f"Rows: {len(rows)}", flush=True)
     if not rows:
         raise Exception("Row dorakaledhu")
@@ -293,12 +290,19 @@ def missing_dates(result, start, end):
     missing = {}
     for dam_name in DAMS:
         have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
-        got = [d for d in want if d in have]
-        if not got:
-            continue
         miss = [d for d in want if d not in have]
         if miss:
             missing[dam_name] = miss
+    return missing
+
+def print_missing(result, start, end, title):
+    missing = missing_dates(result, start, end)
+    if not missing:
+        print(f"{title}: MISS ayina dates levu, anni vachayi", flush=True)
+        return missing
+    print(f"{title}: MISS ayina dates", flush=True)
+    for dam_name, miss in missing.items():
+        print(f"  {dam_name} ({len(miss)}): {', '.join(miss)}", flush=True)
     return missing
 
 def scrape_window(driver, start, end, result, only_dams=None):
@@ -315,17 +319,17 @@ def scrape_window(driver, start, end, result, only_dams=None):
     for dam_name in dams:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
-        for attempt in range(3):
-            try:
-                days = get_dam(driver, dam_name, search_name)
-                merge_days(result, dam_name, search_name, days)
-                print("Days:", len(days),
-                      [d["date"] for d in days], flush=True)
-                break
-            except Exception as e:
-                print(f"Try {attempt+1} ERROR:", str(e)[:120], flush=True)
-                wait_overlay(driver)
-                go_back(driver)
+        # Okasari matrame try, 2-3 sarlu vadhu
+        try:
+            days = get_dam(driver, dam_name, search_name)
+            merge_days(result, dam_name, search_name, days)
+            print("Days:", len(days),
+                  [d["date"] for d in days], flush=True)
+        except Exception as e:
+            print("ERROR (okasari try chesina, vadilesthunna):",
+                  str(e)[:120], flush=True)
+            wait_overlay(driver)
+            go_back(driver)
         if not go_back(driver):
             driver.get(url)
             time.sleep(15)
@@ -333,28 +337,31 @@ def scrape_window(driver, start, end, result, only_dams=None):
 
 def fill_missing(driver, result, start, end, out_path):
     # Miss ayina date ni END DATE ga isthe vasthundhi
-    for round_no in range(2):
-        missing = missing_dates(result, start, end)
-        if not missing:
-            print("MISS ayina dates levu, anni vachayi", flush=True)
-            return
-        print(f"MISS ayina dates (round {round_no+1}):", missing, flush=True)
-        for dam_name, miss in missing.items():
-            for date_str in miss:
-                day = datetime.strptime(date_str, "%d-%m-%Y")
-                print(f"\n--- {dam_name} {date_str} end date ga ---",
+    # Okka round matrame, 7 days gap tho
+    missing = print_missing(result, start, end, "Miss dates kosam vethakadam")
+    if not missing:
+        return
+    for dam_name, miss in missing.items():
+        for date_str in miss:
+            # Mundhu search lo ee date vachindha chudandi, vasthe malli vadhu
+            have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
+            if date_str in have:
+                print(f"{dam_name} {date_str} mundhe vachindhi, skip",
                       flush=True)
-                scrape_window(driver, day - timedelta(days=5), day,
-                              result, only_dams=[dam_name])
-                save_result(out_path, result)
-    missing = missing_dates(result, start, end)
-    print("Inka MISS ayina dates:", missing if missing else "levu",
-          flush=True)
+                continue
+            day = datetime.strptime(date_str, "%d-%m-%Y")
+            print(f"\n--- {dam_name} {date_str} end date ga (7 days) ---",
+                  flush=True)
+            scrape_window(driver, day - timedelta(days=6), day,
+                          result, only_dams=[dam_name])
+            save_result(out_path, result)
+    print_missing(result, start, end, "Okasari vethikina taruvatha")
 
 def windows(start, end):
+    # 7 days gap: start nunchi start+6 varaku
     cur = start
     while cur <= end:
-        win_end = min(cur + timedelta(days=5), end)
+        win_end = min(cur + timedelta(days=6), end)
         yield cur, win_end
         cur = win_end + timedelta(days=1)
 
@@ -380,11 +387,12 @@ def main():
         if os.environ.get("START_DATE"):
             start = datetime.strptime(os.environ["START_DATE"], "%Y%m%d")
         else:
-            start = end - timedelta(days=5)
+            start = end - timedelta(days=6)
         out_path = "apwrims_daily.json"
 
     result = load_result(out_path)
     print(f"Start: {start.date()}, End: {end.date()}, File: {out_path}", flush=True)
+    print_missing(result, start, end, "Start lo unna data batti")
 
     opt = Options()
     opt.add_argument("--headless=new")
@@ -403,9 +411,7 @@ def main():
         driver.quit()
 
     save_result(out_path, result)
-    missing = missing_dates(result, start, end)
-    print("FINAL MISS ayina dates:", missing if missing else "levu",
-          flush=True)
+    print_missing(result, start, end, "FINAL")
     print(f"\nTOTAL: {time.time()-start_time:.0f}s", flush=True)
 
 if __name__ == "__main__":
