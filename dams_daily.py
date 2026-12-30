@@ -56,6 +56,9 @@ DATA_FROM = {
     "Sarvaraya Sagar": datetime(2019, 8, 4),
 }
 
+ONLY_DAM = os.environ.get("ONLY_DAM", "").strip()
+DAMS_TO_RUN = [ONLY_DAM] if ONLY_DAM in DAMS else list(DAMS.keys())
+
 def make_url(start, end):
     return (
         "https://apwrims.ap.gov.in/gis/reservoir"
@@ -592,7 +595,7 @@ def expected_dates(start, end):
 def missing_dates(result, start, end):
     want = expected_dates(start, end)
     missing = {}
-    for dam_name in DAMS:
+    for dam_name in DAMS_TO_RUN:
         have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
         no_data = set(result.get(dam_name, {}).get("no_data", []))
         miss = []
@@ -632,7 +635,7 @@ def open_url(driver, url):
 
 def scrape_window(driver, start, end, result, only_dams=None,
                   target_dates=None):
-    dams = only_dams if only_dams else list(DAMS.keys())
+    dams = only_dams if only_dams else DAMS_TO_RUN
 
     todo = []
     for dam_name in dams:
@@ -658,9 +661,9 @@ def scrape_window(driver, start, end, result, only_dams=None,
     time.sleep(1)
     open_data(driver)
 
-    expected_days = max((end - start).days, 1)
     if target_dates is None:
         target_dates = expected_dates(start + timedelta(days=1), end)
+    expected_days = min(6, len(target_dates))
     prev_signature = None
     for dam_name in todo:
         search_name = DAMS[dam_name]
@@ -670,6 +673,8 @@ def scrape_window(driver, start, end, result, only_dams=None,
                            prev_signature=prev_signature)
             if days:
                 prev_signature = days_signature(days)
+            # Chunk dates matrame, mundhu venaka dates marchakudadhu
+            days = [d for d in days if d["date"] in target_dates]
             if not days:
                 from_date = DATA_FROM.get(dam_name)
                 no_data_dates = [
@@ -681,9 +686,10 @@ def scrape_window(driver, start, end, result, only_dams=None,
                            no_data_dates=no_data_dates,
                            allow_replace=True)
             else:
-                complete = len(days) >= expected_days
+                got = {d["date"] for d in days}
+                complete = all(date in got for date in target_dates)
                 if not complete:
-                    print(f"  Gamanika: {len(days)}/{expected_days} dates "
+                    print(f"  Gamanika: {len(days)}/{len(target_dates)} dates "
                           "matrame vachayi, pazha data marchanu",
                           flush=True)
                 merge_days(result, dam_name, search_name, days,
@@ -707,7 +713,8 @@ def fill_missing(driver, result, start, end, out_path):
     if not missing:
         return
     for dam_name, miss in missing.items():
-        for date_str in miss:
+        # Last date nunchi venakki check cheyyali
+        for date_str in reversed(miss):
             have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
             no_data = set(result.get(dam_name, {}).get("no_data", []))
             if date_str in have or date_str in no_data:
@@ -715,25 +722,31 @@ def fill_missing(driver, result, start, end, out_path):
                       flush=True)
                 continue
             day = datetime.strptime(date_str, "%d-%m-%Y")
-            print(f"\n--- {dam_name} {date_str} kosam, "
-                  f"{(day + timedelta(days=1)).strftime('%d-%m-%Y')} end date ga ---",
+            print(f"\n--- {dam_name} {date_str} matrame check ---",
                   flush=True)
-            scrape_window(driver, day - timedelta(days=5),
-                          day + timedelta(days=1),
+            scrape_window(driver, day - timedelta(days=6), day,
                           result, only_dams=[dam_name],
                           target_dates=[date_str])
             save_result(out_path, result)
     print_missing(result, start, end, "Okasari vethikina taruvatha")
 
-def windows(start, end):
-    if start == end:
-        yield start - timedelta(days=5), end + timedelta(days=1)
-        return
+def month_windows(start, end):
     cur = start
-    while cur < end:
-        win_end = min(cur + timedelta(days=6), end)
-        yield cur, win_end
-        cur = win_end
+    while cur <= end:
+        if cur.day <= 7:
+            chunk_end = cur.replace(day=7)
+        elif cur.day <= 14:
+            chunk_end = cur.replace(day=14)
+        elif cur.day <= 21:
+            chunk_end = cur.replace(day=21)
+        elif cur.day <= 28:
+            chunk_end = cur.replace(day=28)
+        else:
+            next_month = (cur.replace(day=28) + timedelta(days=4)).replace(day=1)
+            chunk_end = next_month - timedelta(days=1)
+        chunk_end = min(chunk_end, end)
+        yield cur, chunk_end
+        cur = chunk_end + timedelta(days=1)
 
 def parse_env_date(value):
     digits = re.sub(r"\D", "", value or "")
@@ -759,7 +772,11 @@ def main():
         else:
             end = datetime(year, start_month + 3, 1) - timedelta(days=1)
         end = min(end, datetime.now())
-        out_path = f"data/{year}_{part}.json"
+        if ONLY_DAM in DAMS:
+            slug = ONLY_DAM.lower().replace(" ", "_").replace("-", "_")
+            out_path = f"data/{year}_{part}_{slug}.json"
+        else:
+            out_path = f"data/{year}_{part}.json"
     else:
         end = parse_env_date(os.environ.get("END_DATE")) or datetime.now()
         end = end.replace(hour=0, minute=0, second=0, microsecond=0)
@@ -767,8 +784,13 @@ def main():
             or (end - timedelta(days=6))
         out_path = "apwrims_daily.json"
 
+    # Pazha file unte andulo data teesukovali, verify kosam
     result = load_result(out_path)
-    print(f"Start: {start.date()}, End: {end.date()}, File: {out_path}", flush=True)
+    if not result and backfill_year and ONLY_DAM in DAMS:
+        result = load_result(f"data/{year}_{part}.json")
+    print(f"Start: {start.date()}, End: {end.date()}, File: {out_path}",
+          flush=True)
+    print(f"Dams: {', '.join(DAMS_TO_RUN)}", flush=True)
     print_missing(result, start, end, "Start lo unna data batti")
 
     opt = Options()
@@ -781,10 +803,16 @@ def main():
     opt.add_argument("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
     driver = webdriver.Chrome(options=opt)
     try:
-        for win_start, win_end in windows(start, end):
-            scrape_window(driver, win_start, win_end, result)
+        # Modhata month chunks anni check cheyyali
+        for chunk_start, chunk_end in month_windows(start, end):
+            print(f"\n##### Chunk {chunk_start.date()} to {chunk_end.date()} #####",
+                  flush=True)
+            scrape_window(driver, chunk_start - timedelta(days=1), chunk_end,
+                          result,
+                          target_dates=expected_dates(chunk_start, chunk_end))
             save_result(out_path, result)
-            fill_missing(driver, result, win_start, win_end, out_path)
+        # Taruvatha miss dates matrame, last nunchi
+        fill_missing(driver, result, start, end, out_path)
     finally:
         driver.quit()
 
