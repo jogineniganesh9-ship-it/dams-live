@@ -2989,6 +2989,1324 @@
         }
       ],
       "no_data": []
+    },
+    "Buggavanka": {
+      "search": "Buggavanka",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-10-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "12",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.05",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "32",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "02-10-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "6",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.20",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "03-10-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "6",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.40",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "04-10-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "7",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.55",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "17",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "05-10-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "6",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.70",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "06-10-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "7",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.90",
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "17",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "07-10-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "7",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "581.00",
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "17",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "08-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "581.00",
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "09-10-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "7",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "581.20",
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "17",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "10-10-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "15",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "581.50",
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "11-10-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "16",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "581.86",
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "36",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "12-10-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "24",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "582.35",
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "54",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "13-10-2025",
+          "releases": {
+            "Inflow": "60",
+            "Inflow From Catchment": "30",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "583.17",
+          "storage_tmc": "0.13",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "14-10-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "17",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "583.66",
+          "storage_tmc": "0.13",
+          "inflow_cusecs": "57",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "15-10-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "18",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "584.15",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "58",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "16-10-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "19",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "584.65",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "59",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "17-10-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "10",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "585.00",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "18-10-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "9",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "585.30",
+          "storage_tmc": "0.15",
+          "inflow_cusecs": "39",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "19-10-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "11",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "585.60",
+          "storage_tmc": "0.15",
+          "inflow_cusecs": "46",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "20-10-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "5",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "586.00",
+          "storage_tmc": "0.16",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "21-10-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "16",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "586.30",
+          "storage_tmc": "0.16",
+          "inflow_cusecs": "46",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "24-10-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "16",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "586.30",
+          "storage_tmc": "0.16",
+          "inflow_cusecs": "46",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "27-10-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "16",
+            "Left Canal": "0",
+            "Losses": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "586.30",
+          "storage_tmc": "0.16",
+          "inflow_cusecs": "46",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "28-10-2025",
+          "releases": {
+            "Inflow": "200",
+            "Inflow From Catchment": "120",
+            "Left Canal": "65",
+            "Losses": "5",
+            "Right Canal": "20",
+            "Spillway": "200"
+          },
+          "level_ft": "603.70",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "320",
+          "outflow_cusecs": "290"
+        },
+        {
+          "date": "29-10-2025",
+          "releases": {
+            "Inflow": "200",
+            "Inflow From Catchment": "170",
+            "Left Canal": "65",
+            "Losses": "5",
+            "Right Canal": "20",
+            "Spillway": "200"
+          },
+          "level_ft": "604.70",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "370",
+          "outflow_cusecs": "290"
+        },
+        {
+          "date": "30-10-2025",
+          "releases": {
+            "Inflow": "200",
+            "Inflow From Catchment": "100",
+            "Left Canal": "65",
+            "Losses": "5",
+            "Right Canal": "20",
+            "Spillway": "300"
+          },
+          "level_ft": "604.30",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "300",
+          "outflow_cusecs": "390"
+        },
+        {
+          "date": "31-10-2025",
+          "releases": {
+            "Inflow": "200",
+            "Inflow From Catchment": "80",
+            "Left Canal": "65",
+            "Losses": "5",
+            "Right Canal": "20",
+            "Spillway": "0"
+          },
+          "level_ft": "605.00",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "280",
+          "outflow_cusecs": "90"
+        },
+        {
+          "date": "01-11-2025",
+          "releases": {
+            "Inflow": "100",
+            "Inflow From Catchment": "100",
+            "Left Canal": "65",
+            "Losses": "5",
+            "Right Canal": "20",
+            "Spillway": "0"
+          },
+          "level_ft": "606.00",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "200",
+          "outflow_cusecs": "90"
+        },
+        {
+          "date": "02-11-2025",
+          "releases": {
+            "Inflow": "100",
+            "Inflow From Catchment": "50",
+            "Left Canal": "65",
+            "Losses": "5",
+            "Right Canal": "20",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "150",
+          "outflow_cusecs": "90"
+        },
+        {
+          "date": "03-11-2025",
+          "releases": {
+            "Inflow": "100",
+            "Inflow From Catchment": "40",
+            "Left Canal": "65",
+            "Losses": "10",
+            "Right Canal": "25",
+            "Spillway": "0"
+          },
+          "level_ft": "607.00",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "140",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "04-11-2025",
+          "releases": {
+            "Inflow": "80",
+            "Inflow From Catchment": "40",
+            "Left Canal": "65",
+            "Losses": "10",
+            "Right Canal": "25",
+            "Spillway": "0"
+          },
+          "level_ft": "607.00",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "120",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "05-11-2025",
+          "releases": {
+            "Inflow": "100",
+            "Inflow From Catchment": "100",
+            "Left Canal": "65",
+            "Losses": "10",
+            "Right Canal": "25",
+            "Spillway": "100"
+          },
+          "level_ft": "606.80",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "200",
+          "outflow_cusecs": "200"
+        },
+        {
+          "date": "06-11-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "50",
+            "Left Canal": "65",
+            "Losses": "10",
+            "Right Canal": "25",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "07-11-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "50",
+            "Left Canal": "65",
+            "Losses": "10",
+            "Right Canal": "25",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "08-11-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "40",
+            "Left Canal": "65",
+            "Losses": "10",
+            "Right Canal": "25",
+            "Spillway": "0"
+          },
+          "level_ft": "606.30",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "09-11-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "10",
+            "Left Canal": "65",
+            "Losses": "5",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.10",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "85"
+        },
+        {
+          "date": "10-11-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "10",
+            "Left Canal": "0",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.10",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "25"
+        },
+        {
+          "date": "11-11-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "10",
+            "Left Canal": "0",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.30",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "25"
+        },
+        {
+          "date": "12-11-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "13-11-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "14-11-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "15-11-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "16-11-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "17-11-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "18-11-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "19-11-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "20-11-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "21-11-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "22-11-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "15",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "23-11-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "25",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.80",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "24-11-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "30",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.10",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.30",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "26-11-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.60",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "27-11-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.80",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "28-11-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.90",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "29-11-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "200"
+          },
+          "level_ft": "607.90",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "235"
+        },
+        {
+          "date": "30-11-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.00",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "01-12-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.10",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "02-12-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.30",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "03-12-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.40",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "04-12-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "150"
+          },
+          "level_ft": "607.30",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "85",
+          "outflow_cusecs": "185"
+        },
+        {
+          "date": "05-12-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "50",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "100"
+          },
+          "level_ft": "607.90",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "135"
+        },
+        {
+          "date": "06-12-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "50",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.00",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "08-12-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "50",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "100"
+          },
+          "level_ft": "607.45",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "135"
+        },
+        {
+          "date": "09-12-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "50",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "100"
+          },
+          "level_ft": "607.45",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "135"
+        },
+        {
+          "date": "10-12-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "40",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "80",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "11-12-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "40",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.00",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "80",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "12-12-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.30",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "13-12-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "30",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.40",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "14-12-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "30",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.60",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "15-12-2025",
+          "releases": {
+            "Inflow": "30",
+            "Inflow From Catchment": "30",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.80",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "16-12-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "25",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.80",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "17-12-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "25",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "100"
+          },
+          "level_ft": "607.10",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "135"
+        },
+        {
+          "date": "18-12-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "25",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "19-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "20",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "20-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "20",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "21-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "15",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "22-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "15",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "23-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "15",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "24-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "15",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "25-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "15",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "26-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "27-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "28-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.60",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "29-12-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.50",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "30-12-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.30",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "35"
+        },
+        {
+          "date": "31-12-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "10",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "606.30",
+          "storage_tmc": "0.44",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "35"
+        }
+      ],
+      "no_data": [
+        "22-10-2025",
+        "23-10-2025",
+        "25-10-2025",
+        "26-10-2025",
+        "07-12-2025"
+      ]
     }
   }
 }
