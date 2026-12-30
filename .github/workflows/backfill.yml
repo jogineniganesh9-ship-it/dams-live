@@ -32,10 +32,10 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 10
       matrix:
-        year: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
-        part: [1, 2, 3, 4]
+        year: [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017]
+        part: [4, 3, 2, 1]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
