@@ -1,11 +1,3 @@
-# dams_daily.py - APWRIMS Daily + Backfill (Trend kinda data, prathi date check)
-import time, os, json, re
-from datetime import datetime, timedelta
-from selenium import webdriver
-from selenium.webdriver.common.by import By
-from selenium.webdriver.chrome.options import Options
-from selenium.webdriver.common.keys import Keys
-
 DAMS = {
     "Pincha": "Pincha",
     "Gandikota": "Gandikota",
@@ -32,8 +24,8 @@ EXPECTED = {
     "Paidipalem": "paidipalem",
     "Vamikonda Sagar": "vamikonda",
     "Sarvaraya Sagar": "sarvaraja",
-    "TGP SR-I": "subsidiary reservoir -i-",
-    "TGP SR-II": "subsidiary reservoir -ii-",
+    "TGP SR-I": "subsidiary reservoir -i",
+    "TGP SR-II": "subsidiary reservoir -ii",
 }
 
 LEVEL_RANGE_FT = {
@@ -260,10 +252,12 @@ def data_correct(dam_name, days, body="", search_name=""):
         return False
     if exact_header_matches(dam_name, search_name, body):
         return level_in_range(dam_name, days)
-    expected = EXPECTED[dam_name]
-    if any(d["releases"] for d in days):
-        return any(expected in " ".join(d["releases"].keys()).lower()
-                   for d in days)
+    # Header lo dam peru kanapadakapothe (TGP dams), level range tho patu
+    # aa dam ke unna release perlu chudali
+    if dam_name in ("TGP SR-I", "TGP SR-II"):
+        keys = " ".join(
+            k.lower() for d in days for k in d["releases"].keys())
+        return level_in_range(dam_name, days) and "bund" in keys
     return level_in_range(dam_name, days)
 
 def days_signature(days):
