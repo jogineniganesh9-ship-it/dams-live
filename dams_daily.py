@@ -232,7 +232,18 @@ def data_correct(dam_name, days, body="", search_name=""):
         if expected in keys:
             return True
     if all(not d["releases"] for d in days):
-        return exact_header_matches(dam_name, search_name, body)
+        if exact_header_matches(dam_name, search_name, body):
+            return True
+        # Veligallu ki releases levu, level 1200 Ft paina unte
+        # adhi Veligallu data ne, migilina dams ki aa level radhu
+        if dam_name == "Veligallu":
+            try:
+                levels = [float(d["level_ft"]) for d in days
+                          if d.get("level_ft")]
+                return bool(levels) and all(
+                    1200 < level < 1400 for level in levels)
+            except Exception:
+                return False
     return False
 
 def days_signature(days):
