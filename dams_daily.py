@@ -1,3 +1,11 @@
+# dams_daily.py - APWRIMS Daily + Backfill (Trend kinda data, prathi date check)
+import time, os, json, re
+from datetime import datetime, timedelta
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.chrome.options import Options
+from selenium.webdriver.common.keys import Keys
+
 DAMS = {
     "Pincha": "Pincha",
     "Gandikota": "Gandikota",
