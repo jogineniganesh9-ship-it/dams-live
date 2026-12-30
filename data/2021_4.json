@@ -232,7 +232,8 @@
           "inflow_cusecs": "987",
           "outflow_cusecs": "883"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Buggavanka": {
       "search": "Buggavanka",
@@ -374,7 +375,8 @@
           "inflow_cusecs": "100",
           "outflow_cusecs": "100"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Veligallu": {
       "search": "Veligallu",
@@ -532,7 +534,8 @@
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
@@ -790,7 +793,8 @@
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Pincha": {
       "search": "Pincha",
@@ -1012,7 +1016,8 @@
           "inflow_cusecs": "456",
           "outflow_cusecs": "648"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
@@ -1295,22 +1300,26 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "50"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Paidipalem": {
       "search": "Paidipalem",
       "clicked": true,
-      "days": []
+      "days": [],
+      "no_data": []
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
       "clicked": true,
-      "days": []
+      "days": [],
+      "no_data": []
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
       "clicked": true,
-      "days": []
+      "days": [],
+      "no_data": []
     },
     "TGP SR-II": {
       "search": "Subsidiary Reservoir -Ii",
@@ -1348,7 +1357,8 @@
           "inflow_cusecs": "1,475",
           "outflow_cusecs": "1,475"
         }
-      ]
+      ],
+      "no_data": []
     },
     "TGP SR-I": {
       "search": "Subsidiary Reservoir -I",
@@ -1370,7 +1380,8 @@
           "inflow_cusecs": "2,065",
           "outflow_cusecs": "1,485"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Mylavaram": {
       "search": "Mylavaram",
@@ -1474,7 +1485,8 @@
           "inflow_cusecs": "85",
           "outflow_cusecs": "185"
         }
-      ]
+      ],
+      "no_data": []
     }
   }
 }
