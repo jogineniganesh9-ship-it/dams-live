@@ -2,6 +2,26 @@ name: APWRIMS Backfill Old Data
 
 on:
   workflow_dispatch:
+    inputs:
+      dam:
+        description: Dam peru (anni dams ayithe All)
+        required: true
+        default: All
+        type: choice
+        options:
+          - All
+          - Pincha
+          - Gandikota
+          - Buggavanka
+          - Veligallu
+          - Chitravathi
+          - Mylavaram
+          - Brahmamsagar
+          - Paidipalem
+          - Vamikonda Sagar
+          - Sarvaraya Sagar
+          - TGP SR-I
+          - TGP SR-II
 
 permissions:
   contents: write
@@ -12,6 +32,7 @@ jobs:
     timeout-minutes: 350
     strategy:
       fail-fast: false
+      max-parallel: 5
       matrix:
         year: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
         part: [1, 2, 3, 4]
@@ -21,11 +42,15 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install selenium
-      - name: Run backfill ${{ matrix.year }} part ${{ matrix.part }}
+      - name: Run backfill ${{ inputs.dam }} ${{ matrix.year }} part ${{ matrix.part }}
         env:
           BACKFILL_YEAR: ${{ matrix.year }}
           BACKFILL_PART: ${{ matrix.part }}
+          ONLY_DAM: ${{ inputs.dam }}
         run: python dams_daily.py
+      - name: Merge dam data
+        if: always()
+        run: python merge_backfill.py
       - name: Commit data
         if: always()
         run: |
@@ -37,7 +62,7 @@ jobs:
           fi
           git add data/${{ matrix.year }}_${{ matrix.part }}.json
           git diff --cached --quiet && exit 0
-          git commit -m "Backfill ${{ matrix.year }} part ${{ matrix.part }}"
+          git commit -m "Backfill ${{ inputs.dam }} ${{ matrix.year }} part ${{ matrix.part }}"
           for i in 1 2 3 4 5 6 7 8 9 10; do
             git pull --rebase origin main && git push && exit 0
             echo "Push avvaledhu, malli try chesthunna..."
