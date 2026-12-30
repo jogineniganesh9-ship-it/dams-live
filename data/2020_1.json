@@ -841,55 +841,35 @@
       "days": [
         {
           "date": "03-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "679.30",
-          "storage_tmc": "10.17",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "584.51",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "04-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "679.36",
-          "storage_tmc": "10.22",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "584.35",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "05-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "679.20",
-          "storage_tmc": "10.09",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "584.28",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "06-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "679.20",
-          "storage_tmc": "10.09",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "584.12",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "07-01-2020",
@@ -919,81 +899,51 @@
         },
         {
           "date": "09-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "679.13",
-          "storage_tmc": "10.04",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "583.53",
+          "storage_tmc": "0.13",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "10-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "679.04",
-          "storage_tmc": "9.97",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "583.30",
+          "storage_tmc": "0.13",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "11-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "678.97",
-          "storage_tmc": "9.93",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "583.14",
+          "storage_tmc": "0.13",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "12-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "678.97",
-          "storage_tmc": "9.93",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "582.97",
+          "storage_tmc": "0.13",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "13-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "678.87",
-          "storage_tmc": "9.86",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "582.71",
+          "storage_tmc": "0.13",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "14-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "678.87",
-          "storage_tmc": "9.86",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "582.55",
+          "storage_tmc": "0.13",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "15-01-2020",
@@ -1011,15 +961,18 @@
         {
           "date": "16-01-2020",
           "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
+            "Inflow": ""
           },
-          "level_ft": "678.31",
-          "storage_tmc": "9.47",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "level_ft": "582.22",
+          "storage_tmc": "0.12"
+        },
+        {
+          "date": "17-01-2020",
+          "releases": {
+            "Inflow": ""
+          },
+          "level_ft": "582.05",
+          "storage_tmc": "0.12"
         },
         {
           "date": "18-01-2020",
@@ -1037,18 +990,365 @@
         {
           "date": "19-01-2020",
           "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
+            "Inflow": "-"
           },
-          "level_ft": "678.64",
-          "storage_tmc": "9.70",
+          "level_ft": "581.73",
+          "storage_tmc": "0.12"
+        },
+        {
+          "date": "21-01-2020",
+          "releases": {
+            "Inflow": "-"
+          },
+          "level_ft": "581.56",
+          "storage_tmc": "0.12"
+        },
+        {
+          "date": "22-01-2020",
+          "releases": {
+            "Inflow": "-"
+          },
+          "level_ft": "581.50",
+          "storage_tmc": "0.12"
+        },
+        {
+          "date": "23-01-2020",
+          "releases": {
+            "Inflow": "-"
+          },
+          "level_ft": "581.33",
+          "storage_tmc": "0.11"
+        },
+        {
+          "date": "24-01-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "50",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "581.17",
+          "storage_tmc": "0.11",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "outflow_cusecs": "50"
+        },
+        {
+          "date": "25-01-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "50",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.84",
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "50"
+        },
+        {
+          "date": "02-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "10",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "579.86",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "03-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "579.56",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "04-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "579.46",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "05-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "579.43",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "06-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "579.27",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "07-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "579.04",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "08-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "578.94",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "09-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "578.77",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "10-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "578.71",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "11-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "578.61",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "12-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "578.54",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "13-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "578.38",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "14-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "578.25",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "15-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "578.05",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "16-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "577.95",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "17-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "577.79",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "18-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "577.72",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "19-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "577.23",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "26-02-2020",
+          "releases": {},
+          "level_ft": "576.11",
+          "storage_tmc": "0.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "28-02-2020",
+          "releases": {},
+          "level_ft": "576.11",
+          "storage_tmc": "0.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "08-03-2020",
+          "releases": {},
+          "level_ft": "575.79",
+          "storage_tmc": "0.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "09-03-2020",
+          "releases": {},
+          "level_ft": "575.79",
+          "storage_tmc": "0.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "01-01-2020",
+        "02-01-2020",
+        "20-01-2020",
+        "20-02-2020",
+        "21-02-2020",
+        "22-02-2020",
+        "23-02-2020",
+        "29-02-2020",
+        "01-03-2020",
+        "02-03-2020",
+        "03-03-2020",
+        "04-03-2020",
+        "05-03-2020",
+        "06-03-2020",
+        "07-03-2020",
+        "10-03-2020",
+        "11-03-2020",
+        "12-03-2020",
+        "13-03-2020",
+        "14-03-2020",
+        "15-03-2020",
+        "16-03-2020",
+        "17-03-2020",
+        "18-03-2020",
+        "19-03-2020",
+        "20-03-2020",
+        "21-03-2020",
+        "22-03-2020",
+        "23-03-2020",
+        "24-03-2020",
+        "25-03-2020",
+        "26-03-2020",
+        "29-03-2020",
+        "30-03-2020",
+        "31-03-2020"
+      ]
     },
     "Pincha": {
       "search": "Pincha",
