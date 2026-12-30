@@ -113,6 +113,18 @@
           "outflow_cusecs": "10"
         },
         {
+          "date": "05-07-2024",
+          "releases": {
+            "Left Canal": "10",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "977.45",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "10",
+          "outflow_cusecs": "10"
+        },
+        {
           "date": "06-07-2024",
           "releases": {
             "Left Canal": "10",
@@ -569,6 +581,54 @@
           "outflow_cusecs": "3"
         },
         {
+          "date": "13-08-2024",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "974.00",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "14-08-2024",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.90",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "15-08-2024",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.85",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "16-08-2024",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "974.00",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "6",
+          "outflow_cusecs": "2"
+        },
+        {
           "date": "17-08-2024",
           "releases": {
             "Left Canal": "2",
@@ -631,6 +691,8 @@
         {
           "date": "22-08-2024",
           "releases": {
+            "Inflow": "-",
+            "Inflow From Catchment": "-",
             "Left Canal": "2",
             "Right Canal": "0",
             "Spillway": "0"
@@ -643,6 +705,8 @@
         {
           "date": "23-08-2024",
           "releases": {
+            "Inflow": "-",
+            "Inflow From Catchment": "-",
             "Left Canal": "2",
             "Right Canal": "0",
             "Spillway": "0"
@@ -651,6 +715,398 @@
           "storage_tmc": "0.03",
           "inflow_cusecs": "0",
           "outflow_cusecs": "2"
+        },
+        {
+          "date": "24-08-2024",
+          "releases": {
+            "Inflow": "-",
+            "Inflow From Catchment": "-",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "974.10",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "25-08-2024",
+          "releases": {
+            "Inflow": "-",
+            "Inflow From Catchment": "-",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "974.00",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "27-08-2024",
+          "releases": {
+            "Inflow": "1",
+            "Inflow From Catchment": "2",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.71",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "3",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "28-08-2024",
+          "releases": {
+            "Inflow": "4",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.70",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "29-08-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.60",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "30-08-2024",
+          "releases": {
+            "Inflow": "1",
+            "Inflow From Catchment": "1",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.71",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "31-08-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.50",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "01-09-2024",
+          "releases": {
+            "Inflow": "8",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.60",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "8",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "02-09-2024",
+          "releases": {
+            "Inflow": "4",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.60",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "03-09-2024",
+          "releases": {
+            "Inflow": "4",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.60",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "04-09-2024",
+          "releases": {
+            "Inflow": "4",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.50",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "05-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.40",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "06-09-2024",
+          "releases": {
+            "Inflow": "4",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.40",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "07-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.30",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "08-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.20",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "09-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.10",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "10-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.00",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "11-09-2024",
+          "releases": {
+            "Inflow": "4",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.00",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "12-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.90",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "13-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.80",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "14-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.75",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "15-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.70",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "16-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "1",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.60",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1"
+        },
+        {
+          "date": "17-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.50",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "18-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.40",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "19-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.25",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "20-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "3",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.10",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "3"
+        },
+        {
+          "date": "21-09-2024",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "3",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.00",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "3"
         },
         {
           "date": "22-09-2024",
@@ -749,7 +1205,38 @@
           "storage_tmc": "0.02",
           "inflow_cusecs": "11",
           "outflow_cusecs": "2"
+        },
+        {
+          "date": "29-09-2024",
+          "releases": {
+            "Inflow": "7",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.30",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "30-09-2024",
+          "releases": {
+            "Inflow": "7",
+            "Inflow From Catchment": "0",
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.40",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "2"
         }
+      ],
+      "no_data": [
+        "26-08-2024"
       ]
     },
     "Gandikota": {
@@ -1782,7 +2269,8 @@
           "inflow_cusecs": "7",
           "outflow_cusecs": "2"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Buggavanka": {
       "search": "Buggavanka",
@@ -2901,7 +3389,8 @@
           "inflow_cusecs": "380",
           "outflow_cusecs": "2,330"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Veligallu": {
       "search": "Veligallu",
@@ -3825,7 +4314,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
@@ -4690,7 +5180,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "22"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Mylavaram": {
       "search": "Mylavaram",
@@ -5611,7 +6102,8 @@
           "inflow_cusecs": "1,410",
           "outflow_cusecs": "230"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
@@ -6717,7 +7209,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "341"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Paidipalem": {
       "search": "Paidipalem",
@@ -7473,7 +7966,8 @@
           "inflow_cusecs": "1,460",
           "outflow_cusecs": "499"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
@@ -8311,7 +8805,8 @@
           "inflow_cusecs": "770",
           "outflow_cusecs": "70"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
@@ -9015,7 +9510,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "15"
         }
-      ]
+      ],
+      "no_data": []
     },
     "TGP SR-I": {
       "search": "Subsidiary Reservoir -I",
@@ -9651,7 +10147,8 @@
           "inflow_cusecs": "280",
           "outflow_cusecs": "18"
         }
-      ]
+      ],
+      "no_data": []
     },
     "TGP SR-II": {
       "search": "Subsidiary Reservoir -Ii",
@@ -10172,7 +10669,8 @@
           "inflow_cusecs": "2,840",
           "outflow_cusecs": "2,741"
         }
-      ]
+      ],
+      "no_data": []
     }
   }
 }
