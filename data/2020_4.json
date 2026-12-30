@@ -39,10 +39,10 @@
         {
           "date": "02-10-2020",
           "releases": {},
-          "level_ft": "685.60",
-          "storage_tmc": "16.15",
-          "inflow_cusecs": "10,765",
-          "outflow_cusecs": "1,360"
+          "level_ft": "989.99",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "641",
+          "outflow_cusecs": "641"
         },
         {
           "date": "03-10-2020",
@@ -1403,6 +1403,76 @@
       "search": "Mylavaram",
       "clicked": true,
       "days": [
+        {
+          "date": "02-10-2020",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "2,094"
+          },
+          "level_ft": "967.65",
+          "storage_tmc": "6.85",
+          "inflow_cusecs": "2,164",
+          "outflow_cusecs": "2,134"
+        },
+        {
+          "date": "03-10-2020",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "2,094"
+          },
+          "level_ft": "967.59",
+          "storage_tmc": "6.83",
+          "inflow_cusecs": "2,164",
+          "outflow_cusecs": "2,134"
+        },
+        {
+          "date": "04-10-2020",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "594"
+          },
+          "level_ft": "967.26",
+          "storage_tmc": "6.74",
+          "inflow_cusecs": "664",
+          "outflow_cusecs": "634"
+        },
+        {
+          "date": "06-10-2020",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "967.42",
+          "storage_tmc": "6.78",
+          "inflow_cusecs": "290",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "07-10-2020",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "967.90",
+          "storage_tmc": "6.93",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "40"
+        },
         {
           "date": "13-10-2020",
           "releases": {
