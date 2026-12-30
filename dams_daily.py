@@ -168,17 +168,14 @@ def header_matches(dam_name, search_name, body):
     return False
 
 def data_correct(dam_name, days, body="", search_name=""):
-    if not days:
+    if not days or not days[0].get("level_ft"):
         return False
     expected = EXPECTED[dam_name]
     for day in days:
         keys = " ".join(day["releases"].keys()).lower()
         if expected in keys:
             return True
-    if header_matches(dam_name, search_name, body):
-        return bool(days[0].get("level_ft"))
-    if all(not d["releases"] for d in days):
-        return bool(days[0].get("level_ft"))
+    # Releases lo ee dam peru ledhu ante, idhi mundhu dam data
     return False
 
 def find_search_box(driver):
@@ -296,10 +293,16 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
                 if len(days) >= expected_days:
                     print(f"Correct data vachindhi (click {click_try+1}, {i}s wait)",
                           flush=True)
+                    print("Releases:", list(days[0]["releases"].keys())[:3],
+                          flush=True)
                     return days
                 print(f"Dates takkuva vachayi ({len(days)}/{expected_days}), "
                       "Trend malli click chesthunna...", flush=True)
                 break
+            if days and days[0].get("level_ft"):
+                print(f"Vachina data {dam_name} dhi kadhu, "
+                      f"releases: {list(days[0]['releases'].keys())[:2]}, "
+                      "wait chesthunna...", flush=True)
             if (click_try == 2 and i >= 5 and not days
                     and "No Data Available" in body
                     and header_matches(dam_name, search_name, body)):
@@ -472,7 +475,6 @@ def scrape_window(driver, start, end, result, only_dams=None,
                   target_dates=None):
     dams = only_dams if only_dams else list(DAMS.keys())
 
-    # Data unna kuda prathi dam, prathi date check cheyyali, skip cheyyakudadhu
     todo = []
     for dam_name in dams:
         from_date = DATA_FROM.get(dam_name)
@@ -506,7 +508,6 @@ def scrape_window(driver, start, end, result, only_dams=None,
         try:
             days = get_dam(driver, dam_name, search_name, expected_days)
             if not days:
-                # APWRIMS clear ga No Data Available annadhi
                 from_date = DATA_FROM.get(dam_name)
                 no_data_dates = [
                     d for d in target_dates
