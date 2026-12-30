@@ -324,7 +324,8 @@
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Buggavanka": {
       "search": "Buggavanka",
@@ -650,7 +651,8 @@
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Veligallu": {
       "search": "Veligallu",
@@ -992,7 +994,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
@@ -1326,7 +1329,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Mylavaram": {
       "search": "Mylavaram",
@@ -1660,7 +1664,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
@@ -1709,8 +1714,8 @@
         {
           "date": "02-04-2017",
           "releases": {},
-          "level_ft": "612.96",
-          "storage_tmc": "0.94",
+          "level_ft": "609.12",
+          "storage_tmc": "0.00",
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         },
@@ -2034,7 +2039,8 @@
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Paidipalem": {
       "search": "Paidipalem",
