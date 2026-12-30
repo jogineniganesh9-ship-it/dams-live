@@ -189,6 +189,46 @@
           "outflow_cusecs": "0"
         },
         {
+          "date": "19-04-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "20-04-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "21-04-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "23-04-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "24-04-2019",
+          "releases": {},
+          "level_ft": "994.26",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
           "date": "25-04-2019",
           "releases": {},
           "level_ft": "994.26",
@@ -230,6 +270,86 @@
         },
         {
           "date": "30-04-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "02-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "03-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "04-05-2019",
+          "releases": {},
+          "level_ft": "994.26",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "05-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "06-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "07-05-2019",
+          "releases": {},
+          "level_ft": "994.26",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "09-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "10-05-2019",
+          "releases": {},
+          "level_ft": "994.19",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "11-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "12-05-2019",
           "releases": {},
           "level_ft": "994.36",
           "storage_tmc": "0.23",
@@ -436,7 +556,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Gandikota": {
       "search": "Gandikota",
@@ -1971,7 +2092,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Veligallu": {
       "search": "Veligallu",
@@ -2703,7 +2825,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
@@ -3415,7 +3538,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Mylavaram": {
       "search": "Mylavaram",
@@ -4682,7 +4806,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "42"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Paidipalem": {
       "search": "Paidipalem",
@@ -5096,17 +5221,20 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "42"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
       "clicked": true,
-      "days": []
+      "days": [],
+      "no_data": []
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
       "clicked": true,
-      "days": []
+      "days": [],
+      "no_data": []
     },
     "TGP SR-I": {
       "search": "Subsidiary Reservoir -I",
@@ -5224,7 +5352,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "TGP SR-II": {
       "search": "Subsidiary Reservoir -Ii",
@@ -5430,7 +5559,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "20"
         }
-      ]
+      ],
+      "no_data": []
     }
   }
 }
