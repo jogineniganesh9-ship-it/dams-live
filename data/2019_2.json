@@ -1074,7 +1074,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Buggavanka": {
       "search": "Buggavanka",
@@ -3422,17 +3423,11 @@
       "days": [
         {
           "date": "01-04-2019",
-          "releases": {
-            "Inflow": "-",
-            "Ucil": "2",
-            "Rmc": "76",
-            "Drinking": "38",
-            "Spillway": "0"
-          },
-          "level_ft": "941.93",
-          "storage_tmc": "1.54",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "202"
+          "releases": {},
+          "level_ft": "608.76",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "02-04-2019",
@@ -3478,45 +3473,27 @@
         },
         {
           "date": "05-04-2019",
-          "releases": {
-            "Inflow": "-",
-            "Ucil": "2",
-            "Rmc": "76",
-            "Drinking": "38",
-            "Spillway": "0"
-          },
-          "level_ft": "940.98",
-          "storage_tmc": "1.43",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "179"
+          "releases": {},
+          "level_ft": "608.69",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "06-04-2019",
-          "releases": {
-            "Inflow": "-",
-            "Ucil": "2",
-            "Rmc": "76",
-            "Drinking": "38",
-            "Spillway": "0"
-          },
-          "level_ft": "940.81",
-          "storage_tmc": "1.41",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "210"
+          "releases": {},
+          "level_ft": "608.69",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "07-04-2019",
-          "releases": {
-            "Inflow": "-",
-            "Ucil": "2",
-            "Rmc": "76",
-            "Drinking": "38",
-            "Spillway": "0"
-          },
-          "level_ft": "940.65",
-          "storage_tmc": "1.39",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "210"
+          "releases": {},
+          "level_ft": "608.69",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "08-04-2019",
@@ -4126,7 +4103,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
