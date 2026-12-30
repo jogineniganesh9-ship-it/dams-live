@@ -85,8 +85,8 @@ def wait_overlay(driver):
             return
         time.sleep(1)
 
-def click_text(driver, text):
-    for _ in range(20):
+def click_text(driver, text, tries=20):
+    for _ in range(tries):
         for b in driver.find_elements(By.XPATH, f"//*[contains(text(),'{text}')]"):
             try:
                 if b.is_displayed():
@@ -287,7 +287,7 @@ def wait_search_box(driver):
     return False
 
 def open_data(driver):
-    click_text(driver, "Submit")
+    click_text(driver, "Submit", tries=3)
     wait_overlay(driver)
     click_text(driver, "DATA")
     wait_overlay(driver)
@@ -397,19 +397,17 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
         raise Exception("Row dorakaledhu")
     row = pick_row(driver, dam_name, rows)
     print("Row:", row.text.replace("\n", " | ")[:200], flush=True)
-    candidates = []
+    # Peru element kadhu, Medium / Major / Minor cell click cheyyali
+    target = None
     for el in row.find_elements(By.XPATH, ".//*"):
         try:
-            if el.is_displayed() and el.text.strip():
-                candidates.append(el)
+            if el.is_displayed() and el.text.strip() in (
+                    "Medium", "Major", "Minor"):
+                target = el
+                break
         except Exception:
             pass
-    named = [e for e in candidates
-             if search_name.lower() in e.text.strip().lower()
-             or first_word.lower() in e.text.strip().lower()]
-    if named:
-        target = min(named, key=lambda e: len(e.text.strip()))
-    else:
+    if target is None:
         target = row
     print("Click chesthunna:", target.text.strip()[:80], flush=True)
     driver.execute_script("arguments[0].click();", target)
@@ -419,7 +417,7 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
     days = []
     body = ""
     for click_try in range(3):
-        click_text(driver, "Trend")
+        click_text(driver, "Trend", tries=5)
         wait_overlay(driver)
         print(f"Trend click {click_try+1}/3", flush=True)
 
@@ -673,7 +671,6 @@ def scrape_window(driver, start, end, result, only_dams=None,
                            prev_signature=prev_signature)
             if days:
                 prev_signature = days_signature(days)
-            # Chunk dates matrame, mundhu venaka dates marchakudadhu
             days = [d for d in days if d["date"] in target_dates]
             if not days:
                 from_date = DATA_FROM.get(dam_name)
@@ -713,7 +710,6 @@ def fill_missing(driver, result, start, end, out_path):
     if not missing:
         return
     for dam_name, miss in missing.items():
-        # Last date nunchi venakki check cheyyali
         for date_str in reversed(miss):
             have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
             no_data = set(result.get(dam_name, {}).get("no_data", []))
@@ -784,7 +780,6 @@ def main():
             or (end - timedelta(days=6))
         out_path = "apwrims_daily.json"
 
-    # Pazha file unte andulo data teesukovali, verify kosam
     result = load_result(out_path)
     if not result and backfill_year and ONLY_DAM in DAMS:
         result = load_result(f"data/{year}_{part}.json")
@@ -803,7 +798,6 @@ def main():
     opt.add_argument("--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36")
     driver = webdriver.Chrome(options=opt)
     try:
-        # Modhata month chunks anni check cheyyali
         for chunk_start, chunk_end in month_windows(start, end):
             print(f"\n##### Chunk {chunk_start.date()} to {chunk_end.date()} #####",
                   flush=True)
@@ -811,7 +805,6 @@ def main():
                           result,
                           target_dates=expected_dates(chunk_start, chunk_end))
             save_result(out_path, result)
-        # Taruvatha miss dates matrame, last nunchi
         fill_missing(driver, result, start, end, out_path)
     finally:
         driver.quit()
