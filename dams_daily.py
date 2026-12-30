@@ -37,18 +37,18 @@ EXPECTED = {
 }
 
 LEVEL_RANGE_FT = {
-    "Pincha": (960, 1010),
-    "Gandikota": (630, 700),
-    "Buggavanka": (550, 615),
-    "Veligallu": (1250, 1385),
-    "Chitravathi": (910, 995),
-    "Mylavaram": (610, 665),
-    "Brahmamsagar": (560, 715),
-    "Paidipalem": (790, 935),
-    "Vamikonda Sagar": (605, 660),
-    "Sarvaraya Sagar": (590, 665),
-    "TGP SR-I": (630, 740),
-    "TGP SR-II": (635, 740),
+    "Pincha": (940, 1010),
+    "Gandikota": (610, 700),
+    "Buggavanka": (530, 615),
+    "Veligallu": (1230, 1385),
+    "Chitravathi": (890, 995),
+    "Mylavaram": (595, 665),
+    "Brahmamsagar": (540, 715),
+    "Paidipalem": (770, 935),
+    "Vamikonda Sagar": (590, 660),
+    "Sarvaraya Sagar": (575, 665),
+    "TGP SR-I": (610, 740),
+    "TGP SR-II": (615, 740),
 }
 
 DATA_FROM = {
@@ -228,18 +228,18 @@ def header_matches(dam_name, search_name, body):
 def exact_header_matches(dam_name, search_name, body):
     expected = EXPECTED[dam_name]
     lines = [l.strip().lower() for l in body.split("\n") if l.strip()]
-    for i, line in enumerate(lines):
-        if line.startswith("reservoir details"):
-            before = lines[max(0, i - 15):i]
-            for other_name, other_expected in EXPECTED.items():
-                if other_name == dam_name:
-                    continue
-                if other_expected in before or \
-                        other_expected + " reservoir" in before:
-                    return False
-            return any(expected in line and len(line) < 60
-                       for line in before)
-    return False
+    found = False
+    for line in lines:
+        if len(line) >= 60:
+            continue
+        if line.startswith(expected):
+            found = True
+        for other_name, other_expected in EXPECTED.items():
+            if other_name == dam_name:
+                continue
+            if line.startswith(other_expected):
+                return False
+    return found
 
 def level_in_range(dam_name, days):
     low, high = LEVEL_RANGE_FT[dam_name]
@@ -253,17 +253,16 @@ def level_in_range(dam_name, days):
 def data_correct(dam_name, days, body="", search_name=""):
     if not days or not any(d.get("level_ft") for d in days):
         return False
-    if not level_in_range(dam_name, days):
-        return False
     expected = EXPECTED[dam_name]
-    for day in days:
-        keys = " ".join(day["releases"].keys()).lower()
-        if expected in keys:
-            return True
-    if all(not d["releases"] for d in days):
-        return exact_header_matches(dam_name, search_name, body) \
-            or level_in_range(dam_name, days)
-    return False
+    # 1. Releases unte peru decide chesthundhi
+    if any(d["releases"] for d in days):
+        return any(expected in " ".join(d["releases"].keys()).lower()
+                   for d in days)
+    # 2. Releases levu ayithe header peru
+    if exact_header_matches(dam_name, search_name, body):
+        return True
+    # 3. Rendu levu ayithe level range
+    return level_in_range(dam_name, days)
 
 def days_signature(days):
     return tuple(sorted(
@@ -397,7 +396,6 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
         raise Exception("Row dorakaledhu")
     row = pick_row(driver, dam_name, rows)
     print("Row:", row.text.replace("\n", " | ")[:200], flush=True)
-    # Peru element kadhu, Medium / Major / Minor cell click cheyyali
     target = None
     for el in row.find_elements(By.XPATH, ".//*"):
         try:
@@ -684,14 +682,13 @@ def scrape_window(driver, start, end, result, only_dams=None,
                            allow_replace=True)
             else:
                 got = {d["date"] for d in days}
-                complete = all(date in got for date in target_dates)
-                if not complete:
-                    print(f"  Gamanika: {len(days)}/{len(target_dates)} dates "
-                          "matrame vachayi, pazha data marchanu",
-                          flush=True)
+                miss = [date for date in target_dates if date not in got]
+                if miss:
+                    print(f"  Gamanika: {', '.join(miss)} raledhu, "
+                          "taruvatha check chestha", flush=True)
                 merge_days(result, dam_name, search_name, days,
                            no_data_dates=[],
-                           allow_replace=complete)
+                           allow_replace=True)
             print("Days:", len(days),
                   [(d["date"], d.get("level_ft")) for d in days], flush=True)
         except Exception as e:
