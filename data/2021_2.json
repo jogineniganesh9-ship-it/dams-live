@@ -1,0 +1,712 @@
+{
+  "dams": {
+    "Gandikota": {
+      "search": "Gandikota",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-04-2021",
+          "releases": {},
+          "level_ft": "979.30",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {},
+          "level_ft": "979.30",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "03-04-2021",
+          "releases": {},
+          "level_ft": "979.20",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "04-04-2021",
+          "releases": {},
+          "level_ft": "978.94",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "05-04-2021",
+          "releases": {},
+          "level_ft": "978.87",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "06-04-2021",
+          "releases": {},
+          "level_ft": "978.71",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "07-04-2021",
+          "releases": {},
+          "level_ft": "978.54",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        }
+      ]
+    },
+    "Buggavanka": {
+      "search": "Buggavanka",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-04-2021",
+          "releases": {},
+          "level_ft": "694.62",
+          "storage_tmc": "25.37",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {},
+          "level_ft": "694.62",
+          "storage_tmc": "25.37",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "03-04-2021",
+          "releases": {},
+          "level_ft": "694.62",
+          "storage_tmc": "25.37",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "04-04-2021",
+          "releases": {},
+          "level_ft": "694.62",
+          "storage_tmc": "25.37",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "05-04-2021",
+          "releases": {},
+          "level_ft": "694.55",
+          "storage_tmc": "25.29",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "06-04-2021",
+          "releases": {},
+          "level_ft": "694.55",
+          "storage_tmc": "25.29",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "07-04-2021",
+          "releases": {},
+          "level_ft": "694.46",
+          "storage_tmc": "25.17",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        }
+      ]
+    },
+    "Veligallu": {
+      "search": "Veligallu",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-04-2021",
+          "releases": {},
+          "level_ft": "601.48",
+          "storage_tmc": "0.37",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {},
+          "level_ft": "601.31",
+          "storage_tmc": "0.36",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "07-04-2021",
+          "releases": {},
+          "level_ft": "600.43",
+          "storage_tmc": "0.35",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        }
+      ]
+    },
+    "Chitravathi": {
+      "search": "Chitravati Balancing Reservoir",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "20"
+          },
+          "level_ft": "1377.13",
+          "storage_tmc": "4.54",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "20"
+          },
+          "level_ft": "1377.13",
+          "storage_tmc": "4.54",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "03-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "20"
+          },
+          "level_ft": "1377.10",
+          "storage_tmc": "4.54",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "04-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "20"
+          },
+          "level_ft": "1377.10",
+          "storage_tmc": "4.54",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "05-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "20"
+          },
+          "level_ft": "1377.07",
+          "storage_tmc": "4.53",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "06-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "20"
+          },
+          "level_ft": "1377.07",
+          "storage_tmc": "4.53",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "07-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "20"
+          },
+          "level_ft": "1377.03",
+          "storage_tmc": "4.53",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        }
+      ]
+    },
+    "Mylavaram": {
+      "search": "Mylavaram",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "40",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.79",
+          "storage_tmc": "9.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "40",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.85",
+          "storage_tmc": "9.55",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "03-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "70",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.59",
+          "storage_tmc": "9.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "04-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "70",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.52",
+          "storage_tmc": "9.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "05-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "70",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.52",
+          "storage_tmc": "9.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "06-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "70",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.43",
+          "storage_tmc": "9.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "07-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Ucil": "2",
+            "Rmc": "70",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.62",
+          "storage_tmc": "9.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "110"
+        }
+      ]
+    },
+    "Brahmamsagar": {
+      "search": "Brahmamsagar",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-04-2021",
+          "releases": {},
+          "level_ft": "626.97",
+          "storage_tmc": "1.18",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {},
+          "level_ft": "626.87",
+          "storage_tmc": "1.17",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "03-04-2021",
+          "releases": {},
+          "level_ft": "626.71",
+          "storage_tmc": "1.16",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "04-04-2021",
+          "releases": {},
+          "level_ft": "626.57",
+          "storage_tmc": "1.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "05-04-2021",
+          "releases": {},
+          "level_ft": "626.38",
+          "storage_tmc": "1.12",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "06-04-2021",
+          "releases": {},
+          "level_ft": "626.25",
+          "storage_tmc": "1.11",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "07-04-2021",
+          "releases": {},
+          "level_ft": "626.12",
+          "storage_tmc": "1.10",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        }
+      ]
+    },
+    "Paidipalem": {
+      "search": "Paidipalem",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "281",
+            "Right Canal": "156",
+            "Drinking": "4"
+          },
+          "level_ft": "633.37",
+          "storage_tmc": "2.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "441"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "281",
+            "Right Canal": "156",
+            "Drinking": "4"
+          },
+          "level_ft": "633.37",
+          "storage_tmc": "2.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "441"
+        },
+        {
+          "date": "03-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "281",
+            "Right Canal": "156",
+            "Drinking": "4"
+          },
+          "level_ft": "633.37",
+          "storage_tmc": "2.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "441"
+        },
+        {
+          "date": "04-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "156",
+            "Drinking": "4"
+          },
+          "level_ft": "633.37",
+          "storage_tmc": "2.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "05-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "156",
+            "Drinking": "4"
+          },
+          "level_ft": "633.37",
+          "storage_tmc": "2.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "06-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "156",
+            "Drinking": "4"
+          },
+          "level_ft": "633.37",
+          "storage_tmc": "2.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "07-04-2021",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "156",
+            "Drinking": "4"
+          },
+          "level_ft": "633.37",
+          "storage_tmc": "2.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        }
+      ]
+    },
+    "Vamikonda Sagar": {
+      "search": "Vamikonda",
+      "clicked": true,
+      "days": []
+    },
+    "Pincha": {
+      "search": "Pincha",
+      "clicked": true,
+      "days": [
+        {
+          "date": "27-03-2021",
+          "releases": {},
+          "level_ft": "980.02",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "28-03-2021",
+          "releases": {},
+          "level_ft": "979.69",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "29-03-2021",
+          "releases": {},
+          "level_ft": "979.63",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "30-03-2021",
+          "releases": {},
+          "level_ft": "979.53",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "31-03-2021",
+          "releases": {},
+          "level_ft": "979.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "01-04-2021",
+          "releases": {},
+          "level_ft": "979.30",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {},
+          "level_ft": "979.30",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "03-04-2021",
+          "releases": {},
+          "level_ft": "979.20",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "04-04-2021",
+          "releases": {},
+          "level_ft": "978.94",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "05-04-2021",
+          "releases": {},
+          "level_ft": "978.87",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "06-04-2021",
+          "releases": {},
+          "level_ft": "978.71",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "07-04-2021",
+          "releases": {},
+          "level_ft": "978.54",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "08-04-2021",
+          "releases": {},
+          "level_ft": "978.54",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        }
+      ]
+    },
+    "Sarvaraya Sagar": {
+      "search": "Sarvaraja Sagar",
+      "clicked": true,
+      "days": []
+    },
+    "TGP SR-I": {
+      "search": "Subsidiary Reservoir -I",
+      "clicked": true,
+      "days": [
+        {
+          "date": "31-03-2021",
+          "releases": {},
+          "level_ft": "706.71",
+          "storage_tmc": "0.92",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "01-04-2021",
+          "releases": {},
+          "level_ft": "706.46",
+          "storage_tmc": "0.91",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "02-04-2021",
+          "releases": {},
+          "level_ft": "706.33",
+          "storage_tmc": "0.91",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "03-04-2021",
+          "releases": {},
+          "level_ft": "706.25",
+          "storage_tmc": "0.91",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "04-04-2021",
+          "releases": {},
+          "level_ft": "705.95",
+          "storage_tmc": "0.89",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "05-04-2021",
+          "releases": {},
+          "level_ft": "705.78",
+          "storage_tmc": "0.89",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "06-04-2021",
+          "releases": {},
+          "level_ft": "705.57",
+          "storage_tmc": "0.88",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        }
+      ]
+    },
+    "TGP SR-II": {
+      "search": "Subsidiary Reservoir -Ii",
+      "clicked": true,
+      "days": []
+    }
+  }
+}
