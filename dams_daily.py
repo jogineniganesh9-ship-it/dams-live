@@ -258,12 +258,12 @@ def level_in_range(dam_name, days):
 def data_correct(dam_name, days, body="", search_name=""):
     if not valid_levels(days):
         return False
+    if exact_header_matches(dam_name, search_name, body):
+        return level_in_range(dam_name, days)
     expected = EXPECTED[dam_name]
     if any(d["releases"] for d in days):
         return any(expected in " ".join(d["releases"].keys()).lower()
                    for d in days)
-    if exact_header_matches(dam_name, search_name, body):
-        return level_in_range(dam_name, days)
     return level_in_range(dam_name, days)
 
 def days_signature(days):
