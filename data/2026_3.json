@@ -1,0 +1,241 @@
+{
+  "dams": {
+    "Pincha": {
+      "search": "Pincha",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-07-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "-",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.55",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "02-07-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "-",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.50",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "03-07-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "-",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.45",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "04-07-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.40",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "05-07-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "4",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.40",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "06-07-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.35",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "07-07-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.30",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        }
+      ],
+      "no_data": []
+    },
+    "Gandikota": {
+      "search": "Gandikota",
+      "clicked": true,
+      "days": [],
+      "no_data": []
+    },
+    "Buggavanka": {
+      "search": "Buggavanka",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-07-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "8",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "0",
+            "Buggavanka Reservoir-left Canal": "7",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "582.30",
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "02-07-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "8",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "15",
+            "Buggavanka Reservoir-left Canal": "7",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "582.30",
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "15",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "03-07-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "8",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "0",
+            "Buggavanka Reservoir-left Canal": "7",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "582.20",
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "04-07-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "8",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "15",
+            "Buggavanka Reservoir-left Canal": "7",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "582.20",
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "15",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "05-07-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "8",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "0",
+            "Buggavanka Reservoir-left Canal": "5",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "582.00",
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "13"
+        },
+        {
+          "date": "06-07-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "8",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "10",
+            "Buggavanka Reservoir-left Canal": "2",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "582.00",
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "10",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "07-07-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "8",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "10",
+            "Buggavanka Reservoir-left Canal": "2",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "582.00",
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "10",
+          "outflow_cusecs": "10"
+        }
+      ],
+      "no_data": []
+    }
+  }
+}
