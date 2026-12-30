@@ -451,6 +451,14 @@
           "outflow_cusecs": "5"
         },
         {
+          "date": "15-01-2020",
+          "releases": {},
+          "level_ft": "987.37",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
           "date": "16-01-2020",
           "releases": {},
           "level_ft": "987.37",
@@ -515,6 +523,38 @@
           "outflow_cusecs": "28"
         },
         {
+          "date": "29-01-2020",
+          "releases": {},
+          "level_ft": "985.47",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "30-01-2020",
+          "releases": {},
+          "level_ft": "985.37",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "31-01-2020",
+          "releases": {},
+          "level_ft": "985.37",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "01-02-2020",
+          "releases": {},
+          "level_ft": "985.30",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
           "date": "02-02-2020",
           "releases": {},
           "level_ft": "985.20",
@@ -558,6 +598,14 @@
           "date": "07-02-2020",
           "releases": {},
           "level_ft": "984.48",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "7"
+        },
+        {
+          "date": "08-02-2020",
+          "releases": {},
+          "level_ft": "984.55",
           "storage_tmc": "0.23",
           "inflow_cusecs": "0",
           "outflow_cusecs": "7"
@@ -611,6 +659,14 @@
           "outflow_cusecs": "24"
         },
         {
+          "date": "15-02-2020",
+          "releases": {},
+          "level_ft": "983.23",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "24"
+        },
+        {
           "date": "16-02-2020",
           "releases": {},
           "level_ft": "983.40",
@@ -654,6 +710,14 @@
           "date": "21-02-2020",
           "releases": {},
           "level_ft": "982.15",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "24"
+        },
+        {
+          "date": "22-02-2020",
+          "releases": {},
+          "level_ft": "981.92",
           "storage_tmc": "0.23",
           "inflow_cusecs": "0",
           "outflow_cusecs": "24"
@@ -705,6 +769,46 @@
           "storage_tmc": "0.23",
           "inflow_cusecs": "0",
           "outflow_cusecs": "5"
+        },
+        {
+          "date": "01-03-2020",
+          "releases": {},
+          "level_ft": "980.77",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "02-03-2020",
+          "releases": {},
+          "level_ft": "980.35",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "03-03-2020",
+          "releases": {},
+          "level_ft": "980.28",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "11"
+        },
+        {
+          "date": "04-03-2020",
+          "releases": {},
+          "level_ft": "980.12",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "05-03-2020",
+          "releases": {},
+          "level_ft": "979.95",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "13-03-2020",
@@ -852,7 +956,17 @@
         }
       ],
       "no_data": [
+        "01-01-2020",
+        "02-01-2020",
+        "20-01-2020",
+        "26-01-2020",
         "29-02-2020",
+        "06-03-2020",
+        "07-03-2020",
+        "08-03-2020",
+        "09-03-2020",
+        "10-03-2020",
+        "11-03-2020",
         "21-03-2020"
       ]
     },
