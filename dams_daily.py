@@ -686,17 +686,31 @@ def scrape_window(driver, start, end, result, only_dams=None,
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
         days = None
-        for attempt in range(2):
+        for attempt in range(3):
             try:
                 days = get_dam(driver, dam_name, search_name,
                                expected_days,
                                prev_signature=prev_signature)
                 break
             except Exception as e:
-                print(f"ERROR attempt {attempt+1}/2:",
+                print(f"ERROR attempt {attempt+1}/3:",
                       str(e)[:120], flush=True)
                 wait_overlay(driver)
-                if attempt == 0:
+                if attempt == 2:
+                    break
+                if "Row dorakaledhu" in str(e):
+                    # Page state poyindhi, site malli open cheyyali,
+                    # lekapothe taruvatha dams ki kuda rows 0 vasthayi
+                    print(f"{dam_name} rows 0, site malli open chesi "
+                          "ade dam check chesthunna", flush=True)
+                    if not open_url(driver, url):
+                        break
+                    time.sleep(15)
+                    driver.find_element(
+                        By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
+                    time.sleep(1)
+                    open_data(driver)
+                else:
                     print(f"{dam_name} malli try chesthunna, "
                           "venakki velli click chestha", flush=True)
                     go_back(driver)
