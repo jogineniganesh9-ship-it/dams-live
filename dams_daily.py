@@ -59,8 +59,11 @@ def make_url(start, end):
 
 def wait_overlay(driver):
     for _ in range(30):
-        overlays = driver.find_elements(By.CSS_SELECTOR, ".ngx-overlay")
-        if not any(o.is_displayed() for o in overlays):
+        try:
+            overlays = driver.find_elements(By.CSS_SELECTOR, ".ngx-overlay")
+            if not any(o.is_displayed() for o in overlays):
+                return
+        except Exception:
             return
         time.sleep(1)
 
@@ -72,7 +75,7 @@ def click_text(driver, text):
                     driver.execute_script("arguments[0].click();", b)
                     print(f"Clicked: {text}", flush=True)
                     return True
-            except:
+            except Exception:
                 pass
         time.sleep(2)
     print(f"Click dorakaledhu: {text}", flush=True)
@@ -99,13 +102,20 @@ def build_days(dates, rows):
     return days
 
 def parse_trend_dom(driver):
-    for table in driver.find_elements(By.TAG_NAME, "table"):
-        rows = []
-        for tr in table.find_elements(By.TAG_NAME, "tr"):
-            cells = [c.text.strip() for c in
-                     tr.find_elements(By.XPATH, "./th|./td")]
-            if cells:
-                rows.append(cells)
+    try:
+        tables = driver.find_elements(By.TAG_NAME, "table")
+    except Exception:
+        return []
+    for table in tables:
+        try:
+            rows = []
+            for tr in table.find_elements(By.TAG_NAME, "tr"):
+                cells = [c.text.strip() for c in
+                         tr.find_elements(By.XPATH, "./th|./td")]
+                if cells:
+                    rows.append(cells)
+        except Exception:
+            continue
         dates = []
         header_index = -1
         for i, cells in enumerate(rows):
@@ -199,12 +209,6 @@ def header_matches(dam_name, search_name, body):
 
 def exact_header_matches(dam_name, search_name, body):
     expected = EXPECTED[dam_name]
-    names = {
-        expected,
-        expected + " reservoir",
-        search_name.lower(),
-        search_name.lower() + " reservoir",
-    }
     lines = [l.strip().lower() for l in body.split("\n") if l.strip()]
     for i, line in enumerate(lines):
         if line.startswith("reservoir details"):
@@ -215,7 +219,8 @@ def exact_header_matches(dam_name, search_name, body):
                 if other_expected in before or \
                         other_expected + " reservoir" in before:
                     return False
-            return any(line in names for line in before)
+            return any(expected in line and len(line) < 60
+                       for line in before)
     return False
 
 def data_correct(dam_name, days, body="", search_name=""):
@@ -240,7 +245,7 @@ def find_search_box(driver):
         try:
             if inp.is_displayed() and "Search" in (inp.get_attribute('placeholder') or ""):
                 return inp
-        except:
+        except Exception:
             pass
     return None
 
@@ -269,7 +274,7 @@ def go_back(driver):
                     wait_overlay(driver)
                     if wait_search_box(driver):
                         return True
-            except:
+            except Exception:
                 pass
         time.sleep(1)
     print("Andhra Pradesh dorakaledhu, DATA click chesthunna", flush=True)
@@ -349,9 +354,12 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
     for i in range(40):
         time.sleep(1)
         wait_overlay(driver)
-        rows = find_rows(driver, search_name)
-        if not rows:
-            rows = find_rows(driver, first_word)
+        try:
+            rows = find_rows(driver, search_name)
+            if not rows:
+                rows = find_rows(driver, first_word)
+        except Exception:
+            rows = []
         if rows:
             break
     print(f"Rows: {len(rows)}", flush=True)
@@ -364,7 +372,7 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
         try:
             if el.is_displayed() and el.text.strip():
                 candidates.append(el)
-        except:
+        except Exception:
             pass
     target = min(candidates, key=lambda e: len(e.text.strip()))
     print("Click chesthunna:", target.text, flush=True)
@@ -380,8 +388,14 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
         print(f"Trend click {click_try+1}/3", flush=True)
 
         for i in range(15):
-            body = driver.find_element(By.TAG_NAME, "body").text
-            days = parse_trend_dom(driver) or parse_trend(body)
+            try:
+                body = driver.find_element(By.TAG_NAME, "body").text
+                days = parse_trend_dom(driver) or parse_trend(body)
+            except Exception as e:
+                print(f"Page maruthundhi, malli chusthunna: {str(e)[:60]}",
+                      flush=True)
+                time.sleep(1)
+                continue
             if data_correct(dam_name, days, body, search_name):
                 if prev_signature and \
                         days_signature(days) == prev_signature:
@@ -444,7 +458,7 @@ def spike_dates(new_days):
             prev = float(days[i - 1]["level_ft"])
             cur = float(days[i]["level_ft"])
             nxt = float(days[i + 1]["level_ft"])
-        except:
+        except Exception:
             continue
         if abs(prev - nxt) < 1 and abs(cur - prev) > 3 and abs(cur - nxt) > 3:
             bad.add(days[i]["date"])
@@ -515,7 +529,7 @@ def load_result(path):
         try:
             with open(path, encoding='utf-8') as f:
                 return json.load(f).get("dams", {})
-        except:
+        except Exception:
             return {}
     return {}
 
