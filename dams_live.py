@@ -1,8 +1,6 @@
-# dams_live.py - APWRIMS 12 Dams - App Live Matrame, Telegram Ledhu
-import time
-import re
-import json
-from datetime import datetime
+# dams_daily.py - APWRIMS Daily + Backfill (Trend kinda data, prathi date check)
+import time, os, json, re
+from datetime import datetime, timedelta
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 from selenium.webdriver.chrome.options import Options
