@@ -793,6 +793,14 @@
           "outflow_cusecs": "641"
         },
         {
+          "date": "07-10-2020",
+          "releases": {},
+          "level_ft": "989.24",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "641",
+          "outflow_cusecs": "641"
+        },
+        {
           "date": "08-10-2020",
           "releases": {},
           "level_ft": "989.24",
@@ -888,7 +896,8 @@
           "inflow_cusecs": "641",
           "outflow_cusecs": "641"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
