@@ -5,6 +5,114 @@
       "clicked": true,
       "days": [
         {
+          "date": "28-12-2022",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "959.68",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "400",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "29-12-2022",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "959.51",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "400",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "30-12-2022",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "959.51",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "380",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "31-12-2022",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "965.50",
+          "storage_tmc": "0.01",
+          "inflow_cusecs": "380",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "01-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "965.50",
+          "storage_tmc": "0.01",
+          "inflow_cusecs": "350",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "02-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "959.28",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "350",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "03-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "959.35",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "350",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "04-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "959.28",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "350",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "05-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "959.12",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "300",
+          "outflow_cusecs": "2"
+        },
+        {
           "date": "06-01-2023",
           "releases": {
             "Left Canal": "2",
@@ -147,6 +255,378 @@
           "storage_tmc": "0.23",
           "inflow_cusecs": "175",
           "outflow_cusecs": "2"
+        },
+        {
+          "date": "19-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "958.60",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "175",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "20-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "958.76",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "175",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "21-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "958.76",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "175",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "22-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "958.69",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "175",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "23-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "994.85",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "175",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "24-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "964.50",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "150",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "25-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "964.50",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "150",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "964.50",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "150",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.99",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "955.09",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "962.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "30-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.82",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "31-01-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.49",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "01-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.66",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "02-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.72",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "03-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.66",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "04-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "961.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "05-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "961.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "06-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.66",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "07-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "961.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "08-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.40",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "09-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.40",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "10-02-2023",
+          "releases": {
+            "Left Canal": "2",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.49",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "90",
+          "outflow_cusecs": "2"
+        },
+        {
+          "date": "11-02-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.33",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "80",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "12-02-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "961.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "80",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "13-02-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "954.23",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "80",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "14-02-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "961.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "80",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "15-02-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "953.84",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "80",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "16-02-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "953.90",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "17-02-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "953.90",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "18-02-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "961.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "0"
         },
         {
           "date": "19-02-2023",
@@ -1830,6 +2310,58 @@
           "outflow_cusecs": "0"
         },
         {
+          "date": "25-01-2023",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.28",
+          "storage_tmc": "26.25",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.21",
+          "storage_tmc": "26.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.21",
+          "storage_tmc": "26.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.28",
+          "storage_tmc": "26.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
           "date": "30-01-2023",
           "releases": {
             "Gkli": "0",
@@ -2851,6 +3383,66 @@
           "outflow_cusecs": "8"
         },
         {
+          "date": "25-01-2023",
+          "releases": {
+            "Left Canal": "5",
+            "Right Canal": "5",
+            "Spillway": "0"
+          },
+          "level_ft": "594.32",
+          "storage_tmc": "0.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Left Canal": "5",
+            "Right Canal": "5",
+            "Spillway": "0"
+          },
+          "level_ft": "594.32",
+          "storage_tmc": "0.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Left Canal": "5",
+            "Right Canal": "5",
+            "Spillway": "0"
+          },
+          "level_ft": "593.50",
+          "storage_tmc": "0.25",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Left Canal": "5",
+            "Right Canal": "5",
+            "Spillway": "0"
+          },
+          "level_ft": "593.44",
+          "storage_tmc": "0.25",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Left Canal": "10",
+            "Right Canal": "5",
+            "Spillway": "0"
+          },
+          "level_ft": "594.00",
+          "storage_tmc": "0.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
           "date": "30-01-2023",
           "releases": {
             "Left Canal": "10",
@@ -3842,6 +4434,71 @@
           "outflow_cusecs": "84"
         },
         {
+          "date": "25-01-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1377.30",
+          "storage_tmc": "4.61",
+          "inflow_cusecs": "84",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1377.30",
+          "storage_tmc": "4.61",
+          "inflow_cusecs": "84",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1377.59",
+          "storage_tmc": "4.60",
+          "inflow_cusecs": "84",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1377.59",
+          "storage_tmc": "4.60",
+          "inflow_cusecs": "84",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1377.30",
+          "storage_tmc": "4.61",
+          "inflow_cusecs": "84",
+          "outflow_cusecs": "84"
+        },
+        {
           "date": "30-01-2023",
           "releases": {
             "Lmc": "4",
@@ -4164,6 +4821,71 @@
           "level_ft": "1377.00",
           "storage_tmc": "4.52",
           "inflow_cusecs": "38",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "24-02-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1376.76",
+          "storage_tmc": "4.54",
+          "inflow_cusecs": "38",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "25-02-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1376.73",
+          "storage_tmc": "4.53",
+          "inflow_cusecs": "38",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "26-02-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1376.68",
+          "storage_tmc": "4.53",
+          "inflow_cusecs": "38",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "27-02-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1376.62",
+          "storage_tmc": "4.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "28-02-2023",
+          "releases": {
+            "Lmc": "4",
+            "Rmc": "76",
+            "Drinking": "4",
+            "Spillway": "0"
+          },
+          "level_ft": "1376.84",
+          "storage_tmc": "4.50",
+          "inflow_cusecs": "84",
           "outflow_cusecs": "84"
         },
         {
@@ -4823,6 +5545,71 @@
           "outflow_cusecs": "150"
         },
         {
+          "date": "25-01-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "110",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.71",
+          "storage_tmc": "9.51",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "110",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.68",
+          "storage_tmc": "9.49",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "110",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.64",
+          "storage_tmc": "9.48",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "110",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.61",
+          "storage_tmc": "9.47",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "110",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.58",
+          "storage_tmc": "9.46",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "150"
+        },
+        {
           "date": "30-01-2023",
           "releases": {
             "Ucil": "2",
@@ -5144,6 +5931,71 @@
           },
           "level_ft": "974.94",
           "storage_tmc": "9.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "24-02-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "120",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.89",
+          "storage_tmc": "9.21",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "25-02-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "120",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.85",
+          "storage_tmc": "9.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "26-02-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "120",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.81",
+          "storage_tmc": "9.18",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "27-02-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "120",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.75",
+          "storage_tmc": "9.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "28-02-2023",
+          "releases": {
+            "Ucil": "2",
+            "Rmc": "120",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.72",
+          "storage_tmc": "9.14",
           "inflow_cusecs": "0",
           "outflow_cusecs": "160"
         },
@@ -5751,149 +6603,221 @@
         {
           "date": "20-01-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "140",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "631.36",
-          "storage_tmc": "1.65",
+          "level_ft": "696.18",
+          "storage_tmc": "15.12",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "436"
+          "outflow_cusecs": "399"
         },
         {
           "date": "21-01-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "140",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "631.20",
-          "storage_tmc": "1.63",
+          "level_ft": "696.02",
+          "storage_tmc": "15.07",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "436"
+          "outflow_cusecs": "399"
         },
         {
           "date": "22-01-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "140",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "630.94",
-          "storage_tmc": "1.60",
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "436"
+          "outflow_cusecs": "399"
         },
         {
           "date": "23-01-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "140",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "630.77",
-          "storage_tmc": "1.58",
+          "level_ft": "695.76",
+          "storage_tmc": "14.99",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "436"
+          "outflow_cusecs": "399"
         },
         {
           "date": "24-01-2023",
           "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "695.63",
+          "storage_tmc": "14.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "25-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "695.50",
+          "storage_tmc": "14.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "695.37",
+          "storage_tmc": "14.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
             "Evaporation Losses": "50",
             "Rtpp": "36",
             "South Canal": "210",
-            "North Canal": "140",
+            "North Canal": "120",
             "Drinking": "0",
             "Spillway": "0"
           },
-          "level_ft": "653.84",
-          "storage_tmc": "5.35",
+          "level_ft": "629.92",
+          "storage_tmc": "1.47",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "436"
+          "outflow_cusecs": "416"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "210",
+            "North Canal": "120",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "629.72",
+          "storage_tmc": "1.45",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "416"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "210",
+            "North Canal": "120",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "652.79",
+          "storage_tmc": "5.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "416"
         },
         {
           "date": "30-01-2023",
           "releases": {
-            "Left Canal": "280",
-            "Right Canal": "85",
-            "Drinking": "4"
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "210",
+            "North Canal": "120",
+            "Drinking": "0",
+            "Spillway": "0"
           },
-          "level_ft": "633.46",
-          "storage_tmc": "2.63",
+          "level_ft": "629.30",
+          "storage_tmc": "1.41",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "399"
+          "outflow_cusecs": "416"
         },
         {
           "date": "31-01-2023",
           "releases": {
-            "Left Canal": "280",
-            "Right Canal": "85",
-            "Drinking": "4"
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "210",
+            "North Canal": "120",
+            "Drinking": "0",
+            "Spillway": "0"
           },
-          "level_ft": "633.46",
-          "storage_tmc": "2.63",
+          "level_ft": "629.13",
+          "storage_tmc": "1.40",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "399"
+          "outflow_cusecs": "416"
         },
         {
           "date": "01-02-2023",
           "releases": {
-            "Left Canal": "280",
-            "Right Canal": "85",
-            "Drinking": "4"
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "210",
+            "North Canal": "120",
+            "Drinking": "0",
+            "Spillway": "0"
           },
-          "level_ft": "633.46",
-          "storage_tmc": "2.63",
+          "level_ft": "628.94",
+          "storage_tmc": "1.38",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "399"
+          "outflow_cusecs": "416"
         },
         {
           "date": "02-02-2023",
           "releases": {
-            "Left Canal": "280",
-            "Right Canal": "85",
-            "Drinking": "4"
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "210",
+            "North Canal": "120",
+            "Drinking": "0",
+            "Spillway": "0"
           },
-          "level_ft": "633.46",
-          "storage_tmc": "2.63",
+          "level_ft": "628.67",
+          "storage_tmc": "1.35",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "399"
+          "outflow_cusecs": "416"
         },
         {
           "date": "03-02-2023",
           "releases": {
-            "Left Canal": "280",
-            "Right Canal": "85",
-            "Drinking": "4"
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "210",
+            "North Canal": "120",
+            "Drinking": "0",
+            "Spillway": "0"
           },
-          "level_ft": "633.46",
-          "storage_tmc": "2.63",
+          "level_ft": "628.51",
+          "storage_tmc": "1.34",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "399"
+          "outflow_cusecs": "416"
         },
         {
           "date": "04-02-2023",
           "releases": {
-            "Left Canal": "280",
-            "Right Canal": "85",
-            "Drinking": "4"
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "210",
+            "North Canal": "120",
+            "Drinking": "0",
+            "Spillway": "0"
           },
-          "level_ft": "694.18",
-          "storage_tmc": "14.56",
+          "level_ft": "651.64",
+          "storage_tmc": "4.99",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "399"
+          "outflow_cusecs": "416"
         },
         {
           "date": "05-02-2023",
@@ -5925,77 +6849,74 @@
         {
           "date": "07-02-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "120",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "651.05",
-          "storage_tmc": "4.89",
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "416"
+          "outflow_cusecs": "399"
         },
         {
           "date": "08-02-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "120",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "627.36",
-          "storage_tmc": "1.22",
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "416"
+          "outflow_cusecs": "399"
         },
         {
           "date": "09-02-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "120",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "627.17",
-          "storage_tmc": "1.20",
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "416"
+          "outflow_cusecs": "399"
         },
         {
           "date": "10-02-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "120",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "627.00",
-          "storage_tmc": "1.19",
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "416"
+          "outflow_cusecs": "399"
         },
         {
           "date": "11-02-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "120",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "626.87",
-          "storage_tmc": "1.17",
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "416"
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "12-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "693.14",
+          "storage_tmc": "14.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
         },
         {
           "date": "13-02-2023",
@@ -6015,61 +6936,215 @@
         {
           "date": "14-02-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "120",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "648.95",
-          "storage_tmc": "4.49",
+          "level_ft": "692.87",
+          "storage_tmc": "14.20",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "416"
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "15-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
         },
         {
           "date": "16-02-2023",
           "releases": {
-            "Evaporation Losses": "50",
-            "Rtpp": "36",
-            "South Canal": "210",
-            "North Canal": "120",
-            "Drinking": "0",
-            "Spillway": "0"
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
           },
-          "level_ft": "648.49",
-          "storage_tmc": "4.41",
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "416"
+          "outflow_cusecs": "399"
         },
         {
           "date": "17-02-2023",
           "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "692.48",
+          "storage_tmc": "14.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "18-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "692.35",
+          "storage_tmc": "14.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "19-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "692.21",
+          "storage_tmc": "14.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "20-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "21-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "22-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.82",
+          "storage_tmc": "13.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "23-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "24-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.56",
+          "storage_tmc": "13.84",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "25-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.43",
+          "storage_tmc": "13.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "26-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.30",
+          "storage_tmc": "13.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "27-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.16",
+          "storage_tmc": "13.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "28-02-2023",
+          "releases": {
             "Evaporation Losses": "50",
             "Rtpp": "36",
-            "South Canal": "210",
+            "South Canal": "200",
             "North Canal": "120",
             "Drinking": "0",
             "Spillway": "0"
           },
-          "level_ft": "648.31",
-          "storage_tmc": "4.37",
+          "level_ft": "622.97",
+          "storage_tmc": "0.82",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "416"
+          "outflow_cusecs": "406"
         },
         {
           "date": "01-03-2023",
-          "releases": {},
+          "releases": {
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "200",
+            "North Canal": "140",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
           "level_ft": "646.03",
           "storage_tmc": "3.91",
-          "inflow_cusecs": "0"
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "426"
         },
         {
           "date": "02-03-2023",
-          "releases": {},
+          "releases": {
+            "Evaporation Losses": "50",
+            "Rtpp": "36",
+            "South Canal": "200",
+            "North Canal": "140",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
           "level_ft": "622.41",
           "storage_tmc": "0.78",
-          "inflow_cusecs": "0"
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "426"
         },
         {
           "date": "03-03-2023",
@@ -6496,6 +7571,66 @@
           "outflow_cusecs": "164"
         },
         {
+          "date": "13-01-2023",
+          "releases": {
+            "Left Canal": "80",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "199"
+        },
+        {
+          "date": "14-01-2023",
+          "releases": {
+            "Left Canal": "260",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "379"
+        },
+        {
+          "date": "15-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "697.00",
+          "storage_tmc": "15.35",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "16-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "696.84",
+          "storage_tmc": "15.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "17-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "696.68",
+          "storage_tmc": "15.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
           "date": "18-01-2023",
           "releases": {
             "Left Canal": "280",
@@ -6576,6 +7711,66 @@
           },
           "level_ft": "695.63",
           "storage_tmc": "14.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "25-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "695.50",
+          "storage_tmc": "14.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "695.37",
+          "storage_tmc": "14.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "695.23",
+          "storage_tmc": "14.85",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "633.46",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "694.97",
+          "storage_tmc": "14.77",
           "inflow_cusecs": "0",
           "outflow_cusecs": "399"
         },
@@ -6786,24 +7981,156 @@
         {
           "date": "16-02-2023",
           "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "910.75",
+          "storage_tmc": "5.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "17-02-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "910.56",
+          "storage_tmc": "5.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "18-02-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "910.37",
+          "storage_tmc": "5.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "19-02-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "910.18",
+          "storage_tmc": "5.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "20-02-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "908.79",
+          "storage_tmc": "5.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "21-02-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "908.70",
+          "storage_tmc": "5.04",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "22-02-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "908.01",
+          "storage_tmc": "5.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "23-02-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "908.00",
+          "storage_tmc": "5.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "24-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.56",
+          "storage_tmc": "13.84",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "25-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.43",
+          "storage_tmc": "13.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "26-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.30",
+          "storage_tmc": "13.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "27-02-2023",
+          "releases": {
+            "Left Canal": "280",
+            "Right Canal": "85",
+            "Drinking": "4"
+          },
+          "level_ft": "691.16",
+          "storage_tmc": "13.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "28-02-2023",
+          "releases": {
             "Left Canal": "280",
             "Right Canal": "85",
             "Drinking": "4"
           },
           "level_ft": "633.46",
           "storage_tmc": "2.63",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "399"
-        },
-        {
-          "date": "17-02-2023",
-          "releases": {
-            "Left Canal": "280",
-            "Right Canal": "85",
-            "Drinking": "4"
-          },
-          "level_ft": "692.48",
-          "storage_tmc": "14.09",
           "inflow_cusecs": "0",
           "outflow_cusecs": "399"
         },
@@ -7210,6 +8537,66 @@
           "outflow_cusecs": "180"
         },
         {
+          "date": "13-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "916.21",
+          "storage_tmc": "5.54",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "14-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "915.98",
+          "storage_tmc": "5.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "15-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "915.79",
+          "storage_tmc": "5.51",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "16-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "915.60",
+          "storage_tmc": "5.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "17-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "915.42",
+          "storage_tmc": "5.49",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
           "date": "18-01-2023",
           "releases": {
             "Ls": "10",
@@ -7236,60 +8623,115 @@
         {
           "date": "20-01-2023",
           "releases": {
-            "Ls": "10",
-            "Mcs": "20",
-            "Head Sluice": "150"
+            "Lmc": "0",
+            "Rmc": "10"
           },
-          "level_ft": "914.85",
-          "storage_tmc": "5.44",
+          "level_ft": "640.88",
+          "storage_tmc": "0.47",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "180"
+          "outflow_cusecs": "20"
         },
         {
           "date": "21-01-2023",
           "releases": {
-            "Ls": "10",
-            "Mcs": "20",
-            "Head Sluice": "150"
+            "Lmc": "0",
+            "Rmc": "10"
           },
-          "level_ft": "914.66",
-          "storage_tmc": "5.42",
+          "level_ft": "640.83",
+          "storage_tmc": "0.47",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "180"
+          "outflow_cusecs": "20"
         },
         {
           "date": "22-01-2023",
           "releases": {
-            "Ls": "10",
-            "Mcs": "20",
-            "Head Sluice": "150"
+            "Lmc": "0",
+            "Rmc": "10"
           },
-          "level_ft": "914.47",
-          "storage_tmc": "5.41",
+          "level_ft": "640.80",
+          "storage_tmc": "0.47",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "180"
+          "outflow_cusecs": "20"
         },
         {
           "date": "23-01-2023",
           "releases": {
-            "Ls": "10",
-            "Mcs": "20",
-            "Head Sluice": "150"
+            "Lmc": "0",
+            "Rmc": "10"
           },
-          "level_ft": "914.34",
-          "storage_tmc": "5.40",
+          "level_ft": "640.76",
+          "storage_tmc": "0.47",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "180"
+          "outflow_cusecs": "20"
         },
         {
           "date": "24-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "640.73",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "25-01-2023",
           "releases": {
             "Ls": "10",
             "Mcs": "20",
             "Head Sluice": "150"
           },
-          "level_ft": "914.22",
-          "storage_tmc": "5.38",
+          "level_ft": "913.37",
+          "storage_tmc": "5.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "913.84",
+          "storage_tmc": "5.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "913.65",
+          "storage_tmc": "5.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "913.46",
+          "storage_tmc": "5.33",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "913.27",
+          "storage_tmc": "5.32",
           "inflow_cusecs": "0",
           "outflow_cusecs": "180"
         },
@@ -7476,48 +8918,167 @@
         {
           "date": "14-02-2023",
           "releases": {
-            "Ls": "10",
-            "Mcs": "20",
-            "Head Sluice": "150"
+            "Lmc": "0",
+            "Rmc": "10"
           },
-          "level_ft": "911.13",
-          "storage_tmc": "5.14",
+          "level_ft": "640.05",
+          "storage_tmc": "0.42",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "180"
+          "outflow_cusecs": "15"
         },
         {
           "date": "15-02-2023",
           "releases": {
-            "Ls": "10",
-            "Mcs": "20",
-            "Head Sluice": "150"
+            "Lmc": "0",
+            "Rmc": "10"
           },
-          "level_ft": "910.94",
-          "storage_tmc": "5.13",
+          "level_ft": "640.03",
+          "storage_tmc": "0.42",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "180"
+          "outflow_cusecs": "15"
         },
         {
           "date": "16-02-2023",
           "releases": {
-            "Ls": "10",
-            "Mcs": "20",
-            "Head Sluice": "150"
+            "Lmc": "0",
+            "Rmc": "10"
           },
-          "level_ft": "910.75",
-          "storage_tmc": "5.12",
+          "level_ft": "639.99",
+          "storage_tmc": "0.42",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "180"
+          "outflow_cusecs": "15"
         },
         {
           "date": "17-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "639.96",
+          "storage_tmc": "0.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "18-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "639.93",
+          "storage_tmc": "0.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "19-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "639.90",
+          "storage_tmc": "0.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "20-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "639.89",
+          "storage_tmc": "0.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "21-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "639.86",
+          "storage_tmc": "0.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "22-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "639.83",
+          "storage_tmc": "0.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "23-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.80",
+          "storage_tmc": "0.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "24-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.76",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "25-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.73",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "26-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.70",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "27-02-2023",
           "releases": {
             "Ls": "10",
             "Mcs": "20",
             "Head Sluice": "150"
           },
-          "level_ft": "910.56",
-          "storage_tmc": "5.10",
+          "level_ft": "908.91",
+          "storage_tmc": "4.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "28-02-2023",
+          "releases": {
+            "Ls": "10",
+            "Mcs": "20",
+            "Head Sluice": "150"
+          },
+          "level_ft": "908.54",
+          "storage_tmc": "4.94",
           "inflow_cusecs": "0",
           "outflow_cusecs": "180"
         },
@@ -7911,6 +9472,17 @@
           "outflow_cusecs": "20"
         },
         {
+          "date": "13-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "641.08",
+          "storage_tmc": "0.49",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
           "date": "18-01-2023",
           "releases": {
             "Lmc": "0",
@@ -7983,6 +9555,61 @@
             "Rmc": "10"
           },
           "level_ft": "640.73",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "25-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "640.70",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "640.67",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "640.63",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "640.62",
+          "storage_tmc": "0.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "10"
+          },
+          "level_ft": "640.58",
           "storage_tmc": "0.46",
           "inflow_cusecs": "0",
           "outflow_cusecs": "20"
@@ -8167,32 +9794,131 @@
           "date": "15-02-2023",
           "releases": {
             "Lmc": "0",
-            "Rmc": "10"
+            "Rmc": "0"
           },
-          "level_ft": "640.03",
-          "storage_tmc": "0.42",
+          "level_ft": "632.58",
+          "storage_tmc": "0.70",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "outflow_cusecs": "5"
         },
         {
           "date": "16-02-2023",
           "releases": {
             "Lmc": "0",
-            "Rmc": "10"
+            "Rmc": "0"
           },
-          "level_ft": "639.99",
-          "storage_tmc": "0.42",
+          "level_ft": "632.56",
+          "storage_tmc": "0.70",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "outflow_cusecs": "5"
         },
         {
           "date": "17-02-2023",
           "releases": {
             "Lmc": "0",
-            "Rmc": "10"
+            "Rmc": "0"
           },
-          "level_ft": "639.96",
-          "storage_tmc": "0.42",
+          "level_ft": "632.56",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "18-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.53",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "19-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.53",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "20-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.53",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "21-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.51",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "24-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.76",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "25-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.73",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "26-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.70",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "27-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.67",
+          "storage_tmc": "0.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "28-02-2023",
+          "releases": {
+            "Lmc": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "639.63",
+          "storage_tmc": "0.40",
           "inflow_cusecs": "0",
           "outflow_cusecs": "15"
         },
@@ -8566,6 +10292,17 @@
           "outflow_cusecs": "10"
         },
         {
+          "date": "13-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.96",
+          "storage_tmc": "0.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
           "date": "18-01-2023",
           "releases": {
             "Lmc": "0",
@@ -8641,6 +10378,61 @@
           "storage_tmc": "0.71",
           "inflow_cusecs": "0",
           "outflow_cusecs": "10"
+        },
+        {
+          "date": "25-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.74",
+          "storage_tmc": "0.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.73",
+          "storage_tmc": "0.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.73",
+          "storage_tmc": "0.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.73",
+          "storage_tmc": "0.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.69",
+          "storage_tmc": "0.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
         },
         {
           "date": "30-01-2023",
@@ -8843,10 +10635,124 @@
         {
           "date": "17-02-2023",
           "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "707.35",
+          "storage_tmc": "0.95",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "18-02-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "707.35",
+          "storage_tmc": "0.95",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "19-02-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "707.19",
+          "storage_tmc": "0.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "20-02-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "707.02",
+          "storage_tmc": "0.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "21-02-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "707.02",
+          "storage_tmc": "0.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "22-02-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "706.86",
+          "storage_tmc": "0.93",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "23-02-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "706.69",
+          "storage_tmc": "0.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "24-02-2023",
+          "releases": {
             "Lmc": "0",
             "Rmc": "0"
           },
-          "level_ft": "632.56",
+          "level_ft": "632.50",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "25-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.48",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "26-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.48",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "27-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.48",
+          "storage_tmc": "0.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "28-02-2023",
+          "releases": {
+            "Lmc": "0",
+            "Rmc": "0"
+          },
+          "level_ft": "632.46",
           "storage_tmc": "0.70",
           "inflow_cusecs": "0",
           "outflow_cusecs": "5"
@@ -9208,6 +11114,16 @@
           "outflow_cusecs": "82"
         },
         {
+          "date": "13-01-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "711.61",
+          "storage_tmc": "1.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
           "date": "18-01-2023",
           "releases": {
             "Cmp": "82"
@@ -9276,6 +11192,56 @@
           "storage_tmc": "1.09",
           "inflow_cusecs": "0",
           "outflow_cusecs": "82"
+        },
+        {
+          "date": "25-01-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "710.79",
+          "storage_tmc": "1.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "26-01-2023",
+          "releases": {
+            "Cmp": "167"
+          },
+          "level_ft": "710.63",
+          "storage_tmc": "1.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "167"
+        },
+        {
+          "date": "27-01-2023",
+          "releases": {
+            "Cmp": "167"
+          },
+          "level_ft": "710.30",
+          "storage_tmc": "1.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "167"
+        },
+        {
+          "date": "28-01-2023",
+          "releases": {
+            "Cmp": "167"
+          },
+          "level_ft": "710.30",
+          "storage_tmc": "1.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "167"
+        },
+        {
+          "date": "29-01-2023",
+          "releases": {
+            "Cmp": "167"
+          },
+          "level_ft": "710.14",
+          "storage_tmc": "1.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "167"
         },
         {
           "date": "30-01-2023",
@@ -9466,6 +11432,66 @@
           "storage_tmc": "0.95",
           "inflow_cusecs": "0",
           "outflow_cusecs": "82"
+        },
+        {
+          "date": "18-02-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "707.35",
+          "storage_tmc": "0.95",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "24-02-2023",
+          "releases": {
+            "Cmp": "82"
+          },
+          "level_ft": "706.53",
+          "storage_tmc": "0.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "25-02-2023",
+          "releases": {
+            "Cmp": "232"
+          },
+          "level_ft": "705.71",
+          "storage_tmc": "0.89",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "232"
+        },
+        {
+          "date": "26-02-2023",
+          "releases": {
+            "Cmp": "232"
+          },
+          "level_ft": "705.22",
+          "storage_tmc": "0.87",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "232"
+        },
+        {
+          "date": "27-02-2023",
+          "releases": {
+            "Cmp": "312"
+          },
+          "level_ft": "704.40",
+          "storage_tmc": "0.84",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "312"
+        },
+        {
+          "date": "28-02-2023",
+          "releases": {
+            "Cmp": "268"
+          },
+          "level_ft": "703.74",
+          "storage_tmc": "0.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "268"
         },
         {
           "date": "01-03-2023",
