@@ -1470,866 +1470,1005 @@
         {
           "date": "01-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "2",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "1,300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.25",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "2",
-          "outflow_cusecs": "2"
+          "level_ft": "688.48",
+          "storage_tmc": "18.47",
+          "inflow_cusecs": "1,300",
+          "outflow_cusecs": "100"
         },
         {
           "date": "02-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "2",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "2,300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.25",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "2",
-          "outflow_cusecs": "2"
+          "level_ft": "688.66",
+          "storage_tmc": "18.62",
+          "inflow_cusecs": "2,300",
+          "outflow_cusecs": "100"
         },
         {
           "date": "03-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "2",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "1,700",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.20",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "level_ft": "688.89",
+          "storage_tmc": "18.80",
+          "inflow_cusecs": "1,700",
+          "outflow_cusecs": "100"
         },
         {
           "date": "04-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "2",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "1,200",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.15",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "level_ft": "689.01",
+          "storage_tmc": "18.90",
+          "inflow_cusecs": "1,200",
+          "outflow_cusecs": "100"
         },
         {
           "date": "05-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.10",
-          "storage_tmc": "0.06",
+          "level_ft": "689.01",
+          "storage_tmc": "18.89",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "4"
+          "outflow_cusecs": "100"
         },
         {
           "date": "06-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "18",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.25",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "18",
-          "outflow_cusecs": "4"
+          "level_ft": "688.99",
+          "storage_tmc": "18.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "07-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.30",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.98",
+          "storage_tmc": "18.87",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "08-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.30",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.96",
+          "storage_tmc": "18.86",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "09-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.35",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.96",
+          "storage_tmc": "18.86",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "10-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.40",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.94",
+          "storage_tmc": "18.85",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "11-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.40",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.93",
+          "storage_tmc": "18.84",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "12-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.40",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.93",
+          "storage_tmc": "18.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "13-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.40",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.91",
+          "storage_tmc": "18.82",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "14-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.40",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.89",
+          "storage_tmc": "18.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "15-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.40",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.89",
+          "storage_tmc": "18.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "16-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.40",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.87",
+          "storage_tmc": "18.79",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "17-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "100",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.45",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.87",
+          "storage_tmc": "18.79",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "100"
         },
         {
           "date": "18-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.50",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.87",
+          "storage_tmc": "18.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "19-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.55",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.86",
+          "storage_tmc": "18.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "20-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.65",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.86",
+          "storage_tmc": "18.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "21-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.70",
-          "storage_tmc": "0.06",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.84",
+          "storage_tmc": "18.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "22-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.75",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.83",
+          "storage_tmc": "18.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "23-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.80",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.83",
+          "storage_tmc": "18.74",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "24-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.85",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.81",
+          "storage_tmc": "18.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "25-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "280",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "980.95",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.83",
+          "storage_tmc": "18.75",
+          "inflow_cusecs": "280",
+          "outflow_cusecs": "100"
         },
         {
           "date": "26-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "27",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "120",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "981.20",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "27",
-          "outflow_cusecs": "4"
+          "level_ft": "688.83",
+          "storage_tmc": "18.75",
+          "inflow_cusecs": "120",
+          "outflow_cusecs": "100"
         },
         {
           "date": "27-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "36",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "981.55",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "36",
-          "outflow_cusecs": "4"
+          "level_ft": "688.80",
+          "storage_tmc": "18.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "28-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "23",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "981.75",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "23",
-          "outflow_cusecs": "4"
+          "level_ft": "688.79",
+          "storage_tmc": "18.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "29-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "981.85",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.79",
+          "storage_tmc": "18.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "30-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "981.95",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.77",
+          "storage_tmc": "18.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "31-10-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.00",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.76",
+          "storage_tmc": "18.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "01-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.00",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.74",
+          "storage_tmc": "18.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "02-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "60",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.10",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "60",
-          "outflow_cusecs": "4"
+          "level_ft": "688.72",
+          "storage_tmc": "18.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "03-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "18",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.15",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "18",
-          "outflow_cusecs": "4"
+          "level_ft": "688.71",
+          "storage_tmc": "18.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "04-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.25",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.71",
+          "storage_tmc": "18.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "05-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.35",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.70",
+          "storage_tmc": "18.66",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "06-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "22",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.55",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "22",
-          "outflow_cusecs": "4"
+          "level_ft": "688.68",
+          "storage_tmc": "18.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "07-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.60",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.66",
+          "storage_tmc": "18.64",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "08-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.70",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.66",
+          "storage_tmc": "18.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "09-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.80",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.65",
+          "storage_tmc": "18.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "10-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.80",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.62",
+          "storage_tmc": "18.59",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "11-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "13",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "250",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.90",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "13",
-          "outflow_cusecs": "4"
+          "level_ft": "688.58",
+          "storage_tmc": "18.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "350"
         },
         {
           "date": "12-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "250",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.90",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.53",
+          "storage_tmc": "18.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "350"
         },
         {
           "date": "13-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "250",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.95",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.50",
+          "storage_tmc": "18.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "350"
         },
         {
           "date": "14-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "250",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.95",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.47",
+          "storage_tmc": "18.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "350"
         },
         {
           "date": "15-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "250",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.95",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.44",
+          "storage_tmc": "18.44",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "350"
         },
         {
           "date": "16-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "250",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "688.40",
+          "storage_tmc": "18.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "350"
         },
         {
           "date": "17-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "250",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.35",
+          "storage_tmc": "18.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "350"
         },
         {
           "date": "18-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "250",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.32",
+          "storage_tmc": "18.35",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "350"
         },
         {
           "date": "19-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "5,000",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "688.29",
+          "storage_tmc": "18.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5,100"
         },
         {
           "date": "20-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "5,000",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "687.73",
+          "storage_tmc": "17.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5,100"
         },
         {
           "date": "21-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "5,000",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "687.14",
+          "storage_tmc": "17.44",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5,100"
         },
         {
           "date": "22-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "5,000",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "686.61",
+          "storage_tmc": "17.00",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5,100"
         },
         {
           "date": "23-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "2",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "5,000",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.98",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "2",
-          "outflow_cusecs": "4"
+          "level_ft": "686.06",
+          "storage_tmc": "16.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "5,100"
+        },
+        {
+          "date": "24-11-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "1,400",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.56",
+          "storage_tmc": "16.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,500"
+        },
+        {
+          "date": "25-11-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "1,400",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.43",
+          "storage_tmc": "15.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,500"
+        },
+        {
+          "date": "26-11-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "1,400",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.32",
+          "storage_tmc": "15.86",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,500"
+        },
+        {
+          "date": "27-11-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "1,400",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.20",
+          "storage_tmc": "15.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,500"
+        },
+        {
+          "date": "28-11-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.12",
+          "storage_tmc": "15.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "29-11-2026",
@@ -2350,306 +2489,452 @@
         {
           "date": "30-11-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.05",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "685.12",
+          "storage_tmc": "15.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "01-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.05",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "685.09",
+          "storage_tmc": "15.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "02-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.05",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "685.09",
+          "storage_tmc": "15.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "03-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "8",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.10",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "8",
-          "outflow_cusecs": "4"
+          "level_ft": "685.07",
+          "storage_tmc": "15.61",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "04-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.10",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "685.07",
+          "storage_tmc": "15.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "05-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.10",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "685.07",
+          "storage_tmc": "15.59",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "06-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "4",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.10",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "685.07",
+          "storage_tmc": "15.57",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "07-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "983.05",
-          "storage_tmc": "0.08",
+          "level_ft": "685.05",
+          "storage_tmc": "15.56",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "4"
+          "outflow_cusecs": "100"
         },
         {
           "date": "08-12-2026",
-          "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
-          },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "4"
+          "releases": {},
+          "level_ft": "685.05",
+          "storage_tmc": "15.55"
         },
         {
           "date": "09-12-2026",
-          "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
-          },
-          "level_ft": "983.00",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "4"
+          "releases": {},
+          "level_ft": "685.04",
+          "storage_tmc": "15.55"
         },
         {
           "date": "10-12-2026",
-          "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
-          },
-          "level_ft": "982.95",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "4"
+          "releases": {},
+          "level_ft": "685.02",
+          "storage_tmc": "15.54"
         },
         {
           "date": "11-12-2026",
+          "releases": {},
+          "level_ft": "685.02",
+          "storage_tmc": "15.53"
+        },
+        {
+          "date": "12-12-2026",
+          "releases": {},
+          "level_ft": "685.01",
+          "storage_tmc": "15.52"
+        },
+        {
+          "date": "13-12-2026",
+          "releases": {},
+          "level_ft": "684.99",
+          "storage_tmc": "15.51"
+        },
+        {
+          "date": "14-12-2026",
+          "releases": {},
+          "level_ft": "684.99",
+          "storage_tmc": "15.50"
+        },
+        {
+          "date": "15-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "3",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "2",
-            "Pincha Project-inflow_split": "2",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.93",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "4",
-          "outflow_cusecs": "4"
+          "level_ft": "684.99",
+          "storage_tmc": "15.49",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "16-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "684.97",
+          "storage_tmc": "15.48",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "17-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "2",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "2",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.76",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "2",
-          "outflow_cusecs": "3"
+          "level_ft": "684.97",
+          "storage_tmc": "15.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "18-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "2",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "2",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.75",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "2",
-          "outflow_cusecs": "3"
+          "level_ft": "684.96",
+          "storage_tmc": "15.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "19-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "1",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "2",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.75",
-          "storage_tmc": "0.08",
-          "inflow_cusecs": "2",
-          "outflow_cusecs": "2"
+          "level_ft": "684.96",
+          "storage_tmc": "15.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "20-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "2",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "350",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.70",
-          "storage_tmc": "0.08",
+          "level_ft": "684.92",
+          "storage_tmc": "15.43",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "450"
         },
         {
           "date": "21-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "2",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.67",
-          "storage_tmc": "0.08",
+          "level_ft": "684.89",
+          "storage_tmc": "15.39",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "430"
         },
         {
           "date": "22-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "2",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.65",
-          "storage_tmc": "0.08",
+          "level_ft": "684.86",
+          "storage_tmc": "15.35",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "430"
         },
         {
           "date": "23-12-2026",
           "releases": {
-            "Pincha Project-left Canal": "0",
-            "Pincha Project-losses": "2",
-            "Pincha Project-spillway": "0",
-            "Pincha Project-inflow From Catchment": "0",
-            "Pincha Project-inflow_split": "0",
-            "Pincha Project-right Canal": "1",
-            "Pincha Project-drinking": "0"
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
           },
-          "level_ft": "982.60",
-          "storage_tmc": "0.08",
+          "level_ft": "684.81",
+          "storage_tmc": "15.31",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "3"
+          "outflow_cusecs": "430"
+        },
+        {
+          "date": "24-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "960"
+          },
+          "level_ft": "684.73",
+          "storage_tmc": "15.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,390"
+        },
+        {
+          "date": "25-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "960"
+          },
+          "level_ft": "684.61",
+          "storage_tmc": "15.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,390"
+        },
+        {
+          "date": "26-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "960"
+          },
+          "level_ft": "684.50",
+          "storage_tmc": "14.95",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,390"
+        },
+        {
+          "date": "27-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "960"
+          },
+          "level_ft": "684.40",
+          "storage_tmc": "14.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,390"
+        },
+        {
+          "date": "28-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "960"
+          },
+          "level_ft": "684.27",
+          "storage_tmc": "14.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,390"
+        },
+        {
+          "date": "29-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "684.17",
+          "storage_tmc": "14.59",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,430"
+        },
+        {
+          "date": "30-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "684.07",
+          "storage_tmc": "14.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,430"
         }
       ],
       "no_data": []
