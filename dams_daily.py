@@ -234,8 +234,6 @@ def data_correct(dam_name, days, body="", search_name=""):
     if all(not d["releases"] for d in days):
         if exact_header_matches(dam_name, search_name, body):
             return True
-        # Veligallu ki releases levu, level 1200 Ft paina unte
-        # adhi Veligallu data ne, migilina dams ki aa level radhu
         if dam_name == "Veligallu":
             try:
                 levels = [float(d["level_ft"]) for d in days
@@ -377,16 +375,22 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
     if not rows:
         raise Exception("Row dorakaledhu")
     row = pick_row(driver, dam_name, rows)
-    cells = row.find_elements(By.TAG_NAME, 'td')
+    print("Row:", row.text.replace("\n", " | ")[:200], flush=True)
     candidates = []
-    for el in cells[1].find_elements(By.XPATH, ".//*"):
+    for el in row.find_elements(By.XPATH, ".//*"):
         try:
             if el.is_displayed() and el.text.strip():
                 candidates.append(el)
         except Exception:
             pass
-    target = min(candidates, key=lambda e: len(e.text.strip()))
-    print("Click chesthunna:", target.text, flush=True)
+    named = [e for e in candidates
+             if search_name.lower() in e.text.strip().lower()
+             or first_word.lower() in e.text.strip().lower()]
+    if named:
+        target = min(named, key=lambda e: len(e.text.strip()))
+    else:
+        target = row
+    print("Click chesthunna:", target.text.strip()[:80], flush=True)
     driver.execute_script("arguments[0].click();", target)
     wait_overlay(driver)
     time.sleep(2)
@@ -443,6 +447,11 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
         return days
     print("DEBUG days:", days[:2], flush=True)
     lines = [l.strip() for l in body.split("\n") if l.strip()]
+    print("DEBUG dam peru lines:", flush=True)
+    for l in lines:
+        low = l.lower()
+        if any(name in low for name in EXPECTED.values()):
+            print("  |", repr(l), flush=True)
     for i, line in enumerate(lines):
         if line.startswith("Reservoir Details"):
             print("DEBUG mundhu lines:", flush=True)
