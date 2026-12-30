@@ -99,7 +99,6 @@ def build_days(dates, rows):
     return days
 
 def parse_trend_dom(driver):
-    # Table cells batti parse cheyyali, blank cell unna values jaragakudadhu
     for table in driver.find_elements(By.TAG_NAME, "table"):
         rows = []
         for tr in table.find_elements(By.TAG_NAME, "tr"):
@@ -220,8 +219,6 @@ def data_correct(dam_name, days, body="", search_name=""):
         keys = " ".join(day["releases"].keys()).lower()
         if expected in keys:
             return True
-    # Veligallu lanti dams ki release rows levu,
-    # header lo dam peru exact ga unte matrame correct
     if all(not d["releases"] for d in days):
         return exact_header_matches(dam_name, search_name, body)
     return False
@@ -282,20 +279,55 @@ def pick_row(driver, dam_name, rows):
             return r
     raise Exception(f"{dam_name} exact row dorakaledhu")
 
-def type_search(driver, search_name):
-    box = find_search_box(driver)
-    if not box:
-        raise Exception("Search box ledhu")
-    driver.execute_script("arguments[0].click();", box)
+def clear_search_box(driver, box):
+    driver.execute_script("""
+        const el = arguments[0];
+        el.focus();
+        el.value = '';
+        el.dispatchEvent(new Event('input', {bubbles: true}));
+        el.dispatchEvent(new Event('change', {bubbles: true}));
+        el.dispatchEvent(new KeyboardEvent('keyup', {bubbles: true}));
+    """, box)
     time.sleep(1)
-    box.send_keys(Keys.CONTROL, "a")
-    box.send_keys(Keys.DELETE)
-    box.clear()
-    time.sleep(2)
     wait_overlay(driver)
-    for ch in search_name:
-        box.send_keys(ch)
-        time.sleep(0.15)
+
+def type_search(driver, search_name):
+    for attempt in range(3):
+        box = find_search_box(driver)
+        if not box:
+            raise Exception("Search box ledhu")
+        driver.execute_script("arguments[0].click();", box)
+        time.sleep(1)
+        box.send_keys(Keys.CONTROL, "a")
+        box.send_keys(Keys.DELETE)
+        box.clear()
+        clear_search_box(driver, box)
+
+        value = box.get_attribute("value") or ""
+        if value:
+            print(f"Search box clear kaledhu, '{value}' undhi, "
+                  f"malli try chesthunna ({attempt+1}/3)", flush=True)
+            continue
+
+        for ch in search_name:
+            box.send_keys(ch)
+            time.sleep(0.15)
+        time.sleep(1)
+        wait_overlay(driver)
+
+        value = box.get_attribute("value") or ""
+        print(f"Search box lo undhi: '{value}'", flush=True)
+        if value.strip().lower() == search_name.lower():
+            return
+        print(f"Search peru sarigga padaledhu, "
+              f"malli try chesthunna ({attempt+1}/3)", flush=True)
+    raise Exception(f"Search box lo '{search_name}' type cheyyalekapoyindhi")
+
+def find_rows(driver, text):
+    return driver.find_elements(
+        By.XPATH,
+        "//tr[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', "
+        f"'abcdefghijklmnopqrstuvwxyz'), '{text.lower()}')]")
 
 def get_dam(driver, dam_name, search_name, expected_days=0):
     type_search(driver, search_name)
@@ -304,9 +336,9 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
     for i in range(40):
         time.sleep(1)
         wait_overlay(driver)
-        rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{search_name}')]")
+        rows = find_rows(driver, search_name)
         if not rows:
-            rows = driver.find_elements(By.XPATH, f"//tr[contains(.,'{first_word}')]")
+            rows = find_rows(driver, first_word)
         if rows:
             break
     print(f"Rows: {len(rows)}", flush=True)
@@ -626,6 +658,16 @@ def windows(start, end):
         yield cur, win_end
         cur = win_end
 
+def parse_env_date(value):
+    digits = re.sub(r"\D", "", value or "")
+    if len(digits) < 8:
+        return None
+    if len(digits) > 8:
+        print(f"Gamanika: date lo extra digits unnayi '{value}', "
+              "modhati 8 teesukuntunna", flush=True)
+        digits = digits[:8]
+    return datetime.strptime(digits, "%Y%m%d")
+
 def main():
     start_time = time.time()
     backfill_year = os.environ.get("BACKFILL_YEAR", "").strip()
@@ -642,12 +684,10 @@ def main():
         end = min(end, datetime.now())
         out_path = f"data/{year}_{part}.json"
     else:
-        end = datetime.strptime(
-            os.environ.get("END_DATE", datetime.now().strftime("%Y%m%d")), "%Y%m%d")
-        if os.environ.get("START_DATE"):
-            start = datetime.strptime(os.environ["START_DATE"], "%Y%m%d")
-        else:
-            start = end - timedelta(days=6)
+        end = parse_env_date(os.environ.get("END_DATE")) or datetime.now()
+        end = end.replace(hour=0, minute=0, second=0, microsecond=0)
+        start = parse_env_date(os.environ.get("START_DATE")) \
+            or (end - timedelta(days=6))
         out_path = "apwrims_daily.json"
 
     result = load_result(out_path)
