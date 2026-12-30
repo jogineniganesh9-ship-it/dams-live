@@ -205,10 +205,17 @@ def exact_header_matches(dam_name, search_name, body):
         search_name.lower(),
         search_name.lower() + " reservoir",
     }
-    for line in body.split("\n"):
-        line = line.strip().lower()
-        if line in names:
-            return True
+    lines = [l.strip().lower() for l in body.split("\n") if l.strip()]
+    for i, line in enumerate(lines):
+        if line.startswith("reservoir details"):
+            before = lines[max(0, i - 15):i]
+            for other_name, other_expected in EXPECTED.items():
+                if other_name == dam_name:
+                    continue
+                if other_expected in before or \
+                        other_expected + " reservoir" in before:
+                    return False
+            return any(line in names for line in before)
     return False
 
 def data_correct(dam_name, days, body="", search_name=""):
@@ -222,6 +229,11 @@ def data_correct(dam_name, days, body="", search_name=""):
     if all(not d["releases"] for d in days):
         return exact_header_matches(dam_name, search_name, body)
     return False
+
+def days_signature(days):
+    return tuple(sorted(
+        (d["date"], d.get("level_ft"), d.get("storage_tmc"))
+        for d in days))
 
 def find_search_box(driver):
     for inp in driver.find_elements(By.XPATH, "//input"):
@@ -329,7 +341,8 @@ def find_rows(driver, text):
         "//tr[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', "
         f"'abcdefghijklmnopqrstuvwxyz'), '{text.lower()}')]")
 
-def get_dam(driver, dam_name, search_name, expected_days=0):
+def get_dam(driver, dam_name, search_name, expected_days=0,
+            prev_signature=None):
     type_search(driver, search_name)
     rows = []
     first_word = search_name.split()[0]
@@ -370,16 +383,22 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
             body = driver.find_element(By.TAG_NAME, "body").text
             days = parse_trend_dom(driver) or parse_trend(body)
             if data_correct(dam_name, days, body, search_name):
-                if len(days) >= expected_days:
+                if prev_signature and \
+                        days_signature(days) == prev_signature:
+                    print("Vachina data mundhu dam dhe, "
+                          f"{dam_name} dhi kadhu, wait chesthunna...",
+                          flush=True)
+                elif len(days) >= expected_days:
                     print(f"Correct data vachindhi (click {click_try+1}, {i}s wait)",
                           flush=True)
                     print("Releases:", list(days[0]["releases"].keys())[:3],
                           flush=True)
                     return days
-                print(f"Dates takkuva vachayi ({len(days)}/{expected_days}), "
-                      "Trend malli click chesthunna...", flush=True)
-                break
-            if days and any(d.get("level_ft") for d in days):
+                else:
+                    print(f"Dates takkuva vachayi ({len(days)}/{expected_days}), "
+                          "Trend malli click chesthunna...", flush=True)
+                    break
+            elif days and any(d.get("level_ft") for d in days):
                 print(f"Vachina data {dam_name} dhi kadhu, "
                       f"releases: {list(days[0]['releases'].keys())[:2]}, "
                       "wait chesthunna...", flush=True)
@@ -392,7 +411,8 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
             time.sleep(1)
         print("Data raledhu, Trend malli click chesthunna...", flush=True)
 
-    if days and data_correct(dam_name, days, body, search_name):
+    if days and data_correct(dam_name, days, body, search_name) and \
+            not (prev_signature and days_signature(days) == prev_signature):
         print(f"3 clicks ayyayi, vachina {len(days)} dates matrame, "
               "pazha data marchanu", flush=True)
         return days
@@ -588,11 +608,15 @@ def scrape_window(driver, start, end, result, only_dams=None,
     expected_days = max((end - start).days, 1)
     if target_dates is None:
         target_dates = expected_dates(start + timedelta(days=1), end)
+    prev_signature = None
     for dam_name in todo:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
         try:
-            days = get_dam(driver, dam_name, search_name, expected_days)
+            days = get_dam(driver, dam_name, search_name, expected_days,
+                           prev_signature=prev_signature)
+            if days:
+                prev_signature = days_signature(days)
             if not days:
                 from_date = DATA_FROM.get(dam_name)
                 no_data_dates = [
