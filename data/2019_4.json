@@ -1,0 +1,114 @@
+{
+  "dams": {
+    "Gandikota": {
+      "search": "Gandikota",
+      "clicked": true,
+      "days": [
+        {
+          "date": "02-10-2019",
+          "releases": {},
+          "level_ft": "988.78",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "45"
+        },
+        {
+          "date": "03-10-2019",
+          "releases": {},
+          "level_ft": "988.71",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "45"
+        },
+        {
+          "date": "04-10-2019",
+          "releases": {},
+          "level_ft": "988.71",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "17",
+          "outflow_cusecs": "33"
+        },
+        {
+          "date": "05-10-2019",
+          "releases": {},
+          "level_ft": "988.65",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "33",
+          "outflow_cusecs": "33"
+        },
+        {
+          "date": "06-10-2019",
+          "releases": {},
+          "level_ft": "989.04",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "33",
+          "outflow_cusecs": "33"
+        },
+        {
+          "date": "07-10-2019",
+          "releases": {},
+          "level_ft": "989.04",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "33",
+          "outflow_cusecs": "33"
+        }
+      ],
+      "no_data": []
+    },
+    "Mylavaram": {
+      "search": "Mylavaram",
+      "clicked": true,
+      "days": [
+        {
+          "date": "02-10-2019",
+          "releases": {},
+          "level_ft": "658.46",
+          "storage_tmc": "7.38",
+          "inflow_cusecs": "2,143",
+          "outflow_cusecs": "2,106"
+        },
+        {
+          "date": "03-10-2019",
+          "releases": {},
+          "level_ft": "658.46",
+          "storage_tmc": "7.38",
+          "inflow_cusecs": "2,143",
+          "outflow_cusecs": "2,106"
+        },
+        {
+          "date": "04-10-2019",
+          "releases": {},
+          "level_ft": "658.46",
+          "storage_tmc": "7.38",
+          "inflow_cusecs": "8,521",
+          "outflow_cusecs": "8,150"
+        },
+        {
+          "date": "05-10-2019",
+          "releases": {},
+          "level_ft": "658.46",
+          "storage_tmc": "7.38",
+          "inflow_cusecs": "8,485",
+          "outflow_cusecs": "9,000"
+        },
+        {
+          "date": "06-10-2019",
+          "releases": {},
+          "level_ft": "658.46",
+          "storage_tmc": "7.38",
+          "inflow_cusecs": "10,977",
+          "outflow_cusecs": "9,000"
+        },
+        {
+          "date": "07-10-2019",
+          "releases": {},
+          "level_ft": "658.46",
+          "storage_tmc": "7.38",
+          "inflow_cusecs": "10,977",
+          "outflow_cusecs": "9,000"
+        }
+      ],
+      "no_data": []
+    }
+  }
+}
