@@ -36,6 +36,21 @@ EXPECTED = {
     "TGP SR-II": "subsidiary reservoir -ii-",
 }
 
+LEVEL_RANGE_FT = {
+    "Pincha": (960, 1010),
+    "Gandikota": (630, 700),
+    "Buggavanka": (550, 615),
+    "Veligallu": (1250, 1385),
+    "Chitravathi": (910, 995),
+    "Mylavaram": (610, 665),
+    "Brahmamsagar": (560, 715),
+    "Paidipalem": (790, 935),
+    "Vamikonda Sagar": (605, 660),
+    "Sarvaraya Sagar": (590, 665),
+    "TGP SR-I": (630, 740),
+    "TGP SR-II": (635, 740),
+}
+
 DATA_FROM = {
     "Vamikonda Sagar": datetime(2019, 8, 2),
     "Sarvaraya Sagar": datetime(2019, 8, 4),
@@ -223,8 +238,19 @@ def exact_header_matches(dam_name, search_name, body):
                        for line in before)
     return False
 
+def level_in_range(dam_name, days):
+    low, high = LEVEL_RANGE_FT[dam_name]
+    try:
+        levels = [float(d["level_ft"]) for d in days
+                  if d.get("level_ft")]
+    except Exception:
+        return False
+    return bool(levels) and all(low < level < high for level in levels)
+
 def data_correct(dam_name, days, body="", search_name=""):
     if not days or not any(d.get("level_ft") for d in days):
+        return False
+    if not level_in_range(dam_name, days):
         return False
     expected = EXPECTED[dam_name]
     for day in days:
@@ -232,16 +258,8 @@ def data_correct(dam_name, days, body="", search_name=""):
         if expected in keys:
             return True
     if all(not d["releases"] for d in days):
-        if exact_header_matches(dam_name, search_name, body):
-            return True
-        if dam_name == "Veligallu":
-            try:
-                levels = [float(d["level_ft"]) for d in days
-                          if d.get("level_ft")]
-                return bool(levels) and all(
-                    1200 < level < 1400 for level in levels)
-            except Exception:
-                return False
+        return exact_header_matches(dam_name, search_name, body) \
+            or level_in_range(dam_name, days)
     return False
 
 def days_signature(days):
@@ -429,6 +447,7 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
                     break
             elif days and any(d.get("level_ft") for d in days):
                 print(f"Vachina data {dam_name} dhi kadhu, "
+                      f"level {days[0].get('level_ft')}, "
                       f"releases: {list(days[0]['releases'].keys())[:2]}, "
                       "wait chesthunna...", flush=True)
             if (click_try == 2 and i >= 5 and not days
