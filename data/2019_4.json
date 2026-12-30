@@ -5,6 +5,19 @@
       "clicked": true,
       "days": [
         {
+          "date": "01-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "6,440",
+          "outflow_cusecs": "5,040"
+        },
+        {
           "date": "02-10-2019",
           "releases": {},
           "level_ft": "988.78",
@@ -14,43 +27,1187 @@
         },
         {
           "date": "03-10-2019",
-          "releases": {},
-          "level_ft": "988.71",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "45"
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "6,440",
+          "outflow_cusecs": "5,040"
         },
         {
           "date": "04-10-2019",
-          "releases": {},
-          "level_ft": "988.71",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "17",
-          "outflow_cusecs": "33"
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.50",
+          "storage_tmc": "11.87",
+          "inflow_cusecs": "8,700",
+          "outflow_cusecs": "10,190"
         },
         {
           "date": "05-10-2019",
-          "releases": {},
-          "level_ft": "988.65",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "33",
-          "outflow_cusecs": "33"
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.50",
+          "storage_tmc": "11.87",
+          "inflow_cusecs": "5,850",
+          "outflow_cusecs": "10,590"
         },
         {
           "date": "06-10-2019",
-          "releases": {},
-          "level_ft": "989.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "33",
-          "outflow_cusecs": "33"
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "9,500",
+          "outflow_cusecs": "11,790"
         },
         {
           "date": "07-10-2019",
-          "releases": {},
-          "level_ft": "989.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "33",
-          "outflow_cusecs": "33"
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.17",
+          "storage_tmc": "11.60",
+          "inflow_cusecs": "9,500",
+          "outflow_cusecs": "11,790"
+        },
+        {
+          "date": "08-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "8,500",
+          "outflow_cusecs": "11,400"
+        },
+        {
+          "date": "09-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.59",
+          "storage_tmc": "11.95",
+          "inflow_cusecs": "8,500",
+          "outflow_cusecs": "11,400"
+        },
+        {
+          "date": "10-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.59",
+          "storage_tmc": "11.95",
+          "inflow_cusecs": "6,000",
+          "outflow_cusecs": "4,600"
+        },
+        {
+          "date": "11-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.50",
+          "storage_tmc": "11.87",
+          "inflow_cusecs": "9,300",
+          "outflow_cusecs": "9,300"
+        },
+        {
+          "date": "12-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "9,300",
+          "outflow_cusecs": "9,300"
+        },
+        {
+          "date": "13-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "9,300",
+          "outflow_cusecs": "9,300"
+        },
+        {
+          "date": "14-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "9,300",
+          "outflow_cusecs": "9,300"
+        },
+        {
+          "date": "15-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "800",
+          "outflow_cusecs": "7,580"
+        },
+        {
+          "date": "16-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "800",
+          "outflow_cusecs": "7,580"
+        },
+        {
+          "date": "17-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.50",
+          "storage_tmc": "11.87",
+          "inflow_cusecs": "4,000",
+          "outflow_cusecs": "3,600"
+        },
+        {
+          "date": "18-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,300",
+          "outflow_cusecs": "4,750"
+        },
+        {
+          "date": "19-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "4,300",
+          "outflow_cusecs": "4,750"
+        },
+        {
+          "date": "20-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,300",
+          "outflow_cusecs": "4,750"
+        },
+        {
+          "date": "21-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "4,300",
+          "outflow_cusecs": "4,750"
+        },
+        {
+          "date": "22-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "3,300",
+          "outflow_cusecs": "4,050"
+        },
+        {
+          "date": "23-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "3,300",
+          "outflow_cusecs": "4,050"
+        },
+        {
+          "date": "24-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.50",
+          "storage_tmc": "11.87",
+          "inflow_cusecs": "3,200",
+          "outflow_cusecs": "3,300"
+        },
+        {
+          "date": "25-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.50",
+          "storage_tmc": "11.87",
+          "inflow_cusecs": "5,100",
+          "outflow_cusecs": "4,900"
+        },
+        {
+          "date": "26-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "6,000",
+          "outflow_cusecs": "8,600"
+        },
+        {
+          "date": "27-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.59",
+          "storage_tmc": "11.95",
+          "inflow_cusecs": "6,000",
+          "outflow_cusecs": "8,600"
+        },
+        {
+          "date": "28-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.50",
+          "storage_tmc": "11.87",
+          "inflow_cusecs": "6,000",
+          "outflow_cusecs": "8,600"
+        },
+        {
+          "date": "29-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "6,000",
+          "outflow_cusecs": "8,600"
+        },
+        {
+          "date": "30-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "7,500",
+          "outflow_cusecs": "9,400"
+        },
+        {
+          "date": "31-10-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "7,500",
+          "outflow_cusecs": "9,400"
+        },
+        {
+          "date": "01-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "7,500",
+          "outflow_cusecs": "9,400"
+        },
+        {
+          "date": "02-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "-",
+            "Mylavaram Reservoir": "-",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "7,500",
+          "outflow_cusecs": "9,400"
+        },
+        {
+          "date": "03-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "-",
+            "Mylavaram Reservoir": "-",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "7,500",
+          "outflow_cusecs": "9,400"
+        },
+        {
+          "date": "04-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "-",
+            "Mylavaram Reservoir": "-",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "3,200",
+          "outflow_cusecs": "2,750"
+        },
+        {
+          "date": "05-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "-",
+            "Mylavaram Reservoir": "-",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "5,800",
+          "outflow_cusecs": "6,650"
+        },
+        {
+          "date": "06-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "-",
+            "Mylavaram Reservoir": "-",
+            "Mylavaramreservoir": "1,700",
+            "Gnssmaincanal": "700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,400",
+          "outflow_cusecs": "4,400"
+        },
+        {
+          "date": "07-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700",
+            "Mylavaramreservoir": "-",
+            "Gnssmaincanal": "-"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,400",
+          "outflow_cusecs": "4,400"
+        },
+        {
+          "date": "08-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700",
+            "Mylavaramreservoir": "-",
+            "Gnssmaincanal": "-"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,400",
+          "outflow_cusecs": "4,400"
+        },
+        {
+          "date": "09-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,400",
+          "outflow_cusecs": "4,400"
+        },
+        {
+          "date": "10-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,400",
+          "outflow_cusecs": "4,400"
+        },
+        {
+          "date": "11-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,400",
+          "outflow_cusecs": "4,400"
+        },
+        {
+          "date": "12-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "4,400",
+          "outflow_cusecs": "4,400"
+        },
+        {
+          "date": "13-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "3,400",
+          "outflow_cusecs": "3,450"
+        },
+        {
+          "date": "14-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "3,700",
+          "outflow_cusecs": "3,750"
+        },
+        {
+          "date": "15-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "4,000",
+          "outflow_cusecs": "4,030"
+        },
+        {
+          "date": "16-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "4,000",
+          "outflow_cusecs": "3,720"
+        },
+        {
+          "date": "17-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "3,900",
+          "outflow_cusecs": "3,880"
+        },
+        {
+          "date": "18-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "3,900",
+          "outflow_cusecs": "3,880"
+        },
+        {
+          "date": "19-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "3,900",
+          "outflow_cusecs": "3,880"
+        },
+        {
+          "date": "20-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.17",
+          "storage_tmc": "11.60",
+          "inflow_cusecs": "1,600",
+          "outflow_cusecs": "1,630"
+        },
+        {
+          "date": "21-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "1,500",
+          "outflow_cusecs": "1,480"
+        },
+        {
+          "date": "22-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "1,500",
+          "outflow_cusecs": "1,480"
+        },
+        {
+          "date": "23-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,880"
+        },
+        {
+          "date": "24-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,880"
+        },
+        {
+          "date": "25-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,880"
+        },
+        {
+          "date": "26-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,880"
+        },
+        {
+          "date": "27-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,880"
+        },
+        {
+          "date": "28-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "1,500",
+          "outflow_cusecs": "1,510"
+        },
+        {
+          "date": "29-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "1,220"
+        },
+        {
+          "date": "30-11-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "1,220"
+        },
+        {
+          "date": "01-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.27",
+          "storage_tmc": "11.68",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "1,220"
+        },
+        {
+          "date": "02-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "1,220"
+        },
+        {
+          "date": "03-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "1,220"
+        },
+        {
+          "date": "04-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "1,220"
+        },
+        {
+          "date": "05-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "1,800",
+          "outflow_cusecs": "1,560"
+        },
+        {
+          "date": "06-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,660"
+        },
+        {
+          "date": "07-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.59",
+          "storage_tmc": "11.95",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,860"
+        },
+        {
+          "date": "08-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.59",
+          "storage_tmc": "11.95",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,860"
+        },
+        {
+          "date": "09-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.43",
+          "storage_tmc": "11.82",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "1,860"
+        },
+        {
+          "date": "10-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "2,000",
+          "outflow_cusecs": "2,460"
+        },
+        {
+          "date": "11-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.33",
+          "storage_tmc": "11.74",
+          "inflow_cusecs": "2,000",
+          "outflow_cusecs": "2,010"
+        },
+        {
+          "date": "12-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.17",
+          "storage_tmc": "11.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "13-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.17",
+          "storage_tmc": "11.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "14-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "681.00",
+          "storage_tmc": "11.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "15-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.84",
+          "storage_tmc": "11.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "16-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.77",
+          "storage_tmc": "11.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "17-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.61",
+          "storage_tmc": "11.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "18-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.61",
+          "storage_tmc": "11.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "19-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.45",
+          "storage_tmc": "11.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "20-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.35",
+          "storage_tmc": "10.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "660"
+        },
+        {
+          "date": "21-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.28",
+          "storage_tmc": "10.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "740"
+        },
+        {
+          "date": "22-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.18",
+          "storage_tmc": "10.84",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "740"
+        },
+        {
+          "date": "23-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "680.02",
+          "storage_tmc": "10.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "740"
+        },
+        {
+          "date": "24-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "679.86",
+          "storage_tmc": "10.59",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "740"
+        },
+        {
+          "date": "25-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "679.69",
+          "storage_tmc": "10.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "740"
+        },
+        {
+          "date": "26-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "679.63",
+          "storage_tmc": "10.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "740"
+        },
+        {
+          "date": "27-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "679.63",
+          "storage_tmc": "10.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "740"
+        },
+        {
+          "date": "28-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "679.63",
+          "storage_tmc": "10.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "190"
+        },
+        {
+          "date": "29-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "679.53",
+          "storage_tmc": "10.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "190"
+        },
+        {
+          "date": "30-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "679.36",
+          "storage_tmc": "10.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "190"
+        },
+        {
+          "date": "31-12-2019",
+          "releases": {
+            "Inflow": "-",
+            "Gkli": "660",
+            "Gnss Main Canal": "700",
+            "Mylavaram Reservoir": "1,700"
+          },
+          "level_ft": "679.14",
+          "storage_tmc": "10.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "190"
         }
       ],
       "no_data": []
