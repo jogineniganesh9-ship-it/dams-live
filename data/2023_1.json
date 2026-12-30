@@ -821,6 +821,66 @@
           "outflow_cusecs": "0"
         },
         {
+          "date": "08-03-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "960.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "09-03-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "953.84",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "10-03-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "960.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "25",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "11-03-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "960.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "25",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "12-03-2023",
+          "releases": {
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "960.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "25",
+          "outflow_cusecs": "0"
+        },
+        {
           "date": "13-03-2023",
           "releases": {
             "Left Canal": "0",
@@ -975,7 +1035,83 @@
           "storage_tmc": "0.03",
           "inflow_cusecs": "59",
           "outflow_cusecs": "20"
+        },
+        {
+          "date": "26-03-2023",
+          "releases": {
+            "Left Canal": "15",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "965.85",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "42",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "27-03-2023",
+          "releases": {
+            "Left Canal": "15",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "965.52",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "42",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "28-03-2023",
+          "releases": {
+            "Left Canal": "15",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "973.00",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "29-03-2023",
+          "releases": {
+            "Left Canal": "15",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.00",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "30-03-2023",
+          "releases": {
+            "Left Canal": "15",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "972.00",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "31-03-2023",
+          "releases": {
+            "Left Canal": "15",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "963.88",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "35",
+          "outflow_cusecs": "15"
         }
+      ],
+      "no_data": [
+        "16-01-2023",
+        "25-02-2023"
       ]
     },
     "Gandikota": {
@@ -1978,7 +2114,8 @@
           "inflow_cusecs": "59",
           "outflow_cusecs": "20"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Buggavanka": {
       "search": "Buggavanka",
@@ -3076,7 +3213,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Veligallu": {
       "search": "Veligallu",
@@ -4102,7 +4240,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "15"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
@@ -5213,7 +5352,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "24"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Mylavaram": {
       "search": "Mylavaram",
@@ -6324,7 +6464,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "160"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
@@ -7408,7 +7549,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "559"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Paidipalem": {
       "search": "Paidipalem",
@@ -8374,7 +8516,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "559"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
@@ -9322,7 +9465,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "10"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
@@ -10142,7 +10286,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "5"
         }
-      ]
+      ],
+      "no_data": []
     },
     "TGP SR-I": {
       "search": "Subsidiary Reservoir -I",
@@ -10977,7 +11122,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "10"
         }
-      ]
+      ],
+      "no_data": []
     },
     "TGP SR-II": {
       "search": "Subsidiary Reservoir -Ii",
@@ -11693,7 +11839,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "357"
         }
-      ]
+      ],
+      "no_data": []
     }
   }
 }
