@@ -1482,8 +1482,1558 @@
     "Gandikota": {
       "search": "Gandikota",
       "clicked": true,
-      "days": [],
-      "no_data": []
+      "days": [
+        {
+          "date": "01-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "-",
+            "Gandikota Reservoir-gnss Main Canal": "200",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "689.16",
+          "storage_tmc": "19.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "370"
+        },
+        {
+          "date": "02-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "-",
+            "Gandikota Reservoir-gnss Main Canal": "200",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "689.12",
+          "storage_tmc": "19.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "370"
+        },
+        {
+          "date": "03-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "-",
+            "Gandikota Reservoir-gnss Main Canal": "200",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "689.11",
+          "storage_tmc": "19.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "370"
+        },
+        {
+          "date": "04-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "-",
+            "Gandikota Reservoir-gnss Main Canal": "200",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "689.07",
+          "storage_tmc": "18.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "370"
+        },
+        {
+          "date": "06-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "-",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "689.06",
+          "storage_tmc": "18.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "07-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "689.04",
+          "storage_tmc": "18.95",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "08-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "689.04",
+          "storage_tmc": "18.93",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "09-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.99",
+          "storage_tmc": "18.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "10-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.99",
+          "storage_tmc": "18.90",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "11-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "500"
+          },
+          "level_ft": "688.98",
+          "storage_tmc": "18.89",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "670"
+        },
+        {
+          "date": "12-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "500"
+          },
+          "level_ft": "688.83",
+          "storage_tmc": "18.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "670"
+        },
+        {
+          "date": "13-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.81",
+          "storage_tmc": "18.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "14-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.79",
+          "storage_tmc": "18.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "15-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.78",
+          "storage_tmc": "18.74",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "16-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.76",
+          "storage_tmc": "18.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "17-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.71",
+          "storage_tmc": "18.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "610"
+        },
+        {
+          "date": "18-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.63",
+          "storage_tmc": "18.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "19-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.55",
+          "storage_tmc": "18.55",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "20-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.47",
+          "storage_tmc": "18.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "21-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "100",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.38",
+          "storage_tmc": "18.41",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "22-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "100",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.30",
+          "storage_tmc": "18.33",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "23-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "100",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.22",
+          "storage_tmc": "18.25",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "24-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.13",
+          "storage_tmc": "18.18",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "25-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.02",
+          "storage_tmc": "18.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "26-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "687.94",
+          "storage_tmc": "18.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "27-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "687.86",
+          "storage_tmc": "17.95",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "28-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "687.78",
+          "storage_tmc": "17.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "29-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "687.70",
+          "storage_tmc": "17.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "30-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "7,500",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "687.07",
+          "storage_tmc": "17.35",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "8,360"
+        },
+        {
+          "date": "31-07-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "12,500",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.99",
+          "storage_tmc": "16.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "13,360"
+        },
+        {
+          "date": "01-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.53",
+          "storage_tmc": "16.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "02-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.47",
+          "storage_tmc": "16.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "03-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "150",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.40",
+          "storage_tmc": "15.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "860"
+        },
+        {
+          "date": "04-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "100",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.33",
+          "storage_tmc": "15.88",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "840"
+        },
+        {
+          "date": "05-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "100",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.29",
+          "storage_tmc": "15.81",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "840"
+        },
+        {
+          "date": "06-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.22",
+          "storage_tmc": "15.74",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "840"
+        },
+        {
+          "date": "07-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.17",
+          "storage_tmc": "15.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "840"
+        },
+        {
+          "date": "08-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.10",
+          "storage_tmc": "15.59",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "840"
+        },
+        {
+          "date": "09-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.06",
+          "storage_tmc": "15.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "840"
+        },
+        {
+          "date": "10-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "684.97",
+          "storage_tmc": "15.45",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "840"
+        },
+        {
+          "date": "11-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "500"
+          },
+          "level_ft": "684.84",
+          "storage_tmc": "15.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,340"
+        },
+        {
+          "date": "12-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "500"
+          },
+          "level_ft": "684.71",
+          "storage_tmc": "15.18",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,340"
+        },
+        {
+          "date": "13-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "684.55",
+          "storage_tmc": "15.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "14-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "684.42",
+          "storage_tmc": "14.86",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "15-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "684.27",
+          "storage_tmc": "14.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "16-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "684.14",
+          "storage_tmc": "14.54",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "17-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,500"
+          },
+          "level_ft": "683.94",
+          "storage_tmc": "14.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2,340"
+        },
+        {
+          "date": "18-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,500"
+          },
+          "level_ft": "683.79",
+          "storage_tmc": "14.14",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2,340"
+        },
+        {
+          "date": "19-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,500"
+          },
+          "level_ft": "683.60",
+          "storage_tmc": "13.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2,340"
+        },
+        {
+          "date": "20-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,500"
+          },
+          "level_ft": "683.42",
+          "storage_tmc": "13.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "2,340"
+        },
+        {
+          "date": "21-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "683.25",
+          "storage_tmc": "13.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "22-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "683.10",
+          "storage_tmc": "13.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "23-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "682.97",
+          "storage_tmc": "13.24",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "24-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "440",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "682.82",
+          "storage_tmc": "13.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "25-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "682.70",
+          "storage_tmc": "12.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,400"
+        },
+        {
+          "date": "26-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "682.59",
+          "storage_tmc": "12.82",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,400"
+        },
+        {
+          "date": "27-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "682.55",
+          "storage_tmc": "12.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "400"
+        },
+        {
+          "date": "28-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "682.51",
+          "storage_tmc": "12.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "400"
+        },
+        {
+          "date": "29-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "682.48",
+          "storage_tmc": "12.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "400"
+        },
+        {
+          "date": "30-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "3,000",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "682.50",
+          "storage_tmc": "12.70",
+          "inflow_cusecs": "3,000",
+          "outflow_cusecs": "400"
+        },
+        {
+          "date": "31-08-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "3,000",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "682.66",
+          "storage_tmc": "12.88",
+          "inflow_cusecs": "3,000",
+          "outflow_cusecs": "400"
+        },
+        {
+          "date": "01-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,900",
+            "Gandikota Reservoir-gnss Main Canal": "250",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "682.84",
+          "storage_tmc": "13.10",
+          "inflow_cusecs": "2,900",
+          "outflow_cusecs": "400"
+        },
+        {
+          "date": "02-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,650",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.02",
+          "storage_tmc": "13.29",
+          "inflow_cusecs": "2,650",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "03-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "1,900",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.20",
+          "storage_tmc": "13.48",
+          "inflow_cusecs": "1,900",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "04-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "1,600",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.32",
+          "storage_tmc": "13.61",
+          "inflow_cusecs": "1,600",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "05-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "1,600",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.42",
+          "storage_tmc": "13.73",
+          "inflow_cusecs": "1,600",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "06-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,200",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.56",
+          "storage_tmc": "13.88",
+          "inflow_cusecs": "2,200",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "07-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.65",
+          "storage_tmc": "13.98",
+          "inflow_cusecs": "300",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "08-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.65",
+          "storage_tmc": "13.98",
+          "inflow_cusecs": "300",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "09-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.63",
+          "storage_tmc": "13.97",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "10-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.61",
+          "storage_tmc": "13.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "11-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.61",
+          "storage_tmc": "13.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "12-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.59",
+          "storage_tmc": "13.93",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "13-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.59",
+          "storage_tmc": "13.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "14-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "1,800",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.66",
+          "storage_tmc": "13.99",
+          "inflow_cusecs": "1,800",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "15-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,450",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.79",
+          "storage_tmc": "14.14",
+          "inflow_cusecs": "2,450",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "16-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,700",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "683.97",
+          "storage_tmc": "14.35",
+          "inflow_cusecs": "2,700",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "17-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,700",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "684.15",
+          "storage_tmc": "14.57",
+          "inflow_cusecs": "2,700",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "18-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,500",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "684.33",
+          "storage_tmc": "14.78",
+          "inflow_cusecs": "2,500",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "19-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,250",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "130",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "684.50",
+          "storage_tmc": "14.97",
+          "inflow_cusecs": "2,250",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "20-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,450",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "1,030",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "684.78",
+          "storage_tmc": "15.26",
+          "inflow_cusecs": "3,480",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "21-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "4,300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "600",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.07",
+          "storage_tmc": "15.57",
+          "inflow_cusecs": "4,900",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "22-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "4,200",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "700",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.45",
+          "storage_tmc": "15.99",
+          "inflow_cusecs": "4,900",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "23-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "3,800",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "500",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "685.86",
+          "storage_tmc": "16.38",
+          "inflow_cusecs": "4,300",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "24-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,700",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "800",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "686.34",
+          "storage_tmc": "16.78",
+          "inflow_cusecs": "3,500",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "25-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "4,300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "200",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "686.97",
+          "storage_tmc": "17.39",
+          "inflow_cusecs": "4,500",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "26-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "4,400",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "100",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "687.24",
+          "storage_tmc": "17.50",
+          "inflow_cusecs": "4,500",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "27-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "3,300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "687.63",
+          "storage_tmc": "17.81",
+          "inflow_cusecs": "3,300",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "28-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "2,700",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "687.98",
+          "storage_tmc": "18.08",
+          "inflow_cusecs": "2,700",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "29-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "1,300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.21",
+          "storage_tmc": "18.26",
+          "inflow_cusecs": "1,300",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "30-09-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "1,300",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "0",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "0"
+          },
+          "level_ft": "688.35",
+          "storage_tmc": "18.36",
+          "inflow_cusecs": "1,300",
+          "outflow_cusecs": "100"
+        }
+      ],
+      "no_data": [
+        "05-07-2026"
+      ]
     },
     "Buggavanka": {
       "search": "Buggavanka",
