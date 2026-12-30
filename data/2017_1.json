@@ -213,6 +213,30 @@
           "outflow_cusecs": "-"
         },
         {
+          "date": "23-01-2017",
+          "releases": {},
+          "level_ft": "974.80",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "24-01-2017",
+          "releases": {},
+          "level_ft": "974.74",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "25-01-2017",
+          "releases": {},
+          "level_ft": "974.64",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
           "date": "26-01-2017",
           "releases": {},
           "level_ft": "974.57",
@@ -349,6 +373,14 @@
           "outflow_cusecs": "-"
         },
         {
+          "date": "17-02-2017",
+          "releases": {},
+          "level_ft": "973.92",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
           "date": "18-02-2017",
           "releases": {},
           "level_ft": "973.82",
@@ -392,6 +424,94 @@
           "date": "24-02-2017",
           "releases": {},
           "level_ft": "973.65",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "27-02-2017",
+          "releases": {},
+          "level_ft": "973.59",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "28-02-2017",
+          "releases": {},
+          "level_ft": "973.49",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "01-03-2017",
+          "releases": {},
+          "level_ft": "973.49",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "02-03-2017",
+          "releases": {},
+          "level_ft": "973.49",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "03-03-2017",
+          "releases": {},
+          "level_ft": "973.43",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "04-03-2017",
+          "releases": {},
+          "level_ft": "973.43",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "05-03-2017",
+          "releases": {},
+          "level_ft": "973.33",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "06-03-2017",
+          "releases": {},
+          "level_ft": "973.26",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "07-03-2017",
+          "releases": {},
+          "level_ft": "973.26",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "08-03-2017",
+          "releases": {},
+          "level_ft": "973.16",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "09-03-2017",
+          "releases": {},
+          "level_ft": "973.16",
           "storage_tmc": "0.02",
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
@@ -453,6 +573,54 @@
           "outflow_cusecs": "-"
         },
         {
+          "date": "20-03-2017",
+          "releases": {},
+          "level_ft": "972.67",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "21-03-2017",
+          "releases": {},
+          "level_ft": "972.67",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "22-03-2017",
+          "releases": {},
+          "level_ft": "972.67",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "23-03-2017",
+          "releases": {},
+          "level_ft": "972.51",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "24-03-2017",
+          "releases": {},
+          "level_ft": "972.61",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
+          "date": "25-03-2017",
+          "releases": {},
+          "level_ft": "972.51",
+          "storage_tmc": "0.02",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
+        },
+        {
           "date": "26-03-2017",
           "releases": {},
           "level_ft": "972.51",
@@ -501,7 +669,20 @@
           "outflow_cusecs": "-"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "16-01-2017",
+        "04-02-2017",
+        "06-02-2017",
+        "09-02-2017",
+        "14-02-2017",
+        "16-02-2017",
+        "20-02-2017",
+        "25-02-2017",
+        "26-02-2017",
+        "10-03-2017",
+        "16-03-2017",
+        "18-03-2017"
+      ]
     },
     "Gandikota": {
       "search": "Gandikota",
@@ -4843,12 +5024,14 @@
     "Vamikonda Sagar": {
       "search": "Vamikonda",
       "clicked": true,
-      "days": []
+      "days": [],
+      "no_data": []
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
       "clicked": true,
-      "days": []
+      "days": [],
+      "no_data": []
     },
     "TGP SR-I": {
       "search": "Subsidiary Reservoir -I",
