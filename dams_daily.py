@@ -241,28 +241,29 @@ def exact_header_matches(dam_name, search_name, body):
                 return False
     return found
 
+def valid_levels(days):
+    levels = []
+    for d in days:
+        try:
+            levels.append(float(d["level_ft"]))
+        except Exception:
+            continue
+    return levels
+
 def level_in_range(dam_name, days):
     low, high = LEVEL_RANGE_FT[dam_name]
-    try:
-        levels = [float(d["level_ft"]) for d in days
-                  if d.get("level_ft")]
-    except Exception:
-        return False
+    levels = valid_levels(days)
     return bool(levels) and all(low < level < high for level in levels)
 
 def data_correct(dam_name, days, body="", search_name=""):
-    if not days or not any(d.get("level_ft") for d in days):
+    if not valid_levels(days):
         return False
     expected = EXPECTED[dam_name]
-    # 1. Releases unte peru decide chesthundhi
     if any(d["releases"] for d in days):
         return any(expected in " ".join(d["releases"].keys()).lower()
                    for d in days)
-    # 2. Releases levu: header peru + level range rendu undali
-    #    Header maripoyi table pazhadhi unte level range aaputhundhi
     if exact_header_matches(dam_name, search_name, body):
         return level_in_range(dam_name, days)
-    # 3. Header teliyakapothe level range
     return level_in_range(dam_name, days)
 
 def days_signature(days):
@@ -417,12 +418,12 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
     body = ""
     stable = 0
     last_signature = None
-    for click_try in range(3):
+    for click_try in range(2):
         click_text(driver, "Trend", tries=5)
         wait_overlay(driver)
-        print(f"Trend click {click_try+1}/3", flush=True)
+        print(f"Trend click {click_try+1}/2", flush=True)
 
-        for i in range(15):
+        for i in range(60):
             try:
                 body = driver.find_element(By.TAG_NAME, "body").text
                 days = parse_trend_dom(driver) or parse_trend(body)
@@ -434,9 +435,10 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
             if data_correct(dam_name, days, body, search_name):
                 if prev_signature and \
                         days_signature(days) == prev_signature:
-                    print("Vachina data mundhu dam dhe, "
-                          f"{dam_name} dhi kadhu, wait chesthunna...",
-                          flush=True)
+                    if i % 10 == 0:
+                        print("Vachina data mundhu dam dhe, "
+                              f"{dam_name} dhi kadhu, wait chesthunna...",
+                              flush=True)
                     stable = 0
                 elif len(days) >= expected_days:
                     print(f"Correct data vachindhi (click {click_try+1}, {i}s wait)",
@@ -450,30 +452,31 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
                     else:
                         stable = 0
                         last_signature = days_signature(days)
-                    print(f"Dates takkuva ({len(days)}/{expected_days}), "
-                          f"stable {stable}/5", flush=True)
                     if stable >= 5:
-                        print("Table maratledhu, vachina dates "
+                        print(f"Dates takkuva ({len(days)}/{expected_days}), "
+                              "table maratledhu, vachina dates "
                               "teesukuntunna", flush=True)
                         return days
-            elif days and any(d.get("level_ft") for d in days):
-                print(f"Vachina data {dam_name} dhi kadhu, "
-                      f"level {days[0].get('level_ft')}, "
-                      f"releases: {list(days[0]['releases'].keys())[:2]}, "
-                      "wait chesthunna...", flush=True)
+            elif days and valid_levels(days):
+                if i % 10 == 0:
+                    print(f"Vachina data {dam_name} dhi kadhu, "
+                          f"level {days[0].get('level_ft')}, "
+                          f"releases: {list(days[0]['releases'].keys())[:2]}, "
+                          "wait chesthunna...", flush=True)
                 stable = 0
-            if (click_try == 2 and i >= 5 and not days
+            if (click_try == 1 and i >= 10 and not valid_levels(days)
                     and "No Data Available" in body
                     and header_matches(dam_name, search_name, body)):
                 print(f"{dam_name} ki ee dates lo No Data Available",
                       flush=True)
                 return []
             time.sleep(1)
-        print("Data raledhu, Trend malli click chesthunna...", flush=True)
+        print("60 seconds ayina data raledhu, "
+              "Trend malli click chesthunna...", flush=True)
 
     if days and data_correct(dam_name, days, body, search_name) and \
             not (prev_signature and days_signature(days) == prev_signature):
-        print(f"3 clicks ayyayi, vachina {len(days)} dates matrame, "
+        print(f"2 clicks ayyayi, vachina {len(days)} dates matrame, "
               "teesukuntunna", flush=True)
         return days
     print("DEBUG days:", days[:2], flush=True)
@@ -557,12 +560,15 @@ def merge_days(result, dam_name, search_name, new_days,
             by_date[d["date"]] = d
 
     for date in (no_data_dates or []):
+        pazhadhi = by_date.get(date)
+        if pazhadhi and pazhadhi.get("level_ft") not in (None, "", "-"):
+            print(f"  NO DATA {date}: pazha correct data undhi, "
+                  "unchutha", flush=True)
+            no_data.discard(date)
+            continue
         if date in by_date:
-            print(f"  NO DATA {date}: pazha data undhi, "
-                  "APWRIMS lo ledhu ani undhi, teesesthunna", flush=True)
             del by_date[date]
-        else:
-            print(f"  NO DATA AVAILABLE {date}", flush=True)
+        print(f"  NO DATA AVAILABLE {date}", flush=True)
         no_data.add(date)
 
     days = sorted(by_date.values(),
@@ -712,8 +718,15 @@ def scrape_window(driver, start, end, result, only_dams=None,
                 if miss:
                     print(f"  Gamanika: {', '.join(miss)} raledhu, "
                           "taruvatha check chestha", flush=True)
+                dash_dates = [
+                    d["date"] for d in days
+                    if not d.get("level_ft") or d["level_ft"] == "-"
+                ]
+                if dash_dates:
+                    print(f"  Level ledhu (No Data): "
+                          f"{', '.join(dash_dates)}", flush=True)
                 merge_days(result, dam_name, search_name, days,
-                           no_data_dates=[],
+                           no_data_dates=dash_dates,
                            allow_replace=True)
             print("Days:", len(days),
                   [(d["date"], d.get("level_ft")) for d in days], flush=True)
