@@ -265,7 +265,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "150"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Pincha": {
       "search": "Pincha",
@@ -478,7 +479,884 @@
           "storage_tmc": "0.15",
           "inflow_cusecs": "19",
           "outflow_cusecs": "62"
+        },
+        {
+          "date": "09-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "20",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.70",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "21"
+        },
+        {
+          "date": "10-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "20",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.60",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "21"
+        },
+        {
+          "date": "11-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "20",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.50",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "21"
+        },
+        {
+          "date": "12-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "18",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.45",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "19"
+        },
+        {
+          "date": "13-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "9",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "16",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.40",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "9",
+          "outflow_cusecs": "17"
+        },
+        {
+          "date": "14-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "9",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "16",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.35",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "9",
+          "outflow_cusecs": "17"
+        },
+        {
+          "date": "15-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "8",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "16",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.25",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "8",
+          "outflow_cusecs": "17"
+        },
+        {
+          "date": "16-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "8",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "16",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.15",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "8",
+          "outflow_cusecs": "17"
+        },
+        {
+          "date": "17-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "8",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "16",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.05",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "8",
+          "outflow_cusecs": "17"
+        },
+        {
+          "date": "18-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "7",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.95",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "19-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "7",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.85",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "20-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "29",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.00",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "29",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "21-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "16",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.00",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "22-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "16",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.00",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "23-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "16",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "984.00",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "24-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.95",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "25-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.90",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "26-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.85",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "27-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.80",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "28-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.75",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "29-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "7",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.65",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "30-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "7",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.55",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "31-05-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "7",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.50",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "01-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.45",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "02-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.40",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "03-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "11",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.35",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "11",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "04-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "48",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.70",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "48",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "05-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "21",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.75",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "21",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "06-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "5",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.70",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "5",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "07-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "5",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.65",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "5",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "08-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "5",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "15",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.60",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "5",
+          "outflow_cusecs": "16"
+        },
+        {
+          "date": "09-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "5",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "14",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.50",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "5",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "10-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "8",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "12",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.45",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "8",
+          "outflow_cusecs": "13"
+        },
+        {
+          "date": "11-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "8",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "12",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.40",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "8",
+          "outflow_cusecs": "13"
+        },
+        {
+          "date": "12-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "8",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "12",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.35",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "8",
+          "outflow_cusecs": "13"
+        },
+        {
+          "date": "13-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "8",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "12",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.30",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "8",
+          "outflow_cusecs": "13"
+        },
+        {
+          "date": "14-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "13",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "12",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.30",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "13",
+          "outflow_cusecs": "13"
+        },
+        {
+          "date": "15-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "6",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "9",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.25",
+          "storage_tmc": "0.09",
+          "inflow_cusecs": "6",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "16-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "4",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "8",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.20",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "9"
+        },
+        {
+          "date": "17-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "9",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "8",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.20",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "9",
+          "outflow_cusecs": "9"
+        },
+        {
+          "date": "18-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "5",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "8",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.15",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "5",
+          "outflow_cusecs": "9"
+        },
+        {
+          "date": "19-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "3",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "6",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.10",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "3",
+          "outflow_cusecs": "7"
+        },
+        {
+          "date": "20-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "3",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "6",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.00",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "3",
+          "outflow_cusecs": "7"
+        },
+        {
+          "date": "21-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "7",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "6",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "983.00",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "7"
+        },
+        {
+          "date": "22-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "4",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.95",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "5"
+        },
+        {
+          "date": "23-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.90",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "24-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.85",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "25-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.80",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "26-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.75",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "27-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.70",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "28-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.65",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "29-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "4",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.65",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "4",
+          "outflow_cusecs": "4"
+        },
+        {
+          "date": "30-06-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "1",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "1",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "3",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.60",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "1",
+          "outflow_cusecs": "4"
         }
+      ],
+      "no_data": [
+        "09-04-2026",
+        "10-04-2026",
+        "14-04-2026",
+        "15-04-2026",
+        "16-04-2026",
+        "17-04-2026",
+        "18-04-2026",
+        "19-04-2026",
+        "20-04-2026",
+        "21-04-2026",
+        "22-04-2026",
+        "23-04-2026",
+        "24-04-2026",
+        "25-04-2026",
+        "26-04-2026",
+        "27-04-2026",
+        "28-04-2026",
+        "29-04-2026",
+        "30-04-2026",
+        "01-05-2026",
+        "02-05-2026",
+        "03-05-2026",
+        "04-05-2026",
+        "05-05-2026",
+        "06-05-2026",
+        "07-05-2026",
+        "08-05-2026"
       ]
     },
     "Brahmamsagar": {
@@ -829,7 +1707,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "379"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Paidipalem": {
       "search": "Paidipalem",
@@ -1115,7 +1994,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "209"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
@@ -1457,7 +2337,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "70"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
@@ -1821,7 +2702,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "70"
         }
-      ]
+      ],
+      "no_data": []
     },
     "TGP SR-I": {
       "search": "Subsidiary Reservoir -I",
@@ -2140,7 +3022,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "45"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Buggavanka": {
       "search": "Buggavanka",
@@ -2384,7 +3267,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "150"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Veligallu": {
       "search": "Veligallu",
@@ -2615,7 +3499,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "25"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
@@ -2725,7 +3610,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
-      ]
+      ],
+      "no_data": []
     },
     "Mylavaram": {
       "search": "Mylavaram",
@@ -2926,7 +3812,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "370"
         }
-      ]
+      ],
+      "no_data": []
     },
     "TGP SR-II": {
       "search": "Subsidiary Reservoir -Ii",
@@ -3112,7 +3999,8 @@
           "inflow_cusecs": "0",
           "outflow_cusecs": "36"
         }
-      ]
+      ],
+      "no_data": []
     }
   }
 }
