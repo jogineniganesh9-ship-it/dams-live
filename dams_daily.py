@@ -258,10 +258,11 @@ def data_correct(dam_name, days, body="", search_name=""):
     if any(d["releases"] for d in days):
         return any(expected in " ".join(d["releases"].keys()).lower()
                    for d in days)
-    # 2. Releases levu ayithe header peru
+    # 2. Releases levu: header peru + level range rendu undali
+    #    Header maripoyi table pazhadhi unte level range aaputhundhi
     if exact_header_matches(dam_name, search_name, body):
-        return True
-    # 3. Rendu levu ayithe level range
+        return level_in_range(dam_name, days)
+    # 3. Header teliyakapothe level range
     return level_in_range(dam_name, days)
 
 def days_signature(days):
@@ -414,6 +415,8 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
 
     days = []
     body = ""
+    stable = 0
+    last_signature = None
     for click_try in range(3):
         click_text(driver, "Trend", tries=5)
         wait_overlay(driver)
@@ -434,6 +437,7 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
                     print("Vachina data mundhu dam dhe, "
                           f"{dam_name} dhi kadhu, wait chesthunna...",
                           flush=True)
+                    stable = 0
                 elif len(days) >= expected_days:
                     print(f"Correct data vachindhi (click {click_try+1}, {i}s wait)",
                           flush=True)
@@ -441,14 +445,23 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
                           flush=True)
                     return days
                 else:
-                    print(f"Dates takkuva vachayi ({len(days)}/{expected_days}), "
-                          "Trend malli click chesthunna...", flush=True)
-                    break
+                    if days_signature(days) == last_signature:
+                        stable += 1
+                    else:
+                        stable = 0
+                        last_signature = days_signature(days)
+                    print(f"Dates takkuva ({len(days)}/{expected_days}), "
+                          f"stable {stable}/5", flush=True)
+                    if stable >= 5:
+                        print("Table maratledhu, vachina dates "
+                              "teesukuntunna", flush=True)
+                        return days
             elif days and any(d.get("level_ft") for d in days):
                 print(f"Vachina data {dam_name} dhi kadhu, "
                       f"level {days[0].get('level_ft')}, "
                       f"releases: {list(days[0]['releases'].keys())[:2]}, "
                       "wait chesthunna...", flush=True)
+                stable = 0
             if (click_try == 2 and i >= 5 and not days
                     and "No Data Available" in body
                     and header_matches(dam_name, search_name, body)):
@@ -461,7 +474,7 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
     if days and data_correct(dam_name, days, body, search_name) and \
             not (prev_signature and days_signature(days) == prev_signature):
         print(f"3 clicks ayyayi, vachina {len(days)} dates matrame, "
-              "pazha data marchanu", flush=True)
+              "teesukuntunna", flush=True)
         return days
     print("DEBUG days:", days[:2], flush=True)
     lines = [l.strip() for l in body.split("\n") if l.strip()]
@@ -664,9 +677,22 @@ def scrape_window(driver, start, end, result, only_dams=None,
     for dam_name in todo:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
-        try:
-            days = get_dam(driver, dam_name, search_name, expected_days,
-                           prev_signature=prev_signature)
+        days = None
+        for attempt in range(2):
+            try:
+                days = get_dam(driver, dam_name, search_name,
+                               expected_days,
+                               prev_signature=prev_signature)
+                break
+            except Exception as e:
+                print(f"ERROR attempt {attempt+1}/2:",
+                      str(e)[:120], flush=True)
+                wait_overlay(driver)
+                if attempt == 0:
+                    print(f"{dam_name} malli try chesthunna, "
+                          "venakki velli click chestha", flush=True)
+                    go_back(driver)
+        if days is not None:
             if days:
                 prev_signature = days_signature(days)
             days = [d for d in days if d["date"] in target_dates]
@@ -691,11 +717,6 @@ def scrape_window(driver, start, end, result, only_dams=None,
                            allow_replace=True)
             print("Days:", len(days),
                   [(d["date"], d.get("level_ft")) for d in days], flush=True)
-        except Exception as e:
-            print("ERROR (okasari try chesina, vadilesthunna):",
-                  str(e)[:120], flush=True)
-            wait_overlay(driver)
-            go_back(driver)
         if not go_back(driver):
             if not open_url(driver, url):
                 return
