@@ -1,0 +1,51 @@
+{
+  "dams": {
+    "Pincha": {
+      "search": "Pincha",
+      "clicked": true,
+      "days": [
+        {
+          "date": "02-01-2019",
+          "releases": {},
+          "level_ft": "954.82",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "03-01-2019",
+          "releases": {},
+          "level_ft": "954.76",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "04-01-2019",
+          "releases": {},
+          "level_ft": "954.59",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "05-01-2019",
+          "releases": {},
+          "level_ft": "954.66",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "07-01-2019",
+          "releases": {},
+          "level_ft": "954.76",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        }
+      ],
+      "no_data": []
+    }
+  }
+}
