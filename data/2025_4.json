@@ -1418,6 +1418,1577 @@
         "07-12-2025",
         "08-12-2025"
       ]
+    },
+    "Gandikota": {
+      "search": "Gandikota",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-10-2025",
+          "releases": {
+            "Inflow": "700",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1,300"
+          },
+          "level_ft": "695.14",
+          "storage_tmc": "26.36",
+          "inflow_cusecs": "700",
+          "outflow_cusecs": "1,360"
+        },
+        {
+          "date": "02-10-2025",
+          "releases": {
+            "Inflow": "1,000",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1,000"
+          },
+          "level_ft": "695.11",
+          "storage_tmc": "26.31",
+          "inflow_cusecs": "1,000",
+          "outflow_cusecs": "1,060"
+        },
+        {
+          "date": "03-10-2025",
+          "releases": {
+            "Inflow": "1,000",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1,500"
+          },
+          "level_ft": "695.06",
+          "storage_tmc": "26.24",
+          "inflow_cusecs": "1,000",
+          "outflow_cusecs": "1,560"
+        },
+        {
+          "date": "04-10-2025",
+          "releases": {
+            "Inflow": "9,000",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "6,000",
+            "Gandikota Cbr": "1,000"
+          },
+          "level_ft": "695.18",
+          "storage_tmc": "26.37",
+          "inflow_cusecs": "9,000",
+          "outflow_cusecs": "7,060"
+        },
+        {
+          "date": "05-10-2025",
+          "releases": {
+            "Inflow": "400",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1,000"
+          },
+          "level_ft": "695.11",
+          "storage_tmc": "26.41",
+          "inflow_cusecs": "400",
+          "outflow_cusecs": "1,060"
+        },
+        {
+          "date": "06-10-2025",
+          "releases": {
+            "Inflow": "400",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1,500"
+          },
+          "level_ft": "695.18",
+          "storage_tmc": "26.37",
+          "inflow_cusecs": "400",
+          "outflow_cusecs": "1,560"
+        },
+        {
+          "date": "07-10-2025",
+          "releases": {
+            "Inflow": "1,300",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1,500"
+          },
+          "level_ft": "695.11",
+          "storage_tmc": "26.29",
+          "inflow_cusecs": "1,300",
+          "outflow_cusecs": "1,560"
+        },
+        {
+          "date": "08-10-2025",
+          "releases": {
+            "Inflow": "1,400",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1,000"
+          },
+          "level_ft": "695.14",
+          "storage_tmc": "26.33",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "1,060"
+        },
+        {
+          "date": "09-10-2025",
+          "releases": {
+            "Inflow": "1,400",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1,000"
+          },
+          "level_ft": "695.18",
+          "storage_tmc": "26.38",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "1,060"
+        },
+        {
+          "date": "10-10-2025",
+          "releases": {
+            "Inflow": "500",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.25",
+          "storage_tmc": "26.45",
+          "inflow_cusecs": "500",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "11-10-2025",
+          "releases": {
+            "Inflow": "500",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.25",
+          "storage_tmc": "26.45",
+          "inflow_cusecs": "500",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "12-10-2025",
+          "releases": {
+            "Inflow": "500",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.25",
+          "storage_tmc": "26.45",
+          "inflow_cusecs": "500",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "13-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.21",
+          "storage_tmc": "26.21",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "14-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.18",
+          "storage_tmc": "26.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "15-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.14",
+          "storage_tmc": "26.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "16-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.11",
+          "storage_tmc": "26.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "17-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.08",
+          "storage_tmc": "26.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "18-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.08",
+          "storage_tmc": "26.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "60"
+        },
+        {
+          "date": "19-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.05",
+          "storage_tmc": "26.21",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "20-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "695.01",
+          "storage_tmc": "26.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "21-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "694.98",
+          "storage_tmc": "26.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "22-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "500"
+          },
+          "level_ft": "694.95",
+          "storage_tmc": "26.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "560"
+        },
+        {
+          "date": "23-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "40",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.95",
+          "storage_tmc": "26.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "60"
+        },
+        {
+          "date": "24-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "1,565",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.04",
+          "storage_tmc": "26.21",
+          "inflow_cusecs": "1,565",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "25-10-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "1,000",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.11",
+          "storage_tmc": "26.30",
+          "inflow_cusecs": "1,000",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "26-10-2025",
+          "releases": {
+            "Inflow": "4,000",
+            "Inflow From Catchment": "500",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "5,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.37",
+          "storage_tmc": "26.55",
+          "inflow_cusecs": "4,500",
+          "outflow_cusecs": "5,080"
+        },
+        {
+          "date": "27-10-2025",
+          "releases": {
+            "Inflow": "4,000",
+            "Inflow From Catchment": "500",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "5,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.34",
+          "storage_tmc": "26.60",
+          "inflow_cusecs": "4,500",
+          "outflow_cusecs": "5,080"
+        },
+        {
+          "date": "28-10-2025",
+          "releases": {
+            "Inflow": "2,500",
+            "Inflow From Catchment": "500",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "5,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.18",
+          "storage_tmc": "26.37",
+          "inflow_cusecs": "3,000",
+          "outflow_cusecs": "5,080"
+        },
+        {
+          "date": "29-10-2025",
+          "releases": {
+            "Inflow": "3,200",
+            "Inflow From Catchment": "200",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "2,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.16",
+          "storage_tmc": "26.33",
+          "inflow_cusecs": "3,400",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "30-10-2025",
+          "releases": {
+            "Inflow": "4,500",
+            "Inflow From Catchment": "100",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "4,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.24",
+          "storage_tmc": "26.45",
+          "inflow_cusecs": "4,600",
+          "outflow_cusecs": "4,080"
+        },
+        {
+          "date": "31-10-2025",
+          "releases": {
+            "Inflow": "5,000",
+            "Inflow From Catchment": "200",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "4,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.41",
+          "storage_tmc": "26.68",
+          "inflow_cusecs": "5,200",
+          "outflow_cusecs": "4,080"
+        },
+        {
+          "date": "01-11-2025",
+          "releases": {
+            "Inflow": "1,350",
+            "Inflow From Catchment": "200",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "2,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.41",
+          "storage_tmc": "26.65",
+          "inflow_cusecs": "1,550",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "02-11-2025",
+          "releases": {
+            "Inflow": "1,900",
+            "Inflow From Catchment": "200",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "2,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.41",
+          "storage_tmc": "26.66",
+          "inflow_cusecs": "2,100",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "03-11-2025",
+          "releases": {
+            "Inflow": "200",
+            "Inflow From Catchment": "100",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "2,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.37",
+          "storage_tmc": "26.62",
+          "inflow_cusecs": "300",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "04-11-2025",
+          "releases": {
+            "Inflow": "300",
+            "Inflow From Catchment": "200",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "2,000",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.31",
+          "storage_tmc": "26.53",
+          "inflow_cusecs": "500",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "05-11-2025",
+          "releases": {
+            "Inflow": "100",
+            "Inflow From Catchment": "100",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.28",
+          "storage_tmc": "26.49",
+          "inflow_cusecs": "200",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "06-11-2025",
+          "releases": {
+            "Inflow": "200",
+            "Inflow From Catchment": "100",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.29",
+          "storage_tmc": "26.51",
+          "inflow_cusecs": "300",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "07-11-2025",
+          "releases": {
+            "Inflow": "200",
+            "Inflow From Catchment": "100",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.31",
+          "storage_tmc": "26.53",
+          "inflow_cusecs": "300",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "08-11-2025",
+          "releases": {
+            "Inflow": "200",
+            "Inflow From Catchment": "100",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.32",
+          "storage_tmc": "26.56",
+          "inflow_cusecs": "300",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "09-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "100",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.32",
+          "storage_tmc": "26.56",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "10-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.32",
+          "storage_tmc": "26.55",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "11-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.31",
+          "storage_tmc": "26.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "12-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.31",
+          "storage_tmc": "26.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "13-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.30",
+          "storage_tmc": "26.51",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "14-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.30",
+          "storage_tmc": "26.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "15-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.28",
+          "storage_tmc": "26.49",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "16-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.28",
+          "storage_tmc": "26.48",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "17-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.26",
+          "storage_tmc": "26.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "18-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.26",
+          "storage_tmc": "26.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "19-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.24",
+          "storage_tmc": "26.45",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "20-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.23",
+          "storage_tmc": "26.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "21-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.22",
+          "storage_tmc": "26.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "22-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.21",
+          "storage_tmc": "26.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "23-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.21",
+          "storage_tmc": "26.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "24-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.19",
+          "storage_tmc": "26.39",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.19",
+          "storage_tmc": "26.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "26-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.19",
+          "storage_tmc": "26.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "27-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.18",
+          "storage_tmc": "26.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "28-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.18",
+          "storage_tmc": "26.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "29-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.16",
+          "storage_tmc": "26.33",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "30-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.16",
+          "storage_tmc": "26.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "01-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.14",
+          "storage_tmc": "26.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "02-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.14",
+          "storage_tmc": "26.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "03-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.13",
+          "storage_tmc": "26.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "04-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.12",
+          "storage_tmc": "26.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "05-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.10",
+          "storage_tmc": "26.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "06-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.10",
+          "storage_tmc": "26.25",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "07-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.10",
+          "storage_tmc": "26.24",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "08-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.08",
+          "storage_tmc": "26.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "09-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.08",
+          "storage_tmc": "26.20",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "10-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.07",
+          "storage_tmc": "26.21",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "11-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.07",
+          "storage_tmc": "26.20",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "12-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.05",
+          "storage_tmc": "26.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "13-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.05",
+          "storage_tmc": "26.18",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "14-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.03",
+          "storage_tmc": "26.17",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "15-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.03",
+          "storage_tmc": "26.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "16-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.02",
+          "storage_tmc": "26.14",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "17-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.00",
+          "storage_tmc": "26.13",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "18-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.98",
+          "storage_tmc": "26.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "19-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.98",
+          "storage_tmc": "26.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "20-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.97",
+          "storage_tmc": "26.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "21-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.97",
+          "storage_tmc": "26.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "22-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.95",
+          "storage_tmc": "26.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "23-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.93",
+          "storage_tmc": "26.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "24-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.92",
+          "storage_tmc": "26.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "25-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.92",
+          "storage_tmc": "26.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "26-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.91",
+          "storage_tmc": "26.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "27-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.90",
+          "storage_tmc": "26.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "28-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.90",
+          "storage_tmc": "26.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "29-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.90",
+          "storage_tmc": "26.00",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "30-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.88",
+          "storage_tmc": "25.98",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "31-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.88",
+          "storage_tmc": "25.97",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        }
+      ],
+      "no_data": []
     }
   }
 }
