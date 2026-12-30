@@ -303,15 +303,15 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
             if (click_try == 2 and i >= 5 and not days
                     and "No Data Available" in body
                     and header_matches(dam_name, search_name, body)):
-                print(f"{dam_name} ki ee dates lo No Data Available, vadilesthunna",
+                print(f"{dam_name} ki ee dates lo No Data Available",
                       flush=True)
                 return []
             time.sleep(1)
         print("Data raledhu, Trend malli click chesthunna...", flush=True)
 
     if days and data_correct(dam_name, days, body, search_name):
-        print(f"3 clicks ayyayi, vachina {len(days)} dates teesukuntunna",
-              flush=True)
+        print(f"3 clicks ayyayi, vachina {len(days)} dates matrame, "
+              "pazha data marchanu", flush=True)
         return days
     print("DEBUG days:", days[:2], flush=True)
     lines = [l.strip() for l in body.split("\n") if l.strip()]
@@ -329,27 +329,77 @@ def same_day(old, new):
             return False
     return old.get("releases", {}) == new.get("releases", {})
 
-def merge_days(result, dam_name, search_name, new_days):
+def spike_dates(new_days):
+    days = sorted(new_days,
+                  key=lambda d: datetime.strptime(d["date"], "%d-%m-%Y"))
+    bad = set()
+    for i in range(1, len(days) - 1):
+        try:
+            prev = float(days[i - 1]["level_ft"])
+            cur = float(days[i]["level_ft"])
+            nxt = float(days[i + 1]["level_ft"])
+        except:
+            continue
+        if abs(prev - nxt) < 1 and abs(cur - prev) > 3 and abs(cur - nxt) > 3:
+            bad.add(days[i]["date"])
+            print(f"  SPIKE {days[i]['date']}: level {cur}, "
+                  f"mundhu {prev}, venaka {nxt}, nammatledhu",
+                  flush=True)
+    return bad
+
+def merge_days(result, dam_name, search_name, new_days,
+               no_data_dates=None, allow_replace=True):
     old = result.get(dam_name, {}).get("days", [])
     by_date = {d["date"]: d for d in old}
+    no_data = set(result.get(dam_name, {}).get("no_data", []))
+    bad = spike_dates(new_days)
+
     for d in new_days:
+        if d["date"] in bad:
+            continue
+        no_data.discard(d["date"])
         pazhadhi = by_date.get(d["date"])
         if pazhadhi is None:
-            print(f"  KOTTHADHI {d['date']}: level {d.get('level_ft')}",
-                  flush=True)
-            by_date[d["date"]] = d
+            if allow_replace:
+                print(f"  KOTTHADHI {d['date']}: level {d.get('level_ft')}",
+                      flush=True)
+                by_date[d["date"]] = d
+            else:
+                print(f"  SUSPECT KOTTHADHI {d['date']}: level "
+                      f"{d.get('level_ft')}, dates anni raledhu kabatti "
+                      "pettatledhu", flush=True)
         elif same_day(pazhadhi, d):
             print(f"  MATCH {d['date']}: level {d.get('level_ft')}, "
                   "unna data ne unchutha", flush=True)
-            # Match ayyindhi, pazhadhe unchali
+        elif not allow_replace:
+            print(f"  SUSPECT {d['date']}: pazha level "
+                  f"{pazhadhi.get('level_ft')} -> kottha level "
+                  f"{d.get('level_ft')}, dates anni raledhu kabatti "
+                  "marchatledhu", flush=True)
         else:
             print(f"  MATCH KALEDHU {d['date']}: pazha level "
                   f"{pazhadhi.get('level_ft')} -> kottha level "
                   f"{d.get('level_ft')}, kotthadhi peduthunna", flush=True)
             by_date[d["date"]] = d
+
+    for date in (no_data_dates or []):
+        if date in by_date:
+            print(f"  NO DATA {date}: pazha data undhi, "
+                  "APWRIMS lo ledhu ani undhi, teesesthunna", flush=True)
+            del by_date[date]
+        else:
+            print(f"  NO DATA AVAILABLE {date}", flush=True)
+        no_data.add(date)
+
     days = sorted(by_date.values(),
                   key=lambda d: datetime.strptime(d["date"], "%d-%m-%Y"))
-    result[dam_name] = {"search": search_name, "clicked": True, "days": days}
+    result[dam_name] = {
+        "search": search_name,
+        "clicked": True,
+        "days": days,
+        "no_data": sorted(no_data,
+                          key=lambda d: datetime.strptime(d, "%d-%m-%Y")),
+    }
 
 def load_result(path):
     if os.path.exists(path):
@@ -382,9 +432,10 @@ def missing_dates(result, start, end):
     missing = {}
     for dam_name in DAMS:
         have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
+        no_data = set(result.get(dam_name, {}).get("no_data", []))
         miss = []
         for d in want:
-            if d in have:
+            if d in have or d in no_data:
                 continue
             from_date = DATA_FROM.get(dam_name)
             if from_date and datetime.strptime(d, "%d-%m-%Y") < from_date:
@@ -417,7 +468,8 @@ def open_url(driver, url):
           flush=True)
     return False
 
-def scrape_window(driver, start, end, result, only_dams=None):
+def scrape_window(driver, start, end, result, only_dams=None,
+                  target_dates=None):
     dams = only_dams if only_dams else list(DAMS.keys())
 
     # Data unna kuda prathi dam, prathi date check cheyyali, skip cheyyakudadhu
@@ -446,12 +498,33 @@ def scrape_window(driver, start, end, result, only_dams=None):
     open_data(driver)
 
     expected_days = max((end - start).days, 1)
+    if target_dates is None:
+        target_dates = expected_dates(start + timedelta(days=1), end)
     for dam_name in todo:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
         try:
             days = get_dam(driver, dam_name, search_name, expected_days)
-            merge_days(result, dam_name, search_name, days)
+            if not days:
+                # APWRIMS clear ga No Data Available annadhi
+                from_date = DATA_FROM.get(dam_name)
+                no_data_dates = [
+                    d for d in target_dates
+                    if not from_date
+                    or datetime.strptime(d, "%d-%m-%Y") >= from_date
+                ]
+                merge_days(result, dam_name, search_name, [],
+                           no_data_dates=no_data_dates,
+                           allow_replace=True)
+            else:
+                complete = len(days) >= expected_days
+                if not complete:
+                    print(f"  Gamanika: {len(days)}/{expected_days} dates "
+                          "matrame vachayi, pazha data marchanu",
+                          flush=True)
+                merge_days(result, dam_name, search_name, days,
+                           no_data_dates=[],
+                           allow_replace=complete)
             print("Days:", len(days),
                   [(d["date"], d.get("level_ft")) for d in days], flush=True)
         except Exception as e:
@@ -472,8 +545,9 @@ def fill_missing(driver, result, start, end, out_path):
     for dam_name, miss in missing.items():
         for date_str in miss:
             have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
-            if date_str in have:
-                print(f"{dam_name} {date_str} mundhe vachindhi, skip",
+            no_data = set(result.get(dam_name, {}).get("no_data", []))
+            if date_str in have or date_str in no_data:
+                print(f"{dam_name} {date_str} mundhe vachindhi / No Data, skip",
                       flush=True)
                 continue
             day = datetime.strptime(date_str, "%d-%m-%Y")
@@ -482,7 +556,8 @@ def fill_missing(driver, result, start, end, out_path):
                   flush=True)
             scrape_window(driver, day - timedelta(days=5),
                           day + timedelta(days=1),
-                          result, only_dams=[dam_name])
+                          result, only_dams=[dam_name],
+                          target_dates=[date_str])
             save_result(out_path, result)
     print_missing(result, start, end, "Okasari vethikina taruvatha")
 
@@ -525,7 +600,8 @@ def main():
     print_missing(result, start, end, "Start lo unna data batti")
 
     opt = Options()
-    opt.add_argument("--headless=new")
+    if os.environ.get("HEADLESS", "1") == "1":
+        opt.add_argument("--headless=new")
     opt.add_argument("--no-sandbox")
     opt.add_argument("--disable-dev-shm-usage")
     opt.add_argument("--window-size=1920,1080")
