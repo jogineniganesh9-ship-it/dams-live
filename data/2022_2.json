@@ -7,230 +7,1157 @@
         {
           "date": "01-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": ""
           },
-          "level_ft": "958.20",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "30",
-          "outflow_cusecs": "12"
+          "level_ft": "693.90",
+          "storage_tmc": "24.47",
+          "inflow_cusecs": "0"
         },
         {
           "date": "02-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": ""
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "30",
-          "outflow_cusecs": "12"
+          "level_ft": "693.96",
+          "storage_tmc": "24.56",
+          "inflow_cusecs": "0"
         },
         {
           "date": "03-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": ""
           },
-          "level_ft": "958.10",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "30",
-          "outflow_cusecs": "12"
+          "level_ft": "693.80",
+          "storage_tmc": "24.36",
+          "inflow_cusecs": "0"
         },
         {
           "date": "04-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": ""
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "25",
-          "outflow_cusecs": "12"
+          "level_ft": "693.90",
+          "storage_tmc": "24.47",
+          "inflow_cusecs": "0"
         },
         {
           "date": "05-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": ""
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "25",
-          "outflow_cusecs": "12"
+          "level_ft": "693.90",
+          "storage_tmc": "24.47",
+          "inflow_cusecs": "0"
         },
         {
           "date": "06-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0"
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "25",
-          "outflow_cusecs": "12"
+          "level_ft": "693.80",
+          "storage_tmc": "24.36",
+          "inflow_cusecs": "0"
         },
         {
           "date": "07-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0"
           },
-          "level_ft": "958.10",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "25",
-          "outflow_cusecs": "12"
+          "level_ft": "693.80",
+          "storage_tmc": "24.36",
+          "inflow_cusecs": "0"
         },
         {
           "date": "08-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "25",
-          "outflow_cusecs": "12"
+          "level_ft": "693.73",
+          "storage_tmc": "24.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1"
         },
         {
           "date": "09-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "25",
-          "outflow_cusecs": "12"
+          "level_ft": "693.80",
+          "storage_tmc": "24.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "10-04-2022",
           "releases": {
-            "Left Canal": "12",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "25",
-          "outflow_cusecs": "12"
+          "level_ft": "693.80",
+          "storage_tmc": "24.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "11-04-2022",
           "releases": {
-            "Left Canal": "10",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "958.10",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "20",
-          "outflow_cusecs": "10"
+          "level_ft": "693.73",
+          "storage_tmc": "24.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "12-04-2022",
           "releases": {
-            "Left Canal": "10",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "958.10",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "20",
-          "outflow_cusecs": "10"
+          "level_ft": "693.73",
+          "storage_tmc": "24.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "13-04-2022",
           "releases": {
-            "Left Canal": "10",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "958.27",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "20",
-          "outflow_cusecs": "10"
+          "level_ft": "693.57",
+          "storage_tmc": "24.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "14-04-2022",
           "releases": {
-            "Left Canal": "10",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "20",
-          "outflow_cusecs": "10"
+          "level_ft": "693.64",
+          "storage_tmc": "24.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "15-04-2022",
           "releases": {
-            "Left Canal": "10",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "957.94",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "20",
-          "outflow_cusecs": "10"
+          "level_ft": "693.64",
+          "storage_tmc": "24.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "16-04-2022",
           "releases": {
-            "Left Canal": "10",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "960.00",
-          "storage_tmc": "0.00",
-          "inflow_cusecs": "20",
-          "outflow_cusecs": "10"
+          "level_ft": "693.57",
+          "storage_tmc": "24.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "17-04-2022",
           "releases": {
-            "Left Canal": "10",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "960.00",
-          "storage_tmc": "0.00",
-          "inflow_cusecs": "20",
-          "outflow_cusecs": "10"
+          "level_ft": "693.64",
+          "storage_tmc": "24.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "18-04-2022",
           "releases": {
-            "Left Canal": "8",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "958.04",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "15",
-          "outflow_cusecs": "8"
+          "level_ft": "693.64",
+          "storage_tmc": "24.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
         },
         {
           "date": "19-04-2022",
           "releases": {
-            "Left Canal": "8",
-            "Right Canal": "0",
-            "Spillway": "0"
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
           },
-          "level_ft": "957.94",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "15",
-          "outflow_cusecs": "8"
+          "level_ft": "693.57",
+          "storage_tmc": "24.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "20-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.47",
+          "storage_tmc": "23.97",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "21-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.57",
+          "storage_tmc": "24.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "22-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.47",
+          "storage_tmc": "23.97",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "23-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.47",
+          "storage_tmc": "23.97",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "24-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.47",
+          "storage_tmc": "23.97",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "25-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.41",
+          "storage_tmc": "23.89",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "26-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.47",
+          "storage_tmc": "23.97",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "27-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.41",
+          "storage_tmc": "23.89",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "28-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.31",
+          "storage_tmc": "23.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "29-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.14",
+          "storage_tmc": "23.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "30-04-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.24",
+          "storage_tmc": "23.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "01-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.14",
+          "storage_tmc": "23.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "02-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.14",
+          "storage_tmc": "23.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "03-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "04-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "05-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "06-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "07-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "08-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "09-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "10-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "1"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "11-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "694.95",
+          "storage_tmc": "25.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "12-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "13-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "14-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "15-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "16-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "17-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "18-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "19-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "693.14",
+          "storage_tmc": "23.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "20-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "21-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "22-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "23-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "693.08",
+          "storage_tmc": "23.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "24-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "25-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "26-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.98",
+          "storage_tmc": "23.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "27-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.91",
+          "storage_tmc": "23.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "28-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.91",
+          "storage_tmc": "23.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "29-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.91",
+          "storage_tmc": "23.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "30-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.81",
+          "storage_tmc": "23.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "31-05-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.81",
+          "storage_tmc": "23.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "01-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.81",
+          "storage_tmc": "23.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "02-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "500",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.81",
+          "storage_tmc": "23.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "500"
+        },
+        {
+          "date": "03-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "500",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.65",
+          "storage_tmc": "22.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "500"
+        },
+        {
+          "date": "04-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "500",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.59",
+          "storage_tmc": "22.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "500"
+        },
+        {
+          "date": "05-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "500",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.49",
+          "storage_tmc": "22.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "500"
+        },
+        {
+          "date": "06-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "250",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.49",
+          "storage_tmc": "22.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "250"
+        },
+        {
+          "date": "07-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.49",
+          "storage_tmc": "22.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "08-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.42",
+          "storage_tmc": "22.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "09-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.49",
+          "storage_tmc": "22.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "10-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.49",
+          "storage_tmc": "22.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "11-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.42",
+          "storage_tmc": "22.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "12-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.32",
+          "storage_tmc": "22.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "13-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.26",
+          "storage_tmc": "22.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "14-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.26",
+          "storage_tmc": "22.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "15-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.59",
+          "storage_tmc": "22.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "16-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.59",
+          "storage_tmc": "22.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "17-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.75",
+          "storage_tmc": "23.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "18-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.65",
+          "storage_tmc": "22.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "19-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.81",
+          "storage_tmc": "23.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "20-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.81",
+          "storage_tmc": "23.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "21-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.75",
+          "storage_tmc": "23.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "22-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.75",
+          "storage_tmc": "23.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "23-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.65",
+          "storage_tmc": "22.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "24-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.78",
+          "storage_tmc": "23.14",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "25-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.78",
+          "storage_tmc": "23.13",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "26-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.75",
+          "storage_tmc": "23.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "27-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.75",
+          "storage_tmc": "23.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "28-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.65",
+          "storage_tmc": "22.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "29-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.59",
+          "storage_tmc": "22.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "30-06-2022",
+          "releases": {
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "692.59",
+          "storage_tmc": "22.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         }
       ],
       "no_data": []
