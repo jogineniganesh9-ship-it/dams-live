@@ -98,6 +98,37 @@ def build_days(dates, rows):
         days.append(day)
     return days
 
+def parse_trend_dom(driver):
+    # Table cells batti parse cheyyali, blank cell unna values jaragakudadhu
+    for table in driver.find_elements(By.TAG_NAME, "table"):
+        rows = []
+        for tr in table.find_elements(By.TAG_NAME, "tr"):
+            cells = [c.text.strip() for c in
+                     tr.find_elements(By.XPATH, "./th|./td")]
+            if cells:
+                rows.append(cells)
+        dates = []
+        header_index = -1
+        for i, cells in enumerate(rows):
+            found = [c for c in cells
+                     if re.fullmatch(r"\d{2}-\d{2}-\d{4}", c)]
+            if len(found) > 1:
+                dates = found
+                header_index = i
+                break
+        if not dates:
+            continue
+        data_rows = {}
+        for cells in rows[header_index + 1:]:
+            label = cells[0]
+            if "(feet)" in label or "(T.M.C)" in label or "(Cusecs)" in label:
+                vals = cells[1:1 + len(dates)]
+                vals += [""] * (len(dates) - len(vals))
+                data_rows[label] = vals
+        if data_rows:
+            return build_days(dates, data_rows)
+    return []
+
 def parse_trend(body):
     body = re.sub(r"(\d{2}-\d{2}-)\s*\n\s*(\d{4})", r"\1\2", body)
     body = re.sub(r"(\d{2}-)\s*\n\s*(\d{2}-\d{4})", r"\1\2", body)
@@ -167,15 +198,32 @@ def header_matches(dam_name, search_name, body):
             return True
     return False
 
+def exact_header_matches(dam_name, search_name, body):
+    expected = EXPECTED[dam_name]
+    names = {
+        expected,
+        expected + " reservoir",
+        search_name.lower(),
+        search_name.lower() + " reservoir",
+    }
+    for line in body.split("\n"):
+        line = line.strip().lower()
+        if line in names:
+            return True
+    return False
+
 def data_correct(dam_name, days, body="", search_name=""):
-    if not days or not days[0].get("level_ft"):
+    if not days or not any(d.get("level_ft") for d in days):
         return False
     expected = EXPECTED[dam_name]
     for day in days:
         keys = " ".join(day["releases"].keys()).lower()
         if expected in keys:
             return True
-    # Releases lo ee dam peru ledhu ante, idhi mundhu dam data
+    # Veligallu lanti dams ki release rows levu,
+    # header lo dam peru exact ga unte matrame correct
+    if all(not d["releases"] for d in days):
+        return exact_header_matches(dam_name, search_name, body)
     return False
 
 def find_search_box(driver):
@@ -288,7 +336,7 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
 
         for i in range(15):
             body = driver.find_element(By.TAG_NAME, "body").text
-            days = parse_trend(body)
+            days = parse_trend_dom(driver) or parse_trend(body)
             if data_correct(dam_name, days, body, search_name):
                 if len(days) >= expected_days:
                     print(f"Correct data vachindhi (click {click_try+1}, {i}s wait)",
@@ -299,7 +347,7 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
                 print(f"Dates takkuva vachayi ({len(days)}/{expected_days}), "
                       "Trend malli click chesthunna...", flush=True)
                 break
-            if days and days[0].get("level_ft"):
+            if days and any(d.get("level_ft") for d in days):
                 print(f"Vachina data {dam_name} dhi kadhu, "
                       f"releases: {list(days[0]['releases'].keys())[:2]}, "
                       "wait chesthunna...", flush=True)
@@ -320,6 +368,9 @@ def get_dam(driver, dam_name, search_name, expected_days=0):
     lines = [l.strip() for l in body.split("\n") if l.strip()]
     for i, line in enumerate(lines):
         if line.startswith("Reservoir Details"):
+            print("DEBUG mundhu lines:", flush=True)
+            for l in lines[max(0, i-10):i]:
+                print("  |", repr(l), flush=True)
             print("DEBUG table lines:", flush=True)
             for l in lines[i:i+60]:
                 print("  |", repr(l), flush=True)
@@ -359,6 +410,9 @@ def merge_days(result, dam_name, search_name, new_days,
 
     for d in new_days:
         if d["date"] in bad:
+            continue
+        if not d.get("level_ft") or d["level_ft"] == "-":
+            print(f"  LEVEL LEDHU {d['date']}: vadilesthunna", flush=True)
             continue
         no_data.discard(d["date"])
         pazhadhi = by_date.get(d["date"])
