@@ -2563,11 +2563,18 @@
         },
         {
           "date": "24-12-2026",
-          "releases": {},
-          "level_ft": "1357.97",
-          "storage_tmc": "2.44",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "50",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "0"
+          },
+          "level_ft": "949.06",
+          "storage_tmc": "2.53",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "20"
+          "outflow_cusecs": "52"
         },
         {
           "date": "25-12-2026",
@@ -4452,18 +4459,102 @@
           "outflow_cusecs": "91"
         },
         {
+          "date": "19-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.04",
+          "storage_tmc": "2.61",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "70"
+        },
+        {
+          "date": "20-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.49",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "70"
+        },
+        {
+          "date": "21-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.86",
+          "storage_tmc": "2.66",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "70"
+        },
+        {
+          "date": "22-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.98",
+          "storage_tmc": "2.68",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "70"
+        },
+        {
+          "date": "23-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.98",
+          "storage_tmc": "2.69",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "24-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.25",
+          "storage_tmc": "2.70",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "170"
+        },
+        {
           "date": "25-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "50",
-            "Brahmamsagar Reservoir-left Canal": "200",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "645.40",
-          "storage_tmc": "4.17",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "274"
+          "level_ft": "876.51",
+          "storage_tmc": "2.70",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "170"
         },
         {
           "date": "26-12-2026",
@@ -4823,18 +4914,102 @@
           "outflow_cusecs": "260"
         },
         {
+          "date": "19-12-2026",
+          "releases": {
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
+          },
+          "level_ft": "637.57",
+          "storage_tmc": "0.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "20-12-2026",
+          "releases": {
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
+          },
+          "level_ft": "637.54",
+          "storage_tmc": "0.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "21-12-2026",
+          "releases": {
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
+          },
+          "level_ft": "637.52",
+          "storage_tmc": "0.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "22-12-2026",
+          "releases": {
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
+          },
+          "level_ft": "637.50",
+          "storage_tmc": "0.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "23-12-2026",
+          "releases": {
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
+          },
+          "level_ft": "637.48",
+          "storage_tmc": "0.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "24-12-2026",
+          "releases": {
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
+          },
+          "level_ft": "637.46",
+          "storage_tmc": "0.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
           "date": "25-12-2026",
           "releases": {
-            "Paidipalem Balancing Reservoir-mcs": "0",
-            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
-            "Paidipalem Balancing Reservoir-head Sluice": "150",
-            "Paidipalem Balancing Reservoir-inflow_split": "330",
-            "Paidipalem Balancing Reservoir-ls": "20"
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
           },
-          "level_ft": "876.51",
-          "storage_tmc": "2.70",
-          "inflow_cusecs": "330",
-          "outflow_cusecs": "170"
+          "level_ft": "637.43",
+          "storage_tmc": "0.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
         },
         {
           "date": "26-12-2026",
@@ -5336,72 +5511,82 @@
         {
           "date": "26-12-2026",
           "releases": {
-            "Vamikonda Sagar Reservoir-losses": "5",
-            "Vamikonda Sagar Reservoir-lmc": "5",
-            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
-            "Vamikonda Sagar Reservoir-inflow_split": "0",
-            "Vamikonda Sagar Reservoir-rmc": "5"
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "5",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "637.41",
-          "storage_tmc": "0.43",
+          "level_ft": "623.36",
+          "storage_tmc": "0.28",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "outflow_cusecs": "5"
         },
         {
           "date": "27-12-2026",
           "releases": {
-            "Vamikonda Sagar Reservoir-losses": "5",
-            "Vamikonda Sagar Reservoir-lmc": "5",
-            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
-            "Vamikonda Sagar Reservoir-inflow_split": "0",
-            "Vamikonda Sagar Reservoir-rmc": "5"
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "5",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "637.39",
-          "storage_tmc": "0.42",
+          "level_ft": "623.36",
+          "storage_tmc": "0.28",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "outflow_cusecs": "5"
         },
         {
           "date": "28-12-2026",
           "releases": {
-            "Vamikonda Sagar Reservoir-losses": "5",
-            "Vamikonda Sagar Reservoir-lmc": "5",
-            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
-            "Vamikonda Sagar Reservoir-inflow_split": "0",
-            "Vamikonda Sagar Reservoir-rmc": "5"
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "5",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "637.37",
-          "storage_tmc": "0.42",
+          "level_ft": "623.36",
+          "storage_tmc": "0.28",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "outflow_cusecs": "5"
         },
         {
           "date": "29-12-2026",
           "releases": {
-            "Vamikonda Sagar Reservoir-losses": "5",
-            "Vamikonda Sagar Reservoir-lmc": "5",
-            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
-            "Vamikonda Sagar Reservoir-inflow_split": "0",
-            "Vamikonda Sagar Reservoir-rmc": "5"
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "0",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "637.35",
-          "storage_tmc": "0.42",
+          "level_ft": "623.36",
+          "storage_tmc": "0.28",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "outflow_cusecs": "0"
         },
         {
           "date": "30-12-2026",
           "releases": {
-            "Vamikonda Sagar Reservoir-losses": "5",
-            "Vamikonda Sagar Reservoir-lmc": "5",
-            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
-            "Vamikonda Sagar Reservoir-inflow_split": "0",
-            "Vamikonda Sagar Reservoir-rmc": "5"
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "0",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
           },
-          "level_ft": "637.33",
-          "storage_tmc": "0.42",
+          "level_ft": "623.36",
+          "storage_tmc": "0.30",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "outflow_cusecs": "0"
         }
       ],
       "no_data": []
