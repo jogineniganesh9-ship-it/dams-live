@@ -213,6 +213,14 @@
           "outflow_cusecs": "0"
         },
         {
+          "date": "22-04-2019",
+          "releases": {},
+          "level_ft": "994.26",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
           "date": "23-04-2019",
           "releases": {},
           "level_ft": "994.36",
@@ -277,6 +285,14 @@
           "outflow_cusecs": "0"
         },
         {
+          "date": "01-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
           "date": "02-05-2019",
           "releases": {},
           "level_ft": "994.36",
@@ -320,6 +336,14 @@
           "date": "07-05-2019",
           "releases": {},
           "level_ft": "994.26",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "08-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
           "storage_tmc": "0.23",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
@@ -401,6 +425,62 @@
           "releases": {},
           "level_ft": "994.36",
           "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "19-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "20-05-2019",
+          "releases": {},
+          "level_ft": "994.26",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "21-05-2019",
+          "releases": {},
+          "level_ft": "994.19",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "22-05-2019",
+          "releases": {},
+          "level_ft": "994.36",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "30-05-2019",
+          "releases": {},
+          "level_ft": "990.75",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "31-05-2019",
+          "releases": {},
+          "level_ft": "990.65",
+          "storage_tmc": "0.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "01-06-2019",
+          "releases": {},
+          "level_ft": "999.84",
+          "storage_tmc": "0.32",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
@@ -557,7 +637,19 @@
           "outflow_cusecs": "0"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "23-05-2019",
+        "24-05-2019",
+        "25-05-2019",
+        "26-05-2019",
+        "27-05-2019",
+        "29-05-2019",
+        "02-06-2019",
+        "03-06-2019",
+        "04-06-2019",
+        "05-06-2019",
+        "06-06-2019"
+      ]
     },
     "Gandikota": {
       "search": "Gandikota",
