@@ -661,7 +661,14 @@ def main():
     print(f"Start: {start.date()}, End: {end.date()}, File: {out_path}",
           flush=True)
     print(f"Dams: {', '.join(DAMS_TO_RUN)}", flush=True)
-    print_missing(result, start, end, "Start lo unna data batti")
+
+    # Pazha data lo vere dam dhi kalisi undachu, nammakudadhu.
+    # Ee dam data motham teesesi kotthaga teesukuntam
+    for dam_name in DAMS_TO_RUN:
+        if dam_name in result:
+            print(f"{dam_name} pazha data teesesthunna, "
+                  "kotthaga teesukuntunna", flush=True)
+            del result[dam_name]
 
     opt = Options()
     if os.environ.get("HEADLESS", "1") == "1":
@@ -674,11 +681,6 @@ def main():
     driver = webdriver.Chrome(options=opt)
     try:
         for chunk_start, chunk_end in month_windows(start, end):
-            if not missing_dates(result, chunk_start, chunk_end):
-                print(f"\n##### Chunk {chunk_start.date()} to "
-                      f"{chunk_end.date()}: data mundhe undhi, skip #####",
-                      flush=True)
-                continue
             print(f"\n##### Chunk {chunk_start.date()} to {chunk_end.date()} #####",
                   flush=True)
             scrape_window(driver, chunk_start - timedelta(days=1), chunk_end,
