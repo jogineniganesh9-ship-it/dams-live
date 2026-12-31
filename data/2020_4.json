@@ -1512,11 +1512,17 @@
         },
         {
           "date": "08-10-2020",
-          "releases": {},
-          "level_ft": "608.79",
-          "storage_tmc": "0.48",
-          "inflow_cusecs": "-",
-          "outflow_cusecs": "-"
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "1360.60",
+          "storage_tmc": "2.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "09-10-2020",
@@ -1604,11 +1610,17 @@
         },
         {
           "date": "15-10-2020",
-          "releases": {},
-          "level_ft": "608.37",
-          "storage_tmc": "0.47",
-          "inflow_cusecs": "-",
-          "outflow_cusecs": "-"
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "1362.27",
+          "storage_tmc": "2.87",
+          "inflow_cusecs": "394",
+          "outflow_cusecs": "0"
         },
         {
           "date": "16-10-2020",
@@ -2565,6 +2577,15 @@
           "storage_tmc": "4.64"
         },
         {
+          "date": "26-12-2020",
+          "releases": {
+            "Inflow": ""
+          },
+          "level_ft": "-",
+          "storage_tmc": "-",
+          "out_of_range": true
+        },
+        {
           "date": "27-12-2020",
           "releases": {
             "Inflow": "-"
@@ -2600,7 +2621,6 @@
       "no_data": [
         "14-12-2020",
         "25-12-2020",
-        "26-12-2020",
         "31-12-2020"
       ]
     },
