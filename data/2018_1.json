@@ -2087,7 +2087,8 @@
           "level_ft": "-",
           "storage_tmc": "2.31",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
+          "outflow_cusecs": "0",
+          "out_of_range": true
         },
         {
           "date": "05-01-2018",
@@ -2116,10 +2117,10 @@
         {
           "date": "08-01-2018",
           "releases": {},
-          "level_ft": "595.90",
-          "storage_tmc": "0.29",
+          "level_ft": "1356.40",
+          "storage_tmc": "2.30",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "58"
+          "outflow_cusecs": "0"
         },
         {
           "date": "09-01-2018",
@@ -2188,10 +2189,11 @@
         {
           "date": "17-01-2018",
           "releases": {},
-          "level_ft": "593.47",
-          "storage_tmc": "0.25",
+          "level_ft": "-",
+          "storage_tmc": "2.25",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "58"
+          "outflow_cusecs": "6",
+          "out_of_range": true
         },
         {
           "date": "18-01-2018",
@@ -2199,7 +2201,8 @@
           "level_ft": "-",
           "storage_tmc": "0.00",
           "inflow_cusecs": "-",
-          "outflow_cusecs": "-"
+          "outflow_cusecs": "-",
+          "out_of_range": true
         },
         {
           "date": "19-01-2018",
@@ -2228,10 +2231,10 @@
         {
           "date": "22-01-2018",
           "releases": {},
-          "level_ft": "592.62",
-          "storage_tmc": "0.24",
+          "level_ft": "1355.74",
+          "storage_tmc": "2.24",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "58"
+          "outflow_cusecs": "6"
         },
         {
           "date": "23-01-2018",
@@ -2308,10 +2311,10 @@
         {
           "date": "01-02-2018",
           "releases": {},
-          "level_ft": "590.26",
-          "storage_tmc": "0.21",
+          "level_ft": "1355.45",
+          "storage_tmc": "2.22",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "58"
+          "outflow_cusecs": "6"
         },
         {
           "date": "02-02-2018",
@@ -2364,10 +2367,10 @@
         {
           "date": "08-02-2018",
           "releases": {},
-          "level_ft": "588.52",
-          "storage_tmc": "0.19",
+          "level_ft": "1355.28",
+          "storage_tmc": "2.20",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "58"
+          "outflow_cusecs": "0"
         },
         {
           "date": "09-02-2018",
@@ -2458,6 +2461,15 @@
           "outflow_cusecs": "0"
         },
         {
+          "date": "20-02-2018",
+          "releases": {},
+          "level_ft": "-",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-",
+          "out_of_range": true
+        },
+        {
           "date": "21-02-2018",
           "releases": {},
           "level_ft": "1354.79",
@@ -2468,10 +2480,10 @@
         {
           "date": "22-02-2018",
           "releases": {},
-          "level_ft": "585.33",
-          "storage_tmc": "0.15",
+          "level_ft": "1354.72",
+          "storage_tmc": "2.15",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "58"
+          "outflow_cusecs": "0"
         },
         {
           "date": "23-02-2018",
@@ -2524,10 +2536,10 @@
         {
           "date": "01-03-2018",
           "releases": {},
-          "level_ft": "584.19",
-          "storage_tmc": "0.14",
+          "level_ft": "1354.20",
+          "storage_tmc": "2.11",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "12"
+          "outflow_cusecs": "100"
         },
         {
           "date": "02-03-2018",
@@ -2580,10 +2592,10 @@
         {
           "date": "08-03-2018",
           "releases": {},
-          "level_ft": "582.97",
-          "storage_tmc": "0.13",
+          "level_ft": "1353.54",
+          "storage_tmc": "2.05",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "18"
+          "outflow_cusecs": "100"
         },
         {
           "date": "09-03-2018",
@@ -2634,6 +2646,15 @@
           "outflow_cusecs": "0"
         },
         {
+          "date": "15-03-2018",
+          "releases": {},
+          "level_ft": "-",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-",
+          "out_of_range": true
+        },
+        {
           "date": "16-03-2018",
           "releases": {},
           "level_ft": "1353.05",
@@ -2680,6 +2701,15 @@
           "storage_tmc": "2.01",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
+        },
+        {
+          "date": "22-03-2018",
+          "releases": {},
+          "level_ft": "-",
+          "storage_tmc": "1.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0",
+          "out_of_range": true
         },
         {
           "date": "23-03-2018",
@@ -2754,11 +2784,7 @@
           "outflow_cusecs": "0"
         }
       ],
-      "no_data": [
-        "15-03-2018",
-        "20-02-2018",
-        "22-03-2018"
-      ]
+      "no_data": []
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
