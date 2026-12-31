@@ -842,7 +842,8 @@
         }
       ],
       "no_data": [
-        "13-01-2025"
+        "13-01-2025",
+        "15-06-2025"
       ]
     },
     "Gandikota": {
@@ -1056,6 +1057,23 @@
           "storage_tmc": "0.03",
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
+        },
+        {
+          "date": "15-06-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "250",
+            "Evaporation Losses": "100",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "100",
+            "Gandikota Cbr": "200"
+          },
+          "level_ft": "684.74",
+          "storage_tmc": "15.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "670"
         },
         {
           "date": "05-03-2026",
@@ -1963,6 +1981,21 @@
           "outflow_cusecs": "10"
         },
         {
+          "date": "15-06-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "0",
+            "Losses": "3",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "571.45",
+          "storage_tmc": "0.04",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "3"
+        },
+        {
           "date": "05-03-2026",
           "releases": {
             "Inflow": "0",
@@ -2772,6 +2805,20 @@
           "outflow_cusecs": "20"
         },
         {
+          "date": "15-06-2025",
+          "releases": {
+            "Lmc": "0",
+            "Losses": "14",
+            "Rmc": "0",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1377.95",
+          "storage_tmc": "3.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
           "date": "05-03-2026",
           "releases": {
             "Inflow": "0",
@@ -3409,6 +3456,22 @@
           "storage_tmc": "8.53",
           "inflow_cusecs": "0",
           "outflow_cusecs": "130"
+        },
+        {
+          "date": "15-06-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "320",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "960.51",
+          "storage_tmc": "4.87",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "360"
         },
         {
           "date": "05-03-2026",
@@ -4179,6 +4242,23 @@
           "storage_tmc": "3.90",
           "inflow_cusecs": "0",
           "outflow_cusecs": "361"
+        },
+        {
+          "date": "15-06-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "10",
+            "North Canal": "5",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "639.50",
+          "storage_tmc": "2.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "106"
         },
         {
           "date": "05-03-2026",
@@ -5033,6 +5113,21 @@
           "storage_tmc": "0.00",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
+        },
+        {
+          "date": "15-06-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "20",
+            "Losses": "20",
+            "Right Canal": "12",
+            "Drinking": "4"
+          },
+          "level_ft": "658.66",
+          "storage_tmc": "6.39",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "56"
         },
         {
           "date": "05-03-2026",
@@ -5928,6 +6023,20 @@
           "outflow_cusecs": "10"
         },
         {
+          "date": "15-06-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "10",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "903.08",
+          "storage_tmc": "4.55",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
           "date": "05-03-2026",
           "releases": {
             "Inflow": "0",
@@ -6587,6 +6696,20 @@
           "storage_tmc": "1.23",
           "inflow_cusecs": "0",
           "outflow_cusecs": "20"
+        },
+        {
+          "date": "15-06-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Lmc": "15",
+            "Losses": "5",
+            "Rmc": "5"
+          },
+          "level_ft": "642.23",
+          "storage_tmc": "0.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "25"
         },
         {
           "date": "05-03-2026",
@@ -7264,6 +7387,22 @@
           "storage_tmc": "0.72",
           "inflow_cusecs": "0",
           "outflow_cusecs": "46"
+        },
+        {
+          "date": "15-06-2025",
+          "releases": {
+            "Inflow": "70",
+            "Inflow From Catchment": "0",
+            "Industries": "2",
+            "Lmc": "0",
+            "Losses": "20",
+            "Rmc": "28",
+            "Surplus_weir": "0"
+          },
+          "level_ft": "635.12",
+          "storage_tmc": "0.86",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "50"
         },
         {
           "date": "05-03-2026",
@@ -8932,7 +9071,9 @@
           "outflow_cusecs": "6"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "15-06-2025"
+      ]
     },
     "TGP SR-II": {
       "search": "Subsidiary Reservoir -Ii",
@@ -9913,7 +10054,9 @@
           "outflow_cusecs": "8"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "15-06-2025"
+      ]
     }
   }
 }
