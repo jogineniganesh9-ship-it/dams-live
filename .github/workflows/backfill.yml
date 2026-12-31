@@ -56,16 +56,53 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          if [ ! -f data/${{ matrix.year }}_${{ matrix.part }}.json ]; then
+          FILE=data/${{ matrix.year }}_${{ matrix.part }}.json
+          if [ ! -f "$FILE" ]; then
             echo "Data file ledhu, commit cheyyadaniki emi ledhu"
             exit 0
           fi
-          git add data/${{ matrix.year }}_${{ matrix.part }}.json
-          git diff --cached --quiet && exit 0
-          git commit -m "Backfill ${{ inputs.dam }} ${{ matrix.year }} part ${{ matrix.part }}"
+          cp "$FILE" /tmp/mine.json
           for i in 1 2 3 4 5 6 7 8 9 10; do
-            git pull --rebase origin main && git push && exit 0
-            echo "Push avvaledhu, malli try chesthunna..."
+            git fetch origin main
+            git reset --hard origin/main
+            python3 - "$FILE" << 'PYEOF'
+          import json, os, sys
+          path = sys.argv[1]
+          with open("/tmp/mine.json", encoding="utf-8") as f:
+              mine = json.load(f).get("dams", {})
+          theirs = {}
+          if os.path.exists(path):
+              with open(path, encoding="utf-8") as f:
+                  theirs = json.load(f).get("dams", {})
+          for dam, info in mine.items():
+              if dam not in theirs:
+                  theirs[dam] = info
+                  continue
+              by_date = {d["date"]: d for d in theirs[dam].get("days", [])}
+              for d in info.get("days", []):
+                  by_date[d["date"]] = d
+              theirs[dam]["days"] = sorted(
+                  by_date.values(),
+                  key=lambda d: (d["date"][6:], d["date"][3:5], d["date"][:2]))
+              no_data = set(theirs[dam].get("no_data", [])) | set(info.get("no_data", []))
+              have = {d["date"] for d in theirs[dam]["days"]}
+              theirs[dam]["no_data"] = sorted(no_data - have)
+          os.makedirs(os.path.dirname(path), exist_ok=True)
+          with open(path, "w", encoding="utf-8") as f:
+              json.dump({"dams": theirs}, f, indent=2)
+          print("Data kalipanu:", path)
+          PYEOF
+            git add "$FILE"
+            if git diff --cached --quiet; then
+              echo "Marchulu levu, data mundhe undhi"
+              exit 0
+            fi
+            git commit -m "Backfill ${{ inputs.dam }} ${{ matrix.year }} part ${{ matrix.part }}"
+            if git push; then
+              echo "Push ayyindhi"
+              exit 0
+            fi
+            echo "Push avvaledhu, kottha data tho kalipi malli try chesthunna..."
             sleep 20
           done
           exit 1
