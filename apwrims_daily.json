@@ -1,5 +1,13 @@
 {
   "dams": {
+    "Pincha": {
+      "search": "Pincha",
+      "clicked": true,
+      "days": [],
+      "no_data": [
+        "16-08-2017"
+      ]
+    },
     "Gandikota": {
       "search": "Gandikota",
       "clicked": true,
@@ -18,53 +26,21 @@
     "Buggavanka": {
       "search": "Buggavanka",
       "clicked": true,
-      "days": [
-        {
-          "date": "16-08-2017",
-          "releases": {},
-          "level_ft": "655.35",
-          "storage_tmc": "0.80",
-          "inflow_cusecs": "-",
-          "outflow_cusecs": "-",
-          "out_of_range": true
-        }
-      ],
-      "no_data": []
+      "days": [],
+      "no_data": [
+        "16-08-2017"
+      ]
     },
-    "Chitravathi": {
-      "search": "Chitravati Balancing Reservoir",
+    "Veligallu": {
+      "search": "Veligallu",
       "clicked": true,
-      "days": [
-        {
-          "date": "16-08-2017",
-          "releases": {},
-          "level_ft": "-",
-          "storage_tmc": "0.00",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "0",
-          "out_of_range": true
-        }
-      ],
-      "no_data": []
+      "days": [],
+      "no_data": [
+        "16-08-2017"
+      ]
     },
     "Mylavaram": {
       "search": "Mylavaram",
-      "clicked": true,
-      "days": [
-        {
-          "date": "16-08-2017",
-          "releases": {},
-          "level_ft": "-",
-          "storage_tmc": "0.00",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "0",
-          "out_of_range": true
-        }
-      ],
-      "no_data": []
-    },
-    "Brahmamsagar": {
-      "search": "Brahmamsagar",
       "clicked": true,
       "days": [
         {
@@ -78,8 +54,8 @@
       ],
       "no_data": []
     },
-    "Paidipalem": {
-      "search": "Paidipalem",
+    "Brahmamsagar": {
+      "search": "Brahmamsagar",
       "clicked": true,
       "days": [
         {
@@ -88,11 +64,18 @@
           "level_ft": "612.96",
           "storage_tmc": "0.94",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "42",
-          "out_of_range": true
+          "outflow_cusecs": "42"
         }
       ],
       "no_data": []
+    },
+    "Paidipalem": {
+      "search": "Paidipalem",
+      "clicked": true,
+      "days": [],
+      "no_data": [
+        "16-08-2017"
+      ]
     },
     "TGP SR-I": {
       "search": "Subsidiary Reservoir -I",
@@ -116,10 +99,10 @@
         {
           "date": "16-08-2017",
           "releases": {},
-          "level_ft": "688.62",
-          "storage_tmc": "0.40",
-          "inflow_cusecs": "-",
-          "outflow_cusecs": "-"
+          "level_ft": "692.91",
+          "storage_tmc": "0.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         }
       ],
       "no_data": []
