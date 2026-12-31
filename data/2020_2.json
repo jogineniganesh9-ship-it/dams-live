@@ -1011,9 +1011,17 @@
       "days": [
         {
           "date": "01-04-2020",
-          "releases": {},
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
           "level_ft": "1339.30",
-          "storage_tmc": "1.12"
+          "storage_tmc": "1.12",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "02-04-2020",
