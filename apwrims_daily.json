@@ -833,6 +833,22 @@
           "storage_tmc": "0.08",
           "inflow_cusecs": "0",
           "outflow_cusecs": "4"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Pincha Project-left Canal": "0",
+            "Pincha Project-losses": "3",
+            "Pincha Project-spillway": "0",
+            "Pincha Project-inflow From Catchment": "0",
+            "Pincha Project-inflow_split": "0",
+            "Pincha Project-right Canal": "1",
+            "Pincha Project-drinking": "0"
+          },
+          "level_ft": "982.30",
+          "storage_tmc": "0.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4"
         }
       ],
       "no_data": []
@@ -1704,6 +1720,23 @@
           "storage_tmc": "14.47",
           "inflow_cusecs": "0",
           "outflow_cusecs": "1,430"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Gandikota Reservoir-inflow_split": "0",
+            "Gandikota Reservoir-gnss Main Canal": "0",
+            "Gandikota Reservoir-evaporation Losses": "80",
+            "Gandikota Reservoir-inflow From Catchment": "0",
+            "Gandikota Reservoir-gkli": "330",
+            "Gandikota Reservoir-drinking": "20",
+            "Gandikota Reservoir-mylavaram Reservoir": "0",
+            "Gandikota Reservoir-gandikota Cbr": "1,000"
+          },
+          "level_ft": "683.97",
+          "storage_tmc": "14.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,430"
         }
       ],
       "no_data": []
@@ -2480,6 +2513,21 @@
           "storage_tmc": "0.06",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "3",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "0",
+            "Buggavanka Reservoir-left Canal": "0",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "574.60",
+          "storage_tmc": "0.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "3"
         }
       ],
       "no_data": [
@@ -3075,7 +3123,9 @@
           "outflow_cusecs": "20"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "31-12-2026"
+      ]
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
@@ -3858,7 +3908,9 @@
           "outflow_cusecs": "302"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "31-12-2026"
+      ]
     },
     "Mylavaram": {
       "search": "Mylavaram",
@@ -4689,6 +4741,23 @@
           },
           "level_ft": "633.27",
           "storage_tmc": "1.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.10",
+          "storage_tmc": "1.86",
           "inflow_cusecs": "0",
           "outflow_cusecs": "224"
         }
@@ -5571,7 +5640,9 @@
           "outflow_cusecs": "294"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "31-12-2026"
+      ]
     },
     "Paidipalem": {
       "search": "Paidipalem",
@@ -6424,7 +6495,9 @@
           "outflow_cusecs": "220"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "31-12-2026"
+      ]
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
@@ -7066,6 +7139,20 @@
             "Vamikonda Sagar Reservoir-rmc": "5"
           },
           "level_ft": "637.33",
+          "storage_tmc": "0.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Vamikonda Sagar Reservoir-losses": "5",
+            "Vamikonda Sagar Reservoir-lmc": "5",
+            "Vamikonda Sagar Reservoir-inflow From Catchment": "0",
+            "Vamikonda Sagar Reservoir-inflow_split": "0",
+            "Vamikonda Sagar Reservoir-rmc": "5"
+          },
+          "level_ft": "637.30",
           "storage_tmc": "0.42",
           "inflow_cusecs": "0",
           "outflow_cusecs": "15"
@@ -7765,6 +7852,22 @@
         },
         {
           "date": "30-12-2026",
+          "releases": {
+            "Sarvaraja Sagar-rmc": "0",
+            "Sarvaraja Sagar-inflow_split": "0",
+            "Sarvaraja Sagar-industries": "0",
+            "Sarvaraja Sagar-losses": "0",
+            "Sarvaraja Sagar-inflow From Catchment": "0",
+            "Sarvaraja Sagar-surplus_weir": "0",
+            "Sarvaraja Sagar-lmc": "0"
+          },
+          "level_ft": "623.36",
+          "storage_tmc": "0.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "31-12-2026",
           "releases": {
             "Sarvaraja Sagar-rmc": "0",
             "Sarvaraja Sagar-inflow_split": "0",
@@ -8693,6 +8796,21 @@
             "Subsidiary Reservoir -I-bund -A": "0"
           },
           "level_ft": "680.55",
+          "storage_tmc": "0.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "6"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Subsidiary Reservoir -I-inflow_split": "0",
+            "Subsidiary Reservoir -I-inflow From Catchment": "0",
+            "Subsidiary Reservoir -I-losses": "6",
+            "Subsidiary Reservoir -I-cmp": "0",
+            "Subsidiary Reservoir -I-bund -B": "0",
+            "Subsidiary Reservoir -I-bund -A": "0"
+          },
+          "level_ft": "680.52",
           "storage_tmc": "0.26",
           "inflow_cusecs": "0",
           "outflow_cusecs": "6"
@@ -9642,6 +9760,22 @@
             "Subsidiary Reservoir -Ii-spbvr": "0"
           },
           "level_ft": "680.91",
+          "storage_tmc": "0.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "8"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "0",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "8",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "680.88",
           "storage_tmc": "0.36",
           "inflow_cusecs": "0",
           "outflow_cusecs": "8"
