@@ -2542,6 +2542,15 @@
       "clicked": true,
       "days": [
         {
+          "date": "01-01-2020",
+          "releases": {
+            "Inflow": ""
+          },
+          "level_ft": "-",
+          "storage_tmc": "0.00",
+          "out_of_range": true
+        },
+        {
           "date": "03-01-2020",
           "releases": {},
           "level_ft": "1339.34",
@@ -2584,8 +2593,8 @@
         {
           "date": "08-01-2020",
           "releases": {},
-          "level_ft": "583.79",
-          "storage_tmc": "0.14",
+          "level_ft": "1339.34",
+          "storage_tmc": "1.13",
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         },
@@ -2639,9 +2648,17 @@
         },
         {
           "date": "15-01-2020",
-          "releases": {},
-          "level_ft": "582.48",
-          "storage_tmc": "0.12"
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "1339.34",
+          "storage_tmc": "1.13",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "16-01-2020",
@@ -2760,6 +2777,21 @@
           "storage_tmc": "1.13",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
+        },
+        {
+          "date": "26-01-2020",
+          "releases": {
+            "Inflow": "-",
+            "Lmc": "0",
+            "Rmc": "0",
+            "Drinking": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "-",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-",
+          "out_of_range": true
         },
         {
           "date": "28-01-2020",
@@ -3603,13 +3635,11 @@
         }
       ],
       "no_data": [
-        "01-01-2020",
         "02-01-2020",
         "08-03-2020",
         "14-03-2020",
         "20-01-2020",
         "21-03-2020",
-        "26-01-2020",
         "27-01-2020",
         "29-02-2020"
       ]
