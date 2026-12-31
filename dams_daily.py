@@ -1,4 +1,4 @@
-# dams_daily.py - APWRIMS Daily + Backfill (Trend kinda data, prathi date check)
+# dams_daily.py - APWRIMS Daily + Backfill (dam wise, unna data peduthundhi)
 import time, os, json, re
 from datetime import datetime, timedelta
 from selenium import webdriver
@@ -21,21 +21,7 @@ DAMS = {
     "TGP SR-II": "Subsidiary Reservoir -Ii",
 }
 
-EXPECTED = {
-    "Pincha": "pincha",
-    "Gandikota": "gandikota",
-    "Buggavanka": "buggavanka",
-    "Veligallu": "veligallu",
-    "Chitravathi": "chitravati",
-    "Mylavaram": "mylavaram",
-    "Brahmamsagar": "brahmamsagar",
-    "Paidipalem": "paidipalem",
-    "Vamikonda Sagar": "vamikonda",
-    "Sarvaraya Sagar": "sarvaraja",
-    "TGP SR-I": "subsidiary reservoir -i",
-    "TGP SR-II": "subsidiary reservoir -ii",
-}
-
+# Level range: data aapadaniki kadhu, out_of_range mark cheyyadaniki matrame
 LEVEL_RANGE_FT = {
     "Pincha": (940, 1010),
     "Gandikota": (610, 700),
@@ -76,16 +62,16 @@ def make_url(start, end):
     )
 
 def wait_overlay(driver):
-    for _ in range(30):
+    for _ in range(20):
         try:
             overlays = driver.find_elements(By.CSS_SELECTOR, ".ngx-overlay")
             if not any(o.is_displayed() for o in overlays):
                 return
         except Exception:
             return
-        time.sleep(1)
+        time.sleep(0.5)
 
-def click_text(driver, text, tries=20):
+def click_text(driver, text, tries=15):
     for _ in range(tries):
         for b in driver.find_elements(By.XPATH, f"//*[contains(text(),'{text}')]"):
             try:
@@ -95,7 +81,7 @@ def click_text(driver, text, tries=20):
                     return True
             except Exception:
                 pass
-        time.sleep(2)
+        time.sleep(1)
     print(f"Click dorakaledhu: {text}", flush=True)
     return False
 
@@ -215,56 +201,24 @@ def parse_trend(body):
             rows[label] = vals
     return build_days(dates, rows)
 
-def header_matches(dam_name, search_name, body):
-    expected = EXPECTED[dam_name]
-    for line in body.split("\n"):
-        line = line.strip().lower()
-        if "reservoir" not in line:
-            continue
-        if search_name.lower() in line or expected in line:
-            return True
-    return False
-
-def exact_header_matches(dam_name, search_name, body):
-    expected = EXPECTED[dam_name]
-    lines = [l.strip().lower() for l in body.split("\n") if l.strip()]
-    found = False
-    for line in lines:
-        if len(line) >= 60:
-            continue
-        if line.startswith(expected):
-            found = True
-        for other_name, other_expected in EXPECTED.items():
-            if other_name == dam_name:
-                continue
-            if line.startswith(other_expected):
-                return False
-    return found
-
-def valid_levels(days):
-    levels = []
+def mark_out_of_range(dam_name, days):
+    # Data marchamu, aapamu. Range bayata unte mark matrame pedutham,
+    # app lo red lo kanipisthundhi, akkada edit chesukovachu
+    low, high = LEVEL_RANGE_FT[dam_name]
     for d in days:
         try:
-            levels.append(float(d["level_ft"]))
+            level = float(d["level_ft"])
         except Exception:
+            d["out_of_range"] = True
             continue
-    return levels
-
-def level_in_range(dam_name, days):
-    low, high = LEVEL_RANGE_FT[dam_name]
-    levels = valid_levels(days)
-    return bool(levels) and all(low < level < high for level in levels)
-
-def data_correct(dam_name, days, body="", search_name=""):
-    if not valid_levels(days):
-        return False
-    if exact_header_matches(dam_name, search_name, body):
-        return level_in_range(dam_name, days)
-    if dam_name in ("TGP SR-I", "TGP SR-II"):
-        keys = " ".join(
-            k.lower() for d in days for k in d["releases"].keys())
-        return level_in_range(dam_name, days) and "bund" in keys
-    return level_in_range(dam_name, days)
+        if low < level < high:
+            d.pop("out_of_range", None)
+        else:
+            d["out_of_range"] = True
+            print(f"  OUT OF RANGE {d['date']}: level {d['level_ft']}, "
+                  "data peduthunna, app lo red lo kanipisthundhi",
+                  flush=True)
+    return days
 
 def days_signature(days):
     return tuple(sorted(
@@ -284,11 +238,11 @@ def wait_search_box(driver):
     for _ in range(20):
         if find_search_box(driver):
             return True
-        time.sleep(1)
+        time.sleep(0.5)
     return False
 
 def open_data(driver):
-    click_text(driver, "Submit", tries=3)
+    click_text(driver, "Submit", tries=2)
     wait_overlay(driver)
     click_text(driver, "DATA")
     wait_overlay(driver)
@@ -307,7 +261,7 @@ def go_back(driver):
                         return True
             except Exception:
                 pass
-        time.sleep(1)
+        time.sleep(0.5)
     print("Andhra Pradesh dorakaledhu, DATA click chesthunna", flush=True)
     click_text(driver, "DATA")
     wait_overlay(driver)
@@ -336,7 +290,7 @@ def clear_search_box(driver, box):
         el.dispatchEvent(new Event('change', {bubbles: true}));
         el.dispatchEvent(new KeyboardEvent('keyup', {bubbles: true}));
     """, box)
-    time.sleep(1)
+    time.sleep(0.5)
     wait_overlay(driver)
 
 def type_search(driver, search_name):
@@ -345,7 +299,7 @@ def type_search(driver, search_name):
         if not box:
             raise Exception("Search box ledhu")
         driver.execute_script("arguments[0].click();", box)
-        time.sleep(1)
+        time.sleep(0.5)
         box.send_keys(Keys.CONTROL, "a")
         box.send_keys(Keys.DELETE)
         box.clear()
@@ -359,8 +313,8 @@ def type_search(driver, search_name):
 
         for ch in search_name:
             box.send_keys(ch)
-            time.sleep(0.15)
-        time.sleep(1)
+            time.sleep(0.03)
+        time.sleep(0.5)
         wait_overlay(driver)
 
         value = box.get_attribute("value") or ""
@@ -377,13 +331,12 @@ def find_rows(driver, text):
         "//tr[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', "
         f"'abcdefghijklmnopqrstuvwxyz'), '{text.lower()}')]")
 
-def get_dam(driver, dam_name, search_name, expected_days=0,
-            prev_signature=None):
+def get_dam(driver, dam_name, search_name, target_dates):
     type_search(driver, search_name)
     rows = []
     first_word = search_name.split()[0]
-    for i in range(40):
-        time.sleep(1)
+    for i in range(20):
+        time.sleep(0.5)
         wait_overlay(driver)
         try:
             rows = find_rows(driver, search_name)
@@ -412,164 +365,65 @@ def get_dam(driver, dam_name, search_name, expected_days=0,
     print("Click chesthunna:", target.text.strip()[:80], flush=True)
     driver.execute_script("arguments[0].click();", target)
     wait_overlay(driver)
-    time.sleep(2)
+    time.sleep(1)
+
+    click_text(driver, "Trend", tries=5)
+    wait_overlay(driver)
 
     days = []
-    body = ""
     stable = 0
     last_signature = None
-    for click_try in range(2):
-        click_text(driver, "Trend", tries=5)
-        wait_overlay(driver)
-        print(f"Trend click {click_try+1}/2", flush=True)
-
-        for i in range(60):
-            try:
-                body = driver.find_element(By.TAG_NAME, "body").text
-                days = parse_trend_dom(driver) or parse_trend(body)
-            except Exception as e:
-                print(f"Page maruthundhi, malli chusthunna: {str(e)[:60]}",
-                      flush=True)
-                time.sleep(1)
-                continue
-            if data_correct(dam_name, days, body, search_name):
-                if prev_signature and \
-                        days_signature(days) == prev_signature:
-                    if i % 10 == 0:
-                        print("Vachina data mundhu dam dhe, "
-                              f"{dam_name} dhi kadhu, wait chesthunna...",
-                              flush=True)
-                    stable = 0
-                elif len(days) >= expected_days:
-                    print(f"Correct data vachindhi (click {click_try+1}, {i}s wait)",
-                          flush=True)
-                    print("Releases:", list(days[0]["releases"].keys())[:3],
-                          flush=True)
-                    return days
-                else:
-                    if days_signature(days) == last_signature:
-                        stable += 1
-                    else:
-                        stable = 0
-                        last_signature = days_signature(days)
-                    if stable >= 5:
-                        print(f"Dates takkuva ({len(days)}/{expected_days}), "
-                              "table maratledhu, vachina dates "
-                              "teesukuntunna", flush=True)
-                        return days
-            elif days and valid_levels(days):
-                if i % 10 == 0:
-                    print(f"Vachina data {dam_name} dhi kadhu, "
-                          f"level {days[0].get('level_ft')}, "
-                          f"releases: {list(days[0]['releases'].keys())[:2]}, "
-                          "wait chesthunna...", flush=True)
-                stable = 0
-            if (click_try == 1 and i >= 10 and not valid_levels(days)
-                    and "No Data Available" in body
-                    and header_matches(dam_name, search_name, body)):
-                print(f"{dam_name} ki ee dates lo No Data Available",
-                      flush=True)
-                return []
-            time.sleep(1)
-        print("60 seconds ayina data raledhu, "
-              "Trend malli click chesthunna...", flush=True)
-
-    if days and data_correct(dam_name, days, body, search_name) and \
-            not (prev_signature and days_signature(days) == prev_signature):
-        print(f"2 clicks ayyayi, vachina {len(days)} dates matrame, "
-              "teesukuntunna", flush=True)
-        return days
-    print("DEBUG days:", days[:2], flush=True)
-    lines = [l.strip() for l in body.split("\n") if l.strip()]
-    print("DEBUG dam peru lines:", flush=True)
-    for l in lines:
-        low = l.lower()
-        if any(name in low for name in EXPECTED.values()):
-            print("  |", repr(l), flush=True)
-    for i, line in enumerate(lines):
-        if line.startswith("Reservoir Details"):
-            print("DEBUG mundhu lines:", flush=True)
-            for l in lines[max(0, i-10):i]:
-                print("  |", repr(l), flush=True)
-            print("DEBUG table lines:", flush=True)
-            for l in lines[i:i+60]:
-                print("  |", repr(l), flush=True)
-            break
-    raise Exception(f"{dam_name} correct data raledhu (pazha data ne undhi)")
-
-def same_day(old, new):
-    for key in ("level_ft", "storage_tmc", "inflow_cusecs", "outflow_cusecs"):
-        if str(old.get(key, "")) != str(new.get(key, "")):
-            return False
-    return old.get("releases", {}) == new.get("releases", {})
-
-def spike_dates(new_days):
-    days = sorted(new_days,
-                  key=lambda d: datetime.strptime(d["date"], "%d-%m-%Y"))
-    bad = set()
-    for i in range(1, len(days) - 1):
+    for i in range(25):
         try:
-            prev = float(days[i - 1]["level_ft"])
-            cur = float(days[i]["level_ft"])
-            nxt = float(days[i + 1]["level_ft"])
+            body = driver.find_element(By.TAG_NAME, "body").text
+            days = parse_trend_dom(driver) or parse_trend(body)
         except Exception:
+            time.sleep(0.5)
             continue
-        if abs(prev - nxt) < 1 and abs(cur - prev) > 3 and abs(cur - nxt) > 3:
-            bad.add(days[i]["date"])
-            print(f"  SPIKE {days[i]['date']}: level {cur}, "
-                  f"mundhu {prev}, venaka {nxt}, nammatledhu",
+        # Mana dates lo data vachindha matrame chustham,
+        # level / releases check ledhu
+        mana_days = [d for d in days
+                     if d["date"] in target_dates and d.get("level_ft")]
+        if mana_days:
+            if days_signature(mana_days) == last_signature:
+                stable += 1
+            else:
+                stable = 0
+                last_signature = days_signature(mana_days)
+            if stable >= 2 or len(mana_days) >= len(target_dates):
+                print(f"Data vachindhi ({i}s wait): "
+                      f"{[(d['date'], d.get('level_ft')) for d in mana_days]}",
+                      flush=True)
+                return mark_out_of_range(dam_name, mana_days)
+        if i >= 8 and "No Data Available" in body and not mana_days:
+            print(f"{dam_name} ki ee dates lo No Data Available",
                   flush=True)
-    return bad
+            return []
+        time.sleep(1)
 
-def merge_days(result, dam_name, search_name, new_days,
-               no_data_dates=None, allow_replace=True):
+    mana_days = [d for d in days
+                 if d["date"] in target_dates and d.get("level_ft")]
+    if mana_days:
+        print("Wait ayipoyindhi, vachina data teesukuntunna", flush=True)
+        return mark_out_of_range(dam_name, mana_days)
+    raise Exception(f"{dam_name} data raledhu")
+
+def merge_days(result, dam_name, search_name, new_days):
     old = result.get(dam_name, {}).get("days", [])
     by_date = {d["date"]: d for d in old}
     no_data = set(result.get(dam_name, {}).get("no_data", []))
-    bad = spike_dates(new_days)
 
     for d in new_days:
-        if d["date"] in bad:
-            continue
-        if not d.get("level_ft") or d["level_ft"] == "-":
-            print(f"  LEVEL LEDHU {d['date']}: vadilesthunna", flush=True)
-            continue
         no_data.discard(d["date"])
         pazhadhi = by_date.get(d["date"])
         if pazhadhi is None:
-            if allow_replace:
-                print(f"  KOTTHADHI {d['date']}: level {d.get('level_ft')}",
-                      flush=True)
-                by_date[d["date"]] = d
-            else:
-                print(f"  SUSPECT KOTTHADHI {d['date']}: level "
-                      f"{d.get('level_ft')}, dates anni raledhu kabatti "
-                      "pettatledhu", flush=True)
-        elif same_day(pazhadhi, d):
-            print(f"  MATCH {d['date']}: level {d.get('level_ft')}, "
-                  "unna data ne unchutha", flush=True)
-        elif not allow_replace:
-            print(f"  SUSPECT {d['date']}: pazha level "
+            print(f"  KOTTHADHI {d['date']}: level {d.get('level_ft')}",
+                  flush=True)
+        elif str(pazhadhi.get("level_ft")) != str(d.get("level_ft")):
+            print(f"  MARCHANU {d['date']}: pazha level "
                   f"{pazhadhi.get('level_ft')} -> kottha level "
-                  f"{d.get('level_ft')}, dates anni raledhu kabatti "
-                  "marchatledhu", flush=True)
-        else:
-            print(f"  MATCH KALEDHU {d['date']}: pazha level "
-                  f"{pazhadhi.get('level_ft')} -> kottha level "
-                  f"{d.get('level_ft')}, kotthadhi peduthunna", flush=True)
-            by_date[d["date"]] = d
-
-    for date in (no_data_dates or []):
-        pazhadhi = by_date.get(date)
-        if pazhadhi and pazhadhi.get("level_ft") not in (None, "", "-"):
-            print(f"  NO DATA {date}: pazha correct data undhi, "
-                  "unchutha", flush=True)
-            no_data.discard(date)
-            continue
-        if date in by_date:
-            del by_date[date]
-        print(f"  NO DATA AVAILABLE {date}", flush=True)
-        no_data.add(date)
+                  f"{d.get('level_ft')}", flush=True)
+        by_date[d["date"]] = d
 
     days = sorted(by_date.values(),
                   key=lambda d: datetime.strptime(d["date"], "%d-%m-%Y"))
@@ -643,10 +497,22 @@ def open_url(driver, url):
         except Exception as e:
             print(f"Page open kaledhu (try {attempt+1}/5): {str(e)[:100]}",
                   flush=True)
-            time.sleep(30)
+            time.sleep(15)
     print("5 sarlu try chesina page open kaledhu, ee window vadilesthunna",
           flush=True)
     return False
+
+def open_site(driver, url):
+    if not open_url(driver, url):
+        return False
+    time.sleep(6)
+    try:
+        driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
+    except Exception:
+        pass
+    time.sleep(0.5)
+    open_data(driver)
+    return True
 
 def scrape_window(driver, start, end, result, only_dams=None,
                   target_dates=None):
@@ -662,103 +528,76 @@ def scrape_window(driver, start, end, result, only_dams=None,
         else:
             todo.append(dam_name)
     if not todo:
-        print("Ee window lo check cheyyalsina dams levu, window skip",
-              flush=True)
         return
-
-    url = make_url(start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
-    print(f"\n##### {start.date()} to {end.date()} #####", flush=True)
-    print("URL:", url, flush=True)
-    if not open_url(driver, url):
-        return
-    time.sleep(15)
-    driver.find_element(By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
-    time.sleep(1)
-    open_data(driver)
 
     if target_dates is None:
         target_dates = expected_dates(start + timedelta(days=1), end)
-    expected_days = min(6, len(target_dates))
-    prev_signature = None
+
+    url = make_url(start.strftime("%Y%m%d"), end.strftime("%Y%m%d"))
+    print(f"\n##### {start.date()} to {end.date()} #####", flush=True)
+    if not open_site(driver, url):
+        return
+
     for dam_name in todo:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
         days = None
-        for attempt in range(3):
+        for attempt in range(2):
             try:
-                days = get_dam(driver, dam_name, search_name,
-                               expected_days,
-                               prev_signature=prev_signature)
+                days = get_dam(driver, dam_name, search_name, target_dates)
                 break
             except Exception as e:
-                print(f"ERROR attempt {attempt+1}/3:",
+                print(f"ERROR attempt {attempt+1}/2:",
                       str(e)[:120], flush=True)
                 wait_overlay(driver)
-                if attempt == 2:
+                if attempt == 1:
                     break
                 if "Row dorakaledhu" in str(e):
-                    print(f"{dam_name} rows 0, site malli open chesi "
-                          "ade dam check chesthunna", flush=True)
-                    if not open_url(driver, url):
+                    print(f"{dam_name} rows 0, site malli open chesthunna",
+                          flush=True)
+                    if not open_site(driver, url):
                         break
-                    time.sleep(15)
-                    driver.find_element(
-                        By.TAG_NAME, "body").send_keys(Keys.ESCAPE)
-                    time.sleep(1)
-                    open_data(driver)
                 else:
-                    print(f"{dam_name} malli try chesthunna, "
-                          "venakki velli click chestha", flush=True)
                     go_back(driver)
-        if days is not None:
-            if days:
-                prev_signature = days_signature(days)
-            days = [d for d in days if d["date"] in target_dates]
-            if days:
-                got = {d["date"] for d in days}
-                miss = [date for date in target_dates if date not in got]
-                if miss:
-                    print(f"  Gamanika: {', '.join(miss)} raledhu, "
-                          "taruvatha check chestha", flush=True)
-                dash_dates = [
-                    d["date"] for d in days
-                    if not d.get("level_ft") or d["level_ft"] == "-"
-                ]
-                if dash_dates:
-                    print(f"  Level ledhu (No Data): "
-                          f"{', '.join(dash_dates)}", flush=True)
-                merge_days(result, dam_name, search_name, days,
-                           no_data_dates=dash_dates,
-                           allow_replace=True)
-            else:
-                print("  Data raledhu, No Data ga pettatledhu, "
+        if days:
+            merge_days(result, dam_name, search_name, days)
+            got = {d["date"] for d in days}
+            miss = [date for date in target_dates if date not in got]
+            if miss:
+                print(f"  Gamanika: {', '.join(miss)} raledhu, "
                       "taruvatha check chestha", flush=True)
-            print("Days:", len(days),
-                  [(d["date"], d.get("level_ft")) for d in days], flush=True)
+        else:
+            print("  Data raledhu, taruvatha check chestha", flush=True)
         if not go_back(driver):
-            if not open_url(driver, url):
+            if not open_site(driver, url):
                 return
-            time.sleep(15)
-            open_data(driver)
 
 def fill_missing(driver, result, start, end, out_path):
     missing = print_missing(result, start, end, "Miss dates kosam vethakadam")
     if not missing:
         return
     for dam_name, miss in missing.items():
-        for date_str in reversed(miss):
-            have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
-            no_data = set(result.get(dam_name, {}).get("no_data", []))
-            if date_str in have or date_str in no_data:
-                print(f"{dam_name} {date_str} mundhe vachindhi / No Data, skip",
-                      flush=True)
-                continue
+        # Daggara daggara unna miss dates okke window lo check chestham
+        miss_sorted = sorted(
+            miss, key=lambda d: datetime.strptime(d, "%d-%m-%Y"))
+        groups = []
+        for date_str in miss_sorted:
             day = datetime.strptime(date_str, "%d-%m-%Y")
-            print(f"\n--- {dam_name} {date_str} matrame check ---",
+            if groups and (day - groups[-1][0]).days <= 6:
+                groups[-1][1].append(date_str)
+            else:
+                groups.append([day, [date_str]])
+        for first_day, group in reversed(groups):
+            have = {d["date"] for d in result.get(dam_name, {}).get("days", [])}
+            group = [d for d in group if d not in have]
+            if not group:
+                continue
+            last_day = datetime.strptime(group[-1], "%d-%m-%Y")
+            print(f"\n--- {dam_name} {', '.join(group)} check ---",
                   flush=True)
-            scrape_window(driver, day - timedelta(days=6), day,
+            scrape_window(driver, first_day - timedelta(days=1), last_day,
                           result, only_dams=[dam_name],
-                          target_dates=[date_str])
+                          target_dates=group)
             save_result(out_path, result)
     print_missing(result, start, end, "Okasari vethikina taruvatha")
 
@@ -835,6 +674,11 @@ def main():
     driver = webdriver.Chrome(options=opt)
     try:
         for chunk_start, chunk_end in month_windows(start, end):
+            if not missing_dates(result, chunk_start, chunk_end):
+                print(f"\n##### Chunk {chunk_start.date()} to "
+                      f"{chunk_end.date()}: data mundhe undhi, skip #####",
+                      flush=True)
+                continue
             print(f"\n##### Chunk {chunk_start.date()} to {chunk_end.date()} #####",
                   flush=True)
             scrape_window(driver, chunk_start - timedelta(days=1), chunk_end,
