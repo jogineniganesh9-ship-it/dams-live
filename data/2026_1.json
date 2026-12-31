@@ -2933,8 +2933,8 @@
         }
       ],
       "no_data": [
-        "22-01-2026",
-        "20-02-2026"
+        "20-02-2026",
+        "22-01-2026"
       ]
     },
     "Buggavanka": {
@@ -4060,6 +4060,1097 @@
         "14-03-2026",
         "16-03-2026"
       ]
+    },
+    "Veligallu": {
+      "search": "Veligallu",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "100",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.57",
+          "storage_tmc": "4.21",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "02-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "100",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.57",
+          "storage_tmc": "4.21",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "03-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "100",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.57",
+          "storage_tmc": "4.21",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "04-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "100",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.57",
+          "storage_tmc": "4.21",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "05-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "100",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.57",
+          "storage_tmc": "4.21",
+          "inflow_cusecs": "100",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "06-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "60",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.54",
+          "storage_tmc": "4.21",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "07-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "60",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.50",
+          "storage_tmc": "4.21",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "08-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "60",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.47",
+          "storage_tmc": "4.20",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "09-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "60",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.44",
+          "storage_tmc": "4.20",
+          "inflow_cusecs": "60",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "10-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "40",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.37",
+          "storage_tmc": "4.19",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "11-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "40",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.31",
+          "storage_tmc": "4.19",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "12-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "30",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.21",
+          "storage_tmc": "4.17",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "13-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "30",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.11",
+          "storage_tmc": "4.16",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "14-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "30",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "70",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.05",
+          "storage_tmc": "4.15",
+          "inflow_cusecs": "30",
+          "outflow_cusecs": "92"
+        },
+        {
+          "date": "15-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "0",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.05",
+          "storage_tmc": "4.15",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "22"
+        },
+        {
+          "date": "16-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "0",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.08",
+          "storage_tmc": "4.15",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "22"
+        },
+        {
+          "date": "17-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "0",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.08",
+          "storage_tmc": "4.15",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "22"
+        },
+        {
+          "date": "18-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "0",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.08",
+          "storage_tmc": "4.15",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "22"
+        },
+        {
+          "date": "19-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "0",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.08",
+          "storage_tmc": "4.15",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "22"
+        },
+        {
+          "date": "20-01-2026",
+          "releases": {
+            "Inflow": "110",
+            "Inflow From Catchment": "20",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "0",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.01",
+          "storage_tmc": "4.15",
+          "inflow_cusecs": "130",
+          "outflow_cusecs": "22"
+        },
+        {
+          "date": "21-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1373.95",
+          "storage_tmc": "4.14",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "22-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "-",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-",
+            "Lmc": "2",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1373.91",
+          "storage_tmc": "4.14",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "23-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "-",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-",
+            "Lmc": "2",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1373.88",
+          "storage_tmc": "4.13",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "24-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "-",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-",
+            "Lmc": "2",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1373.85",
+          "storage_tmc": "4.13",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "25-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "-",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-",
+            "Lmc": "2",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1373.81",
+          "storage_tmc": "4.13",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "26-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "-",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-",
+            "Lmc": "2",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1373.78",
+          "storage_tmc": "4.12",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "27-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "-",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-",
+            "Lmc": "2",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1373.75",
+          "storage_tmc": "4.12",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "28-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "2",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "110",
+            "Veligallu Reservoir-drinking": "6",
+            "Veligallu Reservoir-spillway": "0",
+            "Lmc": "-",
+            "Rmc": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "1373.72",
+          "storage_tmc": "4.11",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "132"
+        },
+        {
+          "date": "29-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "2",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "120",
+            "Veligallu Reservoir-drinking": "6",
+            "Veligallu Reservoir-spillway": "0",
+            "Lmc": "-",
+            "Rmc": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "1373.68",
+          "storage_tmc": "4.11",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "30-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "2",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "120",
+            "Veligallu Reservoir-drinking": "6",
+            "Veligallu Reservoir-spillway": "0",
+            "Lmc": "-",
+            "Rmc": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "1373.62",
+          "storage_tmc": "4.10",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "31-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Veligallu Reservoir-lmc": "2",
+            "Losses": "14",
+            "Veligallu Reservoir-rmc": "120",
+            "Veligallu Reservoir-drinking": "6",
+            "Veligallu Reservoir-spillway": "0",
+            "Lmc": "-",
+            "Rmc": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "1373.55",
+          "storage_tmc": "4.09",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "01-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14",
+            "Veligallu Reservoir-lmc": "2",
+            "Veligallu Reservoir-rmc": "120",
+            "Veligallu Reservoir-drinking": "6",
+            "Veligallu Reservoir-spillway": "0"
+          },
+          "level_ft": "1373.49",
+          "storage_tmc": "4.09",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "02-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14",
+            "Veligallu Reservoir-lmc": "2",
+            "Veligallu Reservoir-rmc": "120",
+            "Veligallu Reservoir-drinking": "6",
+            "Veligallu Reservoir-spillway": "0"
+          },
+          "level_ft": "1373.42",
+          "storage_tmc": "4.08",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "03-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14",
+            "Veligallu Reservoir-lmc": "2",
+            "Veligallu Reservoir-rmc": "120",
+            "Veligallu Reservoir-drinking": "6",
+            "Veligallu Reservoir-spillway": "0"
+          },
+          "level_ft": "1373.35",
+          "storage_tmc": "4.07",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "04-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14",
+            "Veligallu Reservoir-lmc": "2",
+            "Veligallu Reservoir-rmc": "120",
+            "Veligallu Reservoir-drinking": "6",
+            "Veligallu Reservoir-spillway": "0"
+          },
+          "level_ft": "1373.29",
+          "storage_tmc": "4.06",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "05-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14",
+            "Veligallu Reservoir-lmc": "-",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-"
+          },
+          "level_ft": "1373.22",
+          "storage_tmc": "4.06",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "06-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14",
+            "Veligallu Reservoir-lmc": "-",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-"
+          },
+          "level_ft": "1373.16",
+          "storage_tmc": "4.05",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "07-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14",
+            "Veligallu Reservoir-lmc": "-",
+            "Veligallu Reservoir-rmc": "-",
+            "Veligallu Reservoir-drinking": "-",
+            "Veligallu Reservoir-spillway": "-"
+          },
+          "level_ft": "1373.09",
+          "storage_tmc": "4.04",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "08-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1373.03",
+          "storage_tmc": "4.03",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "09-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.96",
+          "storage_tmc": "4.02",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "10-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.90",
+          "storage_tmc": "4.02",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "11-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.83",
+          "storage_tmc": "4.01",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "12-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.76",
+          "storage_tmc": "4.00",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "13-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.70",
+          "storage_tmc": "3.99",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "14-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.63",
+          "storage_tmc": "3.99",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "15-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.57",
+          "storage_tmc": "3.98",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "16-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.50",
+          "storage_tmc": "3.97",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "17-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.44",
+          "storage_tmc": "3.96",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "18-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.37",
+          "storage_tmc": "3.95",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "19-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.30",
+          "storage_tmc": "3.95",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "20-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.24",
+          "storage_tmc": "3.94",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "21-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.17",
+          "storage_tmc": "3.93",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "22-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.11",
+          "storage_tmc": "3.92",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "23-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1372.04",
+          "storage_tmc": "3.92",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "24-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.98",
+          "storage_tmc": "3.91",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "25-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.91",
+          "storage_tmc": "3.90",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "26-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.85",
+          "storage_tmc": "3.89",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "27-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.78",
+          "storage_tmc": "3.88",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "28-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.71",
+          "storage_tmc": "3.88",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "01-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.65",
+          "storage_tmc": "3.87",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "02-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.58",
+          "storage_tmc": "3.86",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "03-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.52",
+          "storage_tmc": "3.85",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "05-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.39",
+          "storage_tmc": "3.84",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "06-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.32",
+          "storage_tmc": "3.83",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "07-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.25",
+          "storage_tmc": "3.82",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "08-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.19",
+          "storage_tmc": "3.82",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "09-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "20",
+            "Losses": "14"
+          },
+          "level_ft": "1371.12",
+          "storage_tmc": "3.81",
+          "inflow_cusecs": "20",
+          "outflow_cusecs": "142"
+        },
+        {
+          "date": "17-03-2026",
+          "releases": {},
+          "level_ft": "1371.12",
+          "storage_tmc": "3.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "22-03-2026",
+          "releases": {},
+          "level_ft": "1370.28",
+          "storage_tmc": "3.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "23-03-2026",
+          "releases": {},
+          "level_ft": "1370.21",
+          "storage_tmc": "3.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "24-03-2026",
+          "releases": {},
+          "level_ft": "1370.14",
+          "storage_tmc": "3.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "25-03-2026",
+          "releases": {},
+          "level_ft": "1370.04",
+          "storage_tmc": "3.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "26-03-2026",
+          "releases": {},
+          "level_ft": "1369.94",
+          "storage_tmc": "3.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "27-03-2026",
+          "releases": {},
+          "level_ft": "1369.84",
+          "storage_tmc": "3.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "28-03-2026",
+          "releases": {},
+          "level_ft": "1369.75",
+          "storage_tmc": "3.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "29-03-2026",
+          "releases": {},
+          "level_ft": "1369.65",
+          "storage_tmc": "3.64",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "30-03-2026",
+          "releases": {},
+          "level_ft": "1369.55",
+          "storage_tmc": "3.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "31-03-2026",
+          "releases": {},
+          "level_ft": "1369.42",
+          "storage_tmc": "3.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        }
+      ],
+      "no_data": []
     }
   }
 }
