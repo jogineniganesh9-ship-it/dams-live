@@ -1445,8 +1445,8 @@
         {
           "date": "08-04-2017",
           "releases": {},
-          "level_ft": "577.07",
-          "storage_tmc": "0.08",
+          "level_ft": "1350.98",
+          "storage_tmc": "1.85",
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         },
@@ -1501,10 +1501,10 @@
         {
           "date": "15-04-2017",
           "releases": {},
-          "level_ft": "576.31",
-          "storage_tmc": "0.07",
-          "inflow_cusecs": "-",
-          "outflow_cusecs": "-"
+          "level_ft": "1350.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "130"
         },
         {
           "date": "16-04-2017",
@@ -1557,10 +1557,10 @@
         {
           "date": "22-04-2017",
           "releases": {},
-          "level_ft": "576.08",
-          "storage_tmc": "0.07",
+          "level_ft": "1348.95",
+          "storage_tmc": "1.70",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
+          "outflow_cusecs": "100"
         },
         {
           "date": "23-04-2017",
@@ -1621,18 +1621,19 @@
         {
           "date": "30-04-2017",
           "releases": {},
-          "level_ft": "575.75",
-          "storage_tmc": "0.07",
+          "level_ft": "-",
+          "storage_tmc": "1.61",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
+          "outflow_cusecs": "100",
+          "out_of_range": true
         },
         {
           "date": "01-05-2017",
           "releases": {},
-          "level_ft": "575.75",
-          "storage_tmc": "0.07",
+          "level_ft": "1347.26",
+          "storage_tmc": "1.61",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
+          "outflow_cusecs": "100"
         },
         {
           "date": "02-05-2017",
@@ -1685,8 +1686,8 @@
         {
           "date": "08-05-2017",
           "releases": {},
-          "level_ft": "575.43",
-          "storage_tmc": "0.07",
+          "level_ft": "1346.76",
+          "storage_tmc": "1.57",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
@@ -1750,37 +1751,49 @@
           "date": "16-05-2017",
           "releases": {},
           "level_ft": "1347.01",
-          "storage_tmc": "1.57"
+          "storage_tmc": "1.57",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "17-05-2017",
           "releases": {},
           "level_ft": "1346.95",
-          "storage_tmc": "1.57"
+          "storage_tmc": "1.57",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "18-05-2017",
           "releases": {},
           "level_ft": "1346.95",
-          "storage_tmc": "1.57"
+          "storage_tmc": "1.57",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "19-05-2017",
           "releases": {},
           "level_ft": "1346.98",
-          "storage_tmc": "1.57"
+          "storage_tmc": "1.57",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "20-05-2017",
           "releases": {},
           "level_ft": "1346.88",
-          "storage_tmc": "1.56"
+          "storage_tmc": "1.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "21-05-2017",
           "releases": {},
           "level_ft": "1346.85",
-          "storage_tmc": "1.56"
+          "storage_tmc": "1.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "22-05-2017",
@@ -2026,7 +2039,9 @@
           "date": "22-06-2017",
           "releases": {},
           "level_ft": "1346.39",
-          "storage_tmc": "1.53"
+          "storage_tmc": "1.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "23-06-2017",
