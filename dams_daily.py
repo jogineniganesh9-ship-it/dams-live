@@ -139,7 +139,7 @@ def parse_trend_dom(driver):
         for i, cells in enumerate(rows):
             found = [c for c in cells
                      if re.fullmatch(r"\d{2}-\d{2}-\d{4}", c)]
-            if len(found) > 1:
+            if len(found) >= 1:
                 dates = found
                 header_index = i
                 break
@@ -167,7 +167,7 @@ def parse_trend(body):
         line = line.strip()
         if line.startswith("Reservoir Details") and "-" in line:
             found = re.findall(r"\d{2}-\d{2}-\d{4}", line)
-            if len(found) > 1:
+            if len(found) >= 1:
                 dates = found
         elif "(feet)" in line or "(T.M.C)" in line or "(Cusecs)" in line:
             m = re.match(r"(.+?\((?:feet|T\.M\.C|Cusecs)\))\s+([\d.,\s-]+)$", line)
@@ -260,8 +260,6 @@ def data_correct(dam_name, days, body="", search_name=""):
         return False
     if exact_header_matches(dam_name, search_name, body):
         return level_in_range(dam_name, days)
-    # Header lo dam peru kanapadakapothe (TGP dams), level range tho patu
-    # aa dam ke unna release perlu chudali
     if dam_name in ("TGP SR-I", "TGP SR-II"):
         keys = " ".join(
             k.lower() for d in days for k in d["releases"].keys())
@@ -699,8 +697,6 @@ def scrape_window(driver, start, end, result, only_dams=None,
                 if attempt == 2:
                     break
                 if "Row dorakaledhu" in str(e):
-                    # Page state poyindhi, site malli open cheyyali,
-                    # lekapothe taruvatha dams ki kuda rows 0 vasthayi
                     print(f"{dam_name} rows 0, site malli open chesi "
                           "ade dam check chesthunna", flush=True)
                     if not open_url(driver, url):
@@ -718,17 +714,7 @@ def scrape_window(driver, start, end, result, only_dams=None,
             if days:
                 prev_signature = days_signature(days)
             days = [d for d in days if d["date"] in target_dates]
-            if not days:
-                from_date = DATA_FROM.get(dam_name)
-                no_data_dates = [
-                    d for d in target_dates
-                    if not from_date
-                    or datetime.strptime(d, "%d-%m-%Y") >= from_date
-                ]
-                merge_days(result, dam_name, search_name, [],
-                           no_data_dates=no_data_dates,
-                           allow_replace=True)
-            else:
+            if days:
                 got = {d["date"] for d in days}
                 miss = [date for date in target_dates if date not in got]
                 if miss:
@@ -744,6 +730,9 @@ def scrape_window(driver, start, end, result, only_dams=None,
                 merge_days(result, dam_name, search_name, days,
                            no_data_dates=dash_dates,
                            allow_replace=True)
+            else:
+                print("  Data raledhu, No Data ga pettatledhu, "
+                      "taruvatha check chestha", flush=True)
             print("Days:", len(days),
                   [(d["date"], d.get("level_ft")) for d in days], flush=True)
         if not go_back(driver):
