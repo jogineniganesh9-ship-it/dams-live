@@ -2019,8 +2019,8 @@
         {
           "date": "08-01-2017",
           "releases": {},
-          "level_ft": "581.23",
-          "storage_tmc": "0.11",
+          "level_ft": "1353.67",
+          "storage_tmc": "2.06",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
@@ -2075,8 +2075,8 @@
         {
           "date": "15-01-2017",
           "releases": {},
-          "level_ft": "580.91",
-          "storage_tmc": "0.11",
+          "level_ft": "1353.61",
+          "storage_tmc": "2.06",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
@@ -2131,8 +2131,8 @@
         {
           "date": "22-01-2017",
           "releases": {},
-          "level_ft": "580.74",
-          "storage_tmc": "0.11",
+          "level_ft": "1353.41",
+          "storage_tmc": "2.04",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
@@ -2211,8 +2211,8 @@
         {
           "date": "01-02-2017",
           "releases": {},
-          "level_ft": "580.35",
-          "storage_tmc": "0.10",
+          "level_ft": "1353.18",
+          "storage_tmc": "2.02",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
@@ -2307,8 +2307,8 @@
         {
           "date": "15-02-2017",
           "releases": {},
-          "level_ft": "579.53",
-          "storage_tmc": "0.10",
+          "level_ft": "1352.79",
+          "storage_tmc": "1.99",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
@@ -2355,8 +2355,8 @@
         {
           "date": "22-02-2017",
           "releases": {},
-          "level_ft": "579.27",
-          "storage_tmc": "0.10",
+          "level_ft": "1352.56",
+          "storage_tmc": "1.97",
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         },
@@ -2382,7 +2382,8 @@
           "level_ft": "-",
           "storage_tmc": "1.95",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
+          "outflow_cusecs": "0",
+          "out_of_range": true
         },
         {
           "date": "27-02-2017",
@@ -2547,8 +2548,8 @@
         {
           "date": "22-03-2017",
           "releases": {},
-          "level_ft": "577.95",
-          "storage_tmc": "0.09",
+          "level_ft": "1351.90",
+          "storage_tmc": "1.92",
           "inflow_cusecs": "-",
           "outflow_cusecs": "-"
         },
