@@ -9333,6 +9333,1261 @@
         }
       ],
       "no_data": []
+    },
+    "Paidipalem": {
+      "search": "Paidipalem",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "879.07",
+          "storage_tmc": "2.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "02-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "879.05",
+          "storage_tmc": "2.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "03-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "879.04",
+          "storage_tmc": "2.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "04-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "879.02",
+          "storage_tmc": "2.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "05-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "879.00",
+          "storage_tmc": "2.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "07-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.92",
+          "storage_tmc": "2.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "08-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.89",
+          "storage_tmc": "2.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "09-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.89",
+          "storage_tmc": "2.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "10-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.86",
+          "storage_tmc": "2.86",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "11-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.84",
+          "storage_tmc": "2.85",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "12-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.81",
+          "storage_tmc": "2.84",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "13-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.77",
+          "storage_tmc": "2.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "14-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.74",
+          "storage_tmc": "2.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "16-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "877.82",
+          "storage_tmc": "2.79",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "17-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "200",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "877.85",
+          "storage_tmc": "2.79",
+          "inflow_cusecs": "200",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "18-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "400",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.18",
+          "storage_tmc": "2.81",
+          "inflow_cusecs": "400",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "20-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "300",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.77",
+          "storage_tmc": "2.85",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "21-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "300",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "878.90",
+          "storage_tmc": "2.86",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "22-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "300",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "879.07",
+          "storage_tmc": "2.87",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "23-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "879.66",
+          "storage_tmc": "2.90",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "24-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "880.15",
+          "storage_tmc": "2.94",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "25-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "880.64",
+          "storage_tmc": "2.97",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "26-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "881.00",
+          "storage_tmc": "3.00",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "27-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "881.33",
+          "storage_tmc": "3.02",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "28-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "881.63",
+          "storage_tmc": "3.04",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "29-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "881.99",
+          "storage_tmc": "3.06",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "30-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "882.32",
+          "storage_tmc": "3.08",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "31-07-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "882.37",
+          "storage_tmc": "3.11",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "01-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "882.58",
+          "storage_tmc": "3.12",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "02-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "883.04",
+          "storage_tmc": "3.13",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "03-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "883.20",
+          "storage_tmc": "3.15",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "04-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "883.42",
+          "storage_tmc": "3.16",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "05-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "883.60",
+          "storage_tmc": "3.17",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "06-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "883.79",
+          "storage_tmc": "3.18",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "07-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "883.99",
+          "storage_tmc": "3.20",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "08-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "884.02",
+          "storage_tmc": "3.21",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "09-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "884.35",
+          "storage_tmc": "3.22",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "10-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "884.55",
+          "storage_tmc": "3.23",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "11-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "884.74",
+          "storage_tmc": "3.25",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "12-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.04",
+          "storage_tmc": "3.26",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "13-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "250",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.14",
+          "storage_tmc": "3.27",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "14-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.50",
+          "storage_tmc": "3.30",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "15-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.83",
+          "storage_tmc": "3.33",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "16-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "886.35",
+          "storage_tmc": "3.36",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "17-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "886.78",
+          "storage_tmc": "3.38",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "18-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "887.20",
+          "storage_tmc": "3.41",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "19-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "887.60",
+          "storage_tmc": "3.44",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "20-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "887.99",
+          "storage_tmc": "3.46",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "21-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.39",
+          "storage_tmc": "3.49",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "22-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "15",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.75",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "115"
+        },
+        {
+          "date": "23-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "80",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "25"
+          },
+          "level_ft": "891.14",
+          "storage_tmc": "3.68",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "125"
+        },
+        {
+          "date": "24-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "80",
+            "Paidipalem Balancing Reservoir-inflow_split": "440",
+            "Paidipalem Balancing Reservoir-ls": "25"
+          },
+          "level_ft": "891.54",
+          "storage_tmc": "3.71",
+          "inflow_cusecs": "440",
+          "outflow_cusecs": "125"
+        },
+        {
+          "date": "25-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "80",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "25"
+          },
+          "level_ft": "891.37",
+          "storage_tmc": "3.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "125"
+        },
+        {
+          "date": "26-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "80",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "25"
+          },
+          "level_ft": "891.24",
+          "storage_tmc": "3.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "125"
+        },
+        {
+          "date": "27-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "80",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "25"
+          },
+          "level_ft": "891.08",
+          "storage_tmc": "3.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "125"
+        },
+        {
+          "date": "28-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.98",
+          "storage_tmc": "3.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "29-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.98",
+          "storage_tmc": "3.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "30-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.96",
+          "storage_tmc": "3.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "31-08-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.94",
+          "storage_tmc": "3.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "01-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.93",
+          "storage_tmc": "3.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "02-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.90",
+          "storage_tmc": "3.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "03-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.90",
+          "storage_tmc": "3.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "04-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.68",
+          "storage_tmc": "3.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "05-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.49",
+          "storage_tmc": "3.64",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "06-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "890.26",
+          "storage_tmc": "3.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "07-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.93",
+          "storage_tmc": "3.61",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "08-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.91",
+          "storage_tmc": "3.61",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "09-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.90",
+          "storage_tmc": "3.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "10-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.88",
+          "storage_tmc": "3.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "11-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.86",
+          "storage_tmc": "3.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "12-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.85",
+          "storage_tmc": "3.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "13-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "110",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.80",
+          "storage_tmc": "3.59",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "14-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "110",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.60",
+          "storage_tmc": "3.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "15-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "110",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.40",
+          "storage_tmc": "3.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "16-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "110",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.24",
+          "storage_tmc": "3.55",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "17-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "110",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "889.05",
+          "storage_tmc": "3.54",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "18-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.98",
+          "storage_tmc": "3.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "19-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.96",
+          "storage_tmc": "3.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "20-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.94",
+          "storage_tmc": "3.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "21-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.93",
+          "storage_tmc": "3.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "22-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.91",
+          "storage_tmc": "3.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "23-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.89",
+          "storage_tmc": "3.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "24-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.88",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "25-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.86",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "26-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.85",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "27-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.83",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "28-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.81",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "29-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.80",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "30-09-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.78",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        }
+      ],
+      "no_data": [
+        "06-07-2026"
+      ]
     }
   }
 }
