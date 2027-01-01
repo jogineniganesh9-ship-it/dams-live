@@ -9062,6 +9062,1089 @@
         "13-03-2026",
         "14-03-2026"
       ]
+    },
+    "Paidipalem": {
+      "search": "Paidipalem",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "50",
+            "Head Sluice": "200"
+          },
+          "level_ft": "906.99",
+          "storage_tmc": "4.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "02-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "906.97",
+          "storage_tmc": "4.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "03-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "906.96",
+          "storage_tmc": "4.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "04-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "906.94",
+          "storage_tmc": "4.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "05-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "50",
+            "Head Sluice": "200"
+          },
+          "level_ft": "906.56",
+          "storage_tmc": "4.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "06-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "50",
+            "Head Sluice": "200"
+          },
+          "level_ft": "906.40",
+          "storage_tmc": "4.79",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "07-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "50",
+            "Head Sluice": "200"
+          },
+          "level_ft": "906.09",
+          "storage_tmc": "4.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "08-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "50",
+            "Head Sluice": "200"
+          },
+          "level_ft": "905.79",
+          "storage_tmc": "4.74",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "09-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "50",
+            "Head Sluice": "200"
+          },
+          "level_ft": "905.51",
+          "storage_tmc": "4.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "10-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "50",
+            "Head Sluice": "200"
+          },
+          "level_ft": "905.17",
+          "storage_tmc": "4.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "11-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "50",
+            "Head Sluice": "200"
+          },
+          "level_ft": "904.87",
+          "storage_tmc": "4.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "265"
+        },
+        {
+          "date": "12-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.86",
+          "storage_tmc": "4.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "13-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.81",
+          "storage_tmc": "4.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "14-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.79",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "15-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.77",
+          "storage_tmc": "4.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "16-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.76",
+          "storage_tmc": "4.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "17-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.74",
+          "storage_tmc": "4.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "18-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.72",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "19-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.71",
+          "storage_tmc": "4.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "20-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.69",
+          "storage_tmc": "4.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "21-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.68",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "22-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.66",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "23-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.64",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "24-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.64",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "25-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.61",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "26-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.59",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "27-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "904.58",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "28-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-ls": "15",
+            "Ls": "-",
+            "Mcs": "-",
+            "Head Sluice": "-"
+          },
+          "level_ft": "904.56",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "29-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-ls": "15",
+            "Ls": "-",
+            "Mcs": "-",
+            "Head Sluice": "-"
+          },
+          "level_ft": "904.54",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "30-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-ls": "15",
+            "Ls": "-",
+            "Mcs": "-",
+            "Head Sluice": "-"
+          },
+          "level_ft": "904.53",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "31-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-ls": "15",
+            "Ls": "-",
+            "Mcs": "-",
+            "Head Sluice": "-"
+          },
+          "level_ft": "904.51",
+          "storage_tmc": "4.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "01-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "904.49",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "02-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "904.48",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "03-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "904.46",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "04-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "904.45",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "05-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "904.43",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "06-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "904.43",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "07-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "904.41",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "08-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-inflow_split": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "904.40",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "09-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-inflow_split": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "904.38",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "10-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-inflow_split": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "904.36",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "11-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-inflow_split": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "904.35",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "12-02-2026",
+          "releases": {
+            "Inflow": "-",
+            "Inflow From Catchment": "-",
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "923.00",
+          "storage_tmc": "4.66",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "13-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-inflow_split": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "904.31",
+          "storage_tmc": "4.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "14-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-mcs": "-",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "-",
+            "Paidipalem Balancing Reservoir-head Sluice": "-",
+            "Paidipalem Balancing Reservoir-inflow_split": "-",
+            "Paidipalem Balancing Reservoir-ls": "-"
+          },
+          "level_ft": "902.87",
+          "storage_tmc": "4.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "15-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "904.03",
+          "storage_tmc": "4.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "16-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "903.87",
+          "storage_tmc": "4.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "17-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "903.71",
+          "storage_tmc": "4.61",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "18-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "903.54",
+          "storage_tmc": "4.59",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "19-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "903.38",
+          "storage_tmc": "4.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "20-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "903.22",
+          "storage_tmc": "4.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "21-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "903.05",
+          "storage_tmc": "4.54",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "22-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "902.89",
+          "storage_tmc": "4.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "23-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "902.72",
+          "storage_tmc": "4.51",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "24-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "902.56",
+          "storage_tmc": "4.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "25-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "902.23",
+          "storage_tmc": "4.48",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "165"
+        },
+        {
+          "date": "26-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "901.84",
+          "storage_tmc": "4.45",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "27-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "901.48",
+          "storage_tmc": "4.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "28-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "901.08",
+          "storage_tmc": "4.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "01-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "900.69",
+          "storage_tmc": "4.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "02-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "900.32",
+          "storage_tmc": "4.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "03-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "899.93",
+          "storage_tmc": "4.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "04-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "899.93",
+          "storage_tmc": "4.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "05-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "899.90",
+          "storage_tmc": "4.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "06-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "899.51",
+          "storage_tmc": "4.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "07-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "898.95",
+          "storage_tmc": "4.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "08-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "898.46",
+          "storage_tmc": "4.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "315"
+        },
+        {
+          "date": "17-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "896.13",
+          "storage_tmc": "4.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
+          "date": "21-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "896.13",
+          "storage_tmc": "4.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "22-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.87",
+          "storage_tmc": "4.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "23-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.40",
+          "storage_tmc": "4.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "24-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.40",
+          "storage_tmc": "4.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "25-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.35",
+          "storage_tmc": "4.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "26-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.30",
+          "storage_tmc": "4.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "28-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.30",
+          "storage_tmc": "4.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "29-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.30",
+          "storage_tmc": "4.00",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "30-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.30",
+          "storage_tmc": "4.00",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "31-03-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "120",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "15"
+          },
+          "level_ft": "895.50",
+          "storage_tmc": "3.98",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "135"
+        }
+      ],
+      "no_data": [
+        "16-03-2026",
+        "18-03-2026",
+        "19-03-2026",
+        "20-03-2026",
+        "27-03-2026"
+      ]
     }
   }
 }
