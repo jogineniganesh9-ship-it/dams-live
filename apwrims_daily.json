@@ -3,98 +3,272 @@
     "Pincha": {
       "search": "Pincha",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "1,047",
+            "Left Canal": "1",
+            "Losses": "12",
+            "Right Canal": "30",
+            "Drinking": "0",
+            "Spillway": "961"
+          },
+          "level_ft": "1000.00",
+          "storage_tmc": "0.33",
+          "inflow_cusecs": "1,047",
+          "outflow_cusecs": "1,004"
+        }
+      ],
+      "no_data": []
     },
     "Gandikota": {
       "search": "Gandikota",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Gkli": "0",
+            "Gnss Main Canal": "0",
+            "Evaporation Losses": "60",
+            "Drinking": "20",
+            "Mylavaram Reservoir": "0",
+            "Gandikota Cbr": "0"
+          },
+          "level_ft": "695.19",
+          "storage_tmc": "26.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        }
+      ],
+      "no_data": []
     },
     "Buggavanka": {
       "search": "Buggavanka",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "35",
+            "Inflow From Catchment": "35",
+            "Left Canal": "10",
+            "Losses": "10",
+            "Right Canal": "15",
+            "Spillway": "0"
+          },
+          "level_ft": "607.30",
+          "storage_tmc": "0.45",
+          "inflow_cusecs": "70",
+          "outflow_cusecs": "35"
+        }
+      ],
+      "no_data": []
     },
     "Veligallu": {
       "search": "Veligallu",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "132",
+            "Lmc": "2",
+            "Losses": "14",
+            "Rmc": "110",
+            "Drinking": "6",
+            "Spillway": "0"
+          },
+          "level_ft": "1374.18",
+          "storage_tmc": "4.17",
+          "inflow_cusecs": "132",
+          "outflow_cusecs": "132"
+        }
+      ],
+      "no_data": []
     },
     "Chitravathi": {
       "search": "Chitravati Balancing Reservoir",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "20",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.68",
+          "storage_tmc": "9.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "60"
+        }
+      ],
+      "no_data": []
     },
     "Mylavaram": {
       "search": "Mylavaram",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "120",
+            "North Canal": "100",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "655.81",
+          "storage_tmc": "5.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "339"
+        }
+      ],
+      "no_data": []
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Left Canal": "310",
+            "Losses": "20",
+            "Right Canal": "138",
+            "Drinking": "4"
+          },
+          "level_ft": "701.77",
+          "storage_tmc": "16.74",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "472"
+        }
+      ],
+      "no_data": []
     },
     "Paidipalem": {
       "search": "Paidipalem",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Ls": "15",
+            "Mcs": "0",
+            "Head Sluice": "0"
+          },
+          "level_ft": "910.17",
+          "storage_tmc": "5.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        }
+      ],
+      "no_data": []
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Lmc": "15",
+            "Rmc": "10"
+          },
+          "level_ft": "652.45",
+          "storage_tmc": "1.35",
+          "inflow_cusecs": "25",
+          "outflow_cusecs": "25"
+        }
+      ],
+      "no_data": []
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Industries": "0",
+            "Lmc": "0",
+            "Losses": "3",
+            "Rmc": "5",
+            "Surplus_weir": "0"
+          },
+          "level_ft": "636.91",
+          "storage_tmc": "0.98",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "8"
+        }
+      ],
+      "no_data": []
     },
     "TGP SR-I": {
       "search": "Subsidiary Reservoir -I",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "719",
+            "Inflow From Catchment": "0",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "728.35",
+          "storage_tmc": "1.95",
+          "inflow_cusecs": "719",
+          "outflow_cusecs": "110"
+        }
+      ],
+      "no_data": []
     },
     "TGP SR-II": {
       "search": "Subsidiary Reservoir -Ii",
       "clicked": true,
-      "days": [],
-      "no_data": [
-        "01-01-2027"
-      ]
+      "days": [
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        }
+      ],
+      "no_data": []
     }
   }
 }
