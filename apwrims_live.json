@@ -1,15 +1,5 @@
 {
-  "station": "Pincha Project-sw",
-  "level_m": "299.420",
-  "level_ft": "982.349",
-  "datetime": "28-12-2026 09:00 PM",
   "dams": {
-    "Pincha": {
-      "station": "Pincha Project-sw",
-      "level_m": "299.420",
-      "level_ft": "982.349",
-      "datetime": "28-12-2026 09:00 PM"
-    },
     "Chitravathi": {
       "station": "Chitravathi Balancing Reservoir-sw",
       "level_m": "289.250",
@@ -18,15 +8,15 @@
     },
     "Mylavaram": {
       "station": "Mylavaram Reservoir-sw",
-      "level_m": "193.120",
-      "level_ft": "633.596",
-      "datetime": "31-12-2026 11:00 PM"
+      "level_m": "193.130",
+      "level_ft": "633.629",
+      "datetime": "01-01-2027 06:00 AM"
     },
     "Paidipalem": {
       "station": "Paidipalem Balancing Reservoir-sw",
-      "level_m": "267.430",
-      "level_ft": "877.395",
-      "datetime": "01-01-2027 01:00 AM"
+      "level_m": "267.480",
+      "level_ft": "877.559",
+      "datetime": "01-01-2027 06:00 AM"
     },
     "Vamikonda Sagar": {
       "station": "Vamikond Sagar Reservoir-sw",
@@ -36,21 +26,21 @@
     },
     "Sarvaraya Sagar": {
       "station": "Sarvaraja Sagar-sw",
-      "level_m": "193.340",
-      "level_ft": "634.318",
-      "datetime": "01-01-2027 01:00 AM"
+      "level_m": "193.360",
+      "level_ft": "634.383",
+      "datetime": "01-01-2027 06:00 AM"
     },
     "TGP SR-I": {
       "station": "NTR TGP Subsidary Reservoir No.1-sw",
-      "level_m": "210.180",
-      "level_ft": "689.567",
-      "datetime": "01-01-2027 12:00 AM"
+      "level_m": "208.380",
+      "level_ft": "683.661",
+      "datetime": "01-01-2027 06:00 AM"
     },
     "TGP SR-II": {
       "station": "Subsidiary Reservoir - II-sw",
       "level_m": "217.260",
       "level_ft": "712.795",
-      "datetime": "01-01-2027 01:00 AM"
+      "datetime": "01-01-2027 06:00 AM"
     }
   }
 }
