@@ -52,6 +52,9 @@ STRICT = ONLY_DAM not in DAMS
 # Kottha dam data deenitho same unte adhi pazha dam dhi
 LAST_SIGNATURE = None
 
+# RAW TABLE okkasari matrame print cheyyali
+RAW_PRINTED = False
+
 def make_url(start, end):
     return (
         "https://apwrims.ap.gov.in/gis/reservoir"
@@ -113,6 +116,7 @@ def build_days(dates, rows):
     return days
 
 def parse_trend_dom(driver):
+    global RAW_PRINTED
     try:
         tables = driver.find_elements(By.TAG_NAME, "table")
     except Exception:
@@ -121,12 +125,25 @@ def parse_trend_dom(driver):
         try:
             rows = []
             for tr in table.find_elements(By.TAG_NAME, "tr"):
-                cells = [c.text.strip() for c in
-                         tr.find_elements(By.XPATH, "./th|./td")]
+                cells = []
+                for c in tr.find_elements(By.XPATH, "./th|./td"):
+                    text = c.text.strip()
+                    text = re.sub(r"(\d{2}-\d{2}-)\s+(\d{4})",
+                                  r"\1\2", text)
+                    text = re.sub(r"\s+", " ", text)
+                    cells.append(text)
                 if cells:
                     rows.append(cells)
         except Exception:
             continue
+
+        # Debug: Trend table raw ga ela undho okkasari chupinchu
+        if not RAW_PRINTED and any(
+                "Reservoir Details" in cell
+                for row in rows for cell in row):
+            print("RAW TABLE:", rows[:4], flush=True)
+            RAW_PRINTED = True
+
         dates = []
         header_index = -1
         for i, cells in enumerate(rows):
@@ -150,9 +167,11 @@ def parse_trend_dom(driver):
     return []
 
 def parse_trend(body):
+    body = re.sub(r"(\d{2})-\s*\n\s*(\d{2})-\s*\n\s*(\d{4})",
+                  r"\1-\2-\3", body)
     body = re.sub(r"(\d{2}-\d{2}-)\s*\n\s*(\d{4})", r"\1\2", body)
     body = re.sub(r"(\d{2}-)\s*\n\s*(\d{2}-\d{4})", r"\1\2", body)
-    body = re.sub(r"\n\s*(\((?:feet|T\.M\.C|Cusecs)\))", r" \1", body)
+    body = re.sub(r"(\d{2}-\d{2}-)\s+(\d{4})", r"\1\2", body)
     body = body.replace("Reservoir\nDetails", "Reservoir Details")
 
     dates, rows = [], {}
@@ -216,8 +235,6 @@ def level_in_range(dam_name, day):
         return False
 
 def mark_out_of_range(dam_name, days):
-    # Okka dam mode lo matrame: data aapamu, mark pedutham,
-    # app lo red lo kanipisthundhi, akkada edit chesukovachu
     for d in days:
         if level_in_range(dam_name, d):
             d.pop("out_of_range", None)
@@ -340,7 +357,6 @@ def find_rows(driver, text):
         f"'abcdefghijklmnopqrstuvwxyz'), '{text.lower()}')]")
 
 def get_dam(driver, dam_name, search_name, target_dates):
-    # Returns: (data unna days, data leni dates)
     type_search(driver, search_name)
     rows = []
     first_word = search_name.split()[0]
@@ -407,7 +423,6 @@ def get_dam(driver, dam_name, search_name, target_dates):
 
             if STRICT and mana_days and LAST_SIGNATURE and \
                     days_signature(mana_days) == LAST_SIGNATURE:
-                # Pazha dam data inka alage undhi, table maraledhu
                 if i % 10 == 0:
                     print("  Pazha dam data la undhi, wait chesthunna",
                           flush=True)
@@ -418,7 +433,6 @@ def get_dam(driver, dam_name, search_name, target_dates):
 
             if STRICT and mana_days and not all(
                     level_in_range(dam_name, d) for d in mana_days):
-                # Vere dam dhi ayi undachu, teesukomu
                 if i % 10 == 0:
                     print(f"  Level range bayata undhi: "
                           f"{[(d['date'], d.get('level_ft')) for d in mana_days]}, "
@@ -446,9 +460,6 @@ def get_dam(driver, dam_name, search_name, target_dates):
                     (mark_out_of_range(dam_name, mana_days), dash_dates)
             if stable >= (dash_stable_need if dash_dates
                           else stable_need):
-                # '-' stable ga undhi ante aa date ki data ledhu.
-                # Ventane teesukomu, endhukante modata '-' vachi
-                # taruvatha data vache chance undhi
                 if mana_days:
                     print(f"Dates takkuva vachayi ({i}s wait), "
                           f"stable ga undhi, teesukuntunna: "
@@ -467,7 +478,6 @@ def get_dam(driver, dam_name, search_name, target_dates):
                       flush=True)
                 return [], list(target_dates)
             if days:
-                # Table vachindhi kani mana date ledhu
                 signature = days_signature(days)
                 if signature == last_signature:
                     stable += 1
@@ -767,8 +777,6 @@ def main():
     print(f"Mode: {'STRICT anni check lu' if STRICT else 'FAST okka dam'}",
           flush=True)
 
-    # Pazha data lo vere dam dhi kalisi undachu, nammakudadhu.
-    # Ee dams data motham teesesi kotthaga teesukuntam
     for dam_name in DAMS_TO_RUN:
         if dam_name in result:
             print(f"{dam_name} pazha data teesesthunna, "
