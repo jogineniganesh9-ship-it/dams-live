@@ -52,9 +52,6 @@ STRICT = ONLY_DAM not in DAMS
 # Kottha dam data deenitho same unte adhi pazha dam dhi
 LAST_SIGNATURE = None
 
-# RAW TABLE okkasari matrame print cheyyali
-RAW_PRINTED = False
-
 def make_url(start, end):
     return (
         "https://apwrims.ap.gov.in/gis/reservoir"
@@ -116,7 +113,6 @@ def build_days(dates, rows):
     return days
 
 def parse_trend_dom(driver):
-    global RAW_PRINTED
     try:
         tables = driver.find_elements(By.TAG_NAME, "table")
     except Exception:
@@ -136,14 +132,6 @@ def parse_trend_dom(driver):
                     rows.append(cells)
         except Exception:
             continue
-
-        # Debug: Trend table raw ga ela undho okkasari chupinchu
-        if not RAW_PRINTED and any(
-                "Reservoir Details" in cell
-                for row in rows for cell in row):
-            print("RAW TABLE:", rows[:4], flush=True)
-            RAW_PRINTED = True
-
         dates = []
         header_index = -1
         for i, cells in enumerate(rows):
@@ -406,6 +394,11 @@ def get_dam(driver, dam_name, search_name, target_dates):
     for i in range(wait_seconds):
         try:
             body = driver.find_element(By.TAG_NAME, "body").text
+            # Debug: body text raw ga ela undho chupinchu
+            if i == 3 and dam_name == "Pincha":
+                idx = body.find("Reservoir Details")
+                print("RAW BODY:", repr(body[max(0, idx-200):idx+1500]),
+                      flush=True)
             days = parse_trend_dom(driver) or parse_trend(body)
         except Exception:
             time.sleep(0.5)
