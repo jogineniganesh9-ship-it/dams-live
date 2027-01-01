@@ -48,6 +48,10 @@ DAMS_TO_RUN = [ONLY_DAM] if ONLY_DAM in DAMS else list(DAMS.keys())
 # Anni dams search chesthe anni check lu, okka dam ayithe fast
 STRICT = ONLY_DAM not in DAMS
 
+# Chivari ga teesukunna data, motham run ki gurthu untundhi.
+# Kottha dam data deenitho same unte adhi pazha dam dhi
+LAST_SIGNATURE = None
+
 def make_url(start, end):
     return (
         "https://apwrims.ap.gov.in/gis/reservoir"
@@ -335,8 +339,8 @@ def find_rows(driver, text):
         "//tr[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', "
         f"'abcdefghijklmnopqrstuvwxyz'), '{text.lower()}')]")
 
-def get_dam(driver, dam_name, search_name, target_dates,
-            prev_signature=None):
+def get_dam(driver, dam_name, search_name, target_dates):
+    # Returns: (data unna days, data leni dates)
     type_search(driver, search_name)
     rows = []
     first_word = search_name.split()[0]
@@ -377,7 +381,10 @@ def get_dam(driver, dam_name, search_name, target_dates,
 
     wait_seconds = 45 if STRICT else 25
     stable_need = 5 if STRICT else 2
+    dash_stable_need = 8
     days = []
+    mana_days = []
+    dash_dates = []
     stable = 0
     last_signature = None
     for i in range(wait_seconds):
@@ -389,23 +396,28 @@ def get_dam(driver, dam_name, search_name, target_dates,
             continue
 
         mana_days = [d for d in days
-                     if d["date"] in target_dates and d.get("level_ft")]
+                     if d["date"] in target_dates
+                     and d.get("level_ft") not in (None, "", "-")]
+        dash_dates = [d["date"] for d in days
+                      if d["date"] in target_dates
+                      and d.get("level_ft") == "-"]
 
-        if mana_days:
-            signature = days_signature(mana_days)
+        if mana_days or dash_dates:
+            signature = (days_signature(mana_days), tuple(dash_dates))
 
-            if STRICT and prev_signature and signature == prev_signature:
-                # Mundhu dam data inka alage undhi, table maraledhu
+            if STRICT and mana_days and LAST_SIGNATURE and \
+                    days_signature(mana_days) == LAST_SIGNATURE:
+                # Pazha dam data inka alage undhi, table maraledhu
                 if i % 10 == 0:
-                    print("  Mundhu dam data la undhi, wait chesthunna",
+                    print("  Pazha dam data la undhi, wait chesthunna",
                           flush=True)
                 stable = 0
                 last_signature = signature
                 time.sleep(1)
                 continue
 
-            if STRICT and not all(level_in_range(dam_name, d)
-                                  for d in mana_days):
+            if STRICT and mana_days and not all(
+                    level_in_range(dam_name, d) for d in mana_days):
                 # Vere dam dhi ayi undachu, teesukomu
                 if i % 10 == 0:
                     print(f"  Level range bayata undhi: "
@@ -422,26 +434,38 @@ def get_dam(driver, dam_name, search_name, target_dates,
                 stable = 0
                 last_signature = signature
 
-            anni_vachayi = len(mana_days) >= len(target_dates)
-            if anni_vachayi and stable >= (3 if STRICT else 0):
+            anni_vachayi = len(mana_days) + len(dash_dates) \
+                >= len(target_dates)
+            anni_need = dash_stable_need if dash_dates else \
+                (3 if STRICT else 0)
+            if anni_vachayi and mana_days and stable >= anni_need:
                 print(f"Data vachindhi ({i}s wait): "
                       f"{[(d['date'], d.get('level_ft')) for d in mana_days]}",
                       flush=True)
-                return mana_days if STRICT else \
-                    mark_out_of_range(dam_name, mana_days)
-            if not anni_vachayi and stable >= stable_need:
-                print(f"Dates takkuva vachayi ({i}s wait), "
-                      f"stable ga undhi, teesukuntunna: "
-                      f"{[(d['date'], d.get('level_ft')) for d in mana_days]}",
+                return (mana_days, dash_dates) if STRICT else \
+                    (mark_out_of_range(dam_name, mana_days), dash_dates)
+            if stable >= (dash_stable_need if dash_dates
+                          else stable_need):
+                # '-' stable ga undhi ante aa date ki data ledhu.
+                # Ventane teesukomu, endhukante modata '-' vachi
+                # taruvatha data vache chance undhi
+                if mana_days:
+                    print(f"Dates takkuva vachayi ({i}s wait), "
+                          f"stable ga undhi, teesukuntunna: "
+                          f"{[(d['date'], d.get('level_ft')) for d in mana_days]}",
+                          flush=True)
+                    return (mana_days, dash_dates) if STRICT else \
+                        (mark_out_of_range(dam_name, mana_days), dash_dates)
+                print(f"{dam_name} {', '.join(dash_dates)} ki data '-' "
+                      "stable ga undhi, data ledhu ani teesukuntunna",
                       flush=True)
-                return mana_days if STRICT else \
-                    mark_out_of_range(dam_name, mana_days)
+                return [], dash_dates
 
-        if not mana_days and i >= (10 if STRICT else 5):
+        if not mana_days and not dash_dates and i >= (10 if STRICT else 5):
             if "No Data Available" in body:
                 print(f"{dam_name} ki ee dates lo No Data Available",
                       flush=True)
-                return []
+                return [], list(target_dates)
             if days:
                 # Table vachindhi kani mana date ledhu
                 signature = days_signature(days)
@@ -455,14 +479,14 @@ def get_dam(driver, dam_name, search_name, target_dates,
                           f"{[d['date'] for d in days]}, "
                           "mana date ledhu, data ledhu ani teesukuntunna",
                           flush=True)
-                    return []
+                    return [], list(target_dates)
         time.sleep(1)
 
-    mana_days = [d for d in days
-                 if d["date"] in target_dates and d.get("level_ft")]
+    if dash_dates and not mana_days:
+        return [], dash_dates
     if mana_days and not STRICT:
         print("Wait ayipoyindhi, vachina data teesukuntunna", flush=True)
-        return mark_out_of_range(dam_name, mana_days)
+        return mark_out_of_range(dam_name, mana_days), dash_dates
     if mana_days and STRICT:
         raise Exception(f"{dam_name} data check lu pass kaledhu: "
                         f"{[(d['date'], d.get('level_ft')) for d in mana_days]}")
@@ -494,6 +518,19 @@ def merge_days(result, dam_name, search_name, new_days):
         "no_data": sorted(no_data,
                           key=lambda d: datetime.strptime(d, "%d-%m-%Y")),
     }
+
+def add_no_data(result, dam_name, search_name, dates):
+    if not dates:
+        return
+    dam_data = result.setdefault(dam_name, {
+        "search": search_name, "clicked": True,
+        "days": [], "no_data": []})
+    have = {d["date"] for d in dam_data.get("days", [])}
+    for date in dates:
+        if date not in have and date not in dam_data["no_data"]:
+            dam_data["no_data"].append(date)
+    print(f"  {', '.join(dates)} ki data ledhu, no_data lo pettanu",
+          flush=True)
 
 def load_result(path):
     if os.path.exists(path):
@@ -576,6 +613,7 @@ def open_site(driver, url):
 
 def scrape_window(driver, start, end, result, only_dams=None,
                   target_dates=None):
+    global LAST_SIGNATURE
     dams = only_dams if only_dams else DAMS_TO_RUN
 
     todo = []
@@ -599,15 +637,15 @@ def scrape_window(driver, start, end, result, only_dams=None,
         return
 
     attempts = 3 if STRICT else 2
-    prev_signature = None
     for dam_name in todo:
         search_name = DAMS[dam_name]
         print(f"\n=== {dam_name} ===", flush=True)
         days = None
+        dash_dates = []
         for attempt in range(attempts):
             try:
-                days = get_dam(driver, dam_name, search_name,
-                               target_dates, prev_signature)
+                days, dash_dates = get_dam(driver, dam_name, search_name,
+                                           target_dates)
                 break
             except Exception as e:
                 print(f"ERROR attempt {attempt+1}/{attempts}:",
@@ -623,23 +661,16 @@ def scrape_window(driver, start, end, result, only_dams=None,
                 else:
                     go_back(driver)
         if days:
-            prev_signature = days_signature(days)
+            LAST_SIGNATURE = days_signature(days)
             merge_days(result, dam_name, search_name, days)
             got = {d["date"] for d in days}
-            miss = [date for date in target_dates if date not in got]
+            miss = [date for date in target_dates
+                    if date not in got and date not in dash_dates]
             if miss:
                 print(f"  Gamanika: {', '.join(miss)} raledhu, "
                       "taruvatha check chestha", flush=True)
-        elif days is not None:
-            dam_data = result.setdefault(dam_name, {
-                "search": search_name, "clicked": True,
-                "days": [], "no_data": []})
-            for date in target_dates:
-                if date not in dam_data["no_data"]:
-                    dam_data["no_data"].append(date)
-            print(f"  {', '.join(target_dates)} ki data ledhu, "
-                  "no_data lo pettanu", flush=True)
-        else:
+        add_no_data(result, dam_name, search_name, dash_dates)
+        if days is None:
             print("  Data raledhu, taruvatha check chestha", flush=True)
         if not go_back(driver):
             if not open_site(driver, url):
