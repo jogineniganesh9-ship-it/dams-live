@@ -13868,6 +13868,1380 @@
         "05-12-2025",
         "08-12-2025"
       ]
+    },
+    "TGP SR-I": {
+      "search": "Subsidiary Reservoir -I",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-10-2025",
+          "releases": {
+            "Inflow": "2,280",
+            "Inflow From Catchment": "10",
+            "Bund -B": "2,211",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4,556"
+        },
+        {
+          "date": "02-10-2025",
+          "releases": {
+            "Inflow": "2,320",
+            "Inflow From Catchment": "10",
+            "Bund -B": "2,275",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4,660"
+        },
+        {
+          "date": "03-10-2025",
+          "releases": {
+            "Inflow": "2,320",
+            "Inflow From Catchment": "0",
+            "Bund -B": "2,265",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "04-10-2025",
+          "releases": {
+            "Inflow": "2,520",
+            "Inflow From Catchment": "50",
+            "Bund -B": "2,320",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "90"
+        },
+        {
+          "date": "05-10-2025",
+          "releases": {
+            "Inflow": "2,290",
+            "Inflow From Catchment": "20",
+            "Bund -B": "2,255",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "2,310",
+          "outflow_cusecs": "2,310"
+        },
+        {
+          "date": "06-10-2025",
+          "releases": {
+            "Inflow": "2,350",
+            "Inflow From Catchment": "60",
+            "Bund -B": "2,255",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.23",
+          "storage_tmc": "1.79",
+          "inflow_cusecs": "2,410",
+          "outflow_cusecs": "2,310"
+        },
+        {
+          "date": "07-10-2025",
+          "releases": {
+            "Inflow": "2,310",
+            "Inflow From Catchment": "70",
+            "Bund -B": "2,250",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.39",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "08-10-2025",
+          "releases": {
+            "Inflow": "2,125",
+            "Inflow From Catchment": "55",
+            "Bund -B": "2,125",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.39",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "09-10-2025",
+          "releases": {
+            "Inflow": "2,125",
+            "Inflow From Catchment": "45",
+            "Bund -B": "2,115",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.39",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "85"
+        },
+        {
+          "date": "10-10-2025",
+          "releases": {
+            "Inflow": "1,900",
+            "Inflow From Catchment": "20",
+            "Bund -B": "2,105",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4,080"
+        },
+        {
+          "date": "11-10-2025",
+          "releases": {
+            "Inflow": "1,950",
+            "Inflow From Catchment": "20",
+            "Bund -B": "1,915",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "1,970",
+          "outflow_cusecs": "1,970"
+        },
+        {
+          "date": "12-10-2025",
+          "releases": {
+            "Inflow": "1,930",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,875",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "1,930",
+          "outflow_cusecs": "1,930"
+        },
+        {
+          "date": "13-10-2025",
+          "releases": {
+            "Inflow": "1,890",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,895",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.80",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "14-10-2025",
+          "releases": {
+            "Inflow": "1,910",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,895",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "15-10-2025",
+          "releases": {
+            "Inflow": "1,930",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,895",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.71",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "1,930",
+          "outflow_cusecs": "3,880"
+        },
+        {
+          "date": "16-10-2025",
+          "releases": {
+            "Inflow": "2,050",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,895",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.71",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4,000"
+        },
+        {
+          "date": "17-10-2025",
+          "releases": {
+            "Inflow": "2,070",
+            "Inflow From Catchment": "10",
+            "Bund -B": "2,025",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.71",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "2,080",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "18-10-2025",
+          "releases": {
+            "Inflow": "2,070",
+            "Inflow From Catchment": "10",
+            "Bund -B": "2,025",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.71",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "50"
+        },
+        {
+          "date": "19-10-2025",
+          "releases": {
+            "Inflow": "2,000",
+            "Inflow From Catchment": "0",
+            "Bund -B": "2,025",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.57",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "2,000",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "20-10-2025",
+          "releases": {
+            "Inflow": "2,100",
+            "Inflow From Catchment": "0",
+            "Bund -B": "2,140",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.41",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "21-10-2025",
+          "releases": {
+            "Inflow": "2,100",
+            "Inflow From Catchment": "20",
+            "Bund -B": "2,065",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.41",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "60"
+        },
+        {
+          "date": "22-10-2025",
+          "releases": {
+            "Inflow": "2,230",
+            "Inflow From Catchment": "20",
+            "Bund -B": "2,155",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.48",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "2,250",
+          "outflow_cusecs": "4,460"
+        },
+        {
+          "date": "23-10-2025",
+          "releases": {
+            "Inflow": "2,320",
+            "Inflow From Catchment": "50",
+            "Bund -B": "2,158",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "4,583"
+        },
+        {
+          "date": "24-10-2025",
+          "releases": {
+            "Inflow": "2,200",
+            "Inflow From Catchment": "40",
+            "Bund -B": "2,090",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.90",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "2,240",
+          "outflow_cusecs": "4,385"
+        },
+        {
+          "date": "25-10-2025",
+          "releases": {
+            "Inflow": "1,910",
+            "Inflow From Catchment": "40",
+            "Bund -B": "1,895",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.90",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "26-10-2025",
+          "releases": {
+            "Inflow": "1,790",
+            "Inflow From Catchment": "10",
+            "Bund -B": "1,785",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.84",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "1,800",
+          "outflow_cusecs": "1,840"
+        },
+        {
+          "date": "27-10-2025",
+          "releases": {
+            "Inflow": "1,670",
+            "Inflow From Catchment": "10",
+            "Bund -B": "1,685",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "50"
+        },
+        {
+          "date": "28-10-2025",
+          "releases": {
+            "Inflow": "905",
+            "Inflow From Catchment": "30",
+            "Bund -B": "1,080",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "723.75",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "935",
+          "outflow_cusecs": "1,135"
+        },
+        {
+          "date": "29-10-2025",
+          "releases": {
+            "Inflow": "720",
+            "Inflow From Catchment": "40",
+            "Bund -B": "900",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "722.44",
+          "storage_tmc": "1.64",
+          "inflow_cusecs": "760",
+          "outflow_cusecs": "955"
+        },
+        {
+          "date": "30-10-2025",
+          "releases": {
+            "Inflow": "1,760",
+            "Inflow From Catchment": "40",
+            "Bund -B": "1,942",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "722.11",
+          "storage_tmc": "1.63",
+          "inflow_cusecs": "1,800",
+          "outflow_cusecs": "1,997"
+        },
+        {
+          "date": "31-10-2025",
+          "releases": {
+            "Inflow": "1,610",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,755",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "721.78",
+          "storage_tmc": "1.61",
+          "inflow_cusecs": "1,610",
+          "outflow_cusecs": "1,810"
+        },
+        {
+          "date": "01-11-2025",
+          "releases": {
+            "Inflow": "980",
+            "Inflow From Catchment": "0",
+            "Bund -B": "500",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.25",
+          "storage_tmc": "1.74",
+          "inflow_cusecs": "980",
+          "outflow_cusecs": "555"
+        },
+        {
+          "date": "02-11-2025",
+          "releases": {
+            "Inflow": "700",
+            "Inflow From Catchment": "0",
+            "Bund -B": "200",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.23",
+          "storage_tmc": "1.79",
+          "inflow_cusecs": "700",
+          "outflow_cusecs": "255"
+        },
+        {
+          "date": "03-11-2025",
+          "releases": {
+            "Inflow": "450",
+            "Inflow From Catchment": "30",
+            "Bund -B": "50",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.89",
+          "storage_tmc": "1.82",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "105"
+        },
+        {
+          "date": "04-11-2025",
+          "releases": {
+            "Inflow": "610",
+            "Inflow From Catchment": "40",
+            "Bund -B": "50",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "727.69",
+          "storage_tmc": "1.92",
+          "inflow_cusecs": "650",
+          "outflow_cusecs": "105"
+        },
+        {
+          "date": "05-11-2025",
+          "releases": {
+            "Inflow": "1,220",
+            "Inflow From Catchment": "30",
+            "Bund -B": "20",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "728.67",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "1,250",
+          "outflow_cusecs": "75"
+        },
+        {
+          "date": "06-11-2025",
+          "releases": {
+            "Inflow": "904",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,261",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "728.02",
+          "storage_tmc": "1.94",
+          "inflow_cusecs": "904",
+          "outflow_cusecs": "1,316"
+        },
+        {
+          "date": "07-11-2025",
+          "releases": {
+            "Inflow": "608",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,366",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "726.71",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "608",
+          "outflow_cusecs": "1,421"
+        },
+        {
+          "date": "08-11-2025",
+          "releases": {
+            "Inflow": "384",
+            "Inflow From Catchment": "0",
+            "Bund -B": "2,328",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "723.43",
+          "storage_tmc": "1.69",
+          "inflow_cusecs": "384",
+          "outflow_cusecs": "2,383"
+        },
+        {
+          "date": "09-11-2025",
+          "releases": {
+            "Inflow": "374",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,365",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "721.13",
+          "storage_tmc": "1.58",
+          "inflow_cusecs": "374",
+          "outflow_cusecs": "1,420"
+        },
+        {
+          "date": "10-11-2025",
+          "releases": {
+            "Inflow": "547",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,062",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "720.14",
+          "storage_tmc": "1.53",
+          "inflow_cusecs": "547",
+          "outflow_cusecs": "1,117"
+        },
+        {
+          "date": "11-11-2025",
+          "releases": {
+            "Inflow": "410",
+            "Inflow From Catchment": "0",
+            "Bund -B": "924",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "719.16",
+          "storage_tmc": "1.48",
+          "inflow_cusecs": "410",
+          "outflow_cusecs": "979"
+        },
+        {
+          "date": "12-11-2025",
+          "releases": {
+            "Inflow": "710",
+            "Inflow From Catchment": "0",
+            "Bund -B": "845",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "718.83",
+          "storage_tmc": "1.46",
+          "inflow_cusecs": "710",
+          "outflow_cusecs": "900"
+        },
+        {
+          "date": "13-11-2025",
+          "releases": {
+            "Inflow": "1,150",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,095",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "718.83",
+          "storage_tmc": "1.46",
+          "inflow_cusecs": "1,150",
+          "outflow_cusecs": "1,150"
+        },
+        {
+          "date": "14-11-2025",
+          "releases": {
+            "Inflow": "1,280",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,035",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "719.16",
+          "storage_tmc": "1.48",
+          "inflow_cusecs": "1,280",
+          "outflow_cusecs": "1,090"
+        },
+        {
+          "date": "15-11-2025",
+          "releases": {
+            "Inflow": "1,240",
+            "Inflow From Catchment": "0",
+            "Bund -B": "140",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "720.96",
+          "storage_tmc": "1.57",
+          "inflow_cusecs": "1,240",
+          "outflow_cusecs": "195"
+        },
+        {
+          "date": "16-11-2025",
+          "releases": {
+            "Inflow": "1,120",
+            "Inflow From Catchment": "0",
+            "Bund -B": "0",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "722.77",
+          "storage_tmc": "1.57",
+          "inflow_cusecs": "1,120",
+          "outflow_cusecs": "55"
+        },
+        {
+          "date": "17-11-2025",
+          "releases": {
+            "Inflow": "745",
+            "Inflow From Catchment": "0",
+            "Bund -B": "0",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "723.92",
+          "storage_tmc": "1.72",
+          "inflow_cusecs": "745",
+          "outflow_cusecs": "55"
+        },
+        {
+          "date": "18-11-2025",
+          "releases": {
+            "Inflow": "745",
+            "Inflow From Catchment": "0",
+            "Bund -B": "0",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "745",
+          "outflow_cusecs": "55"
+        },
+        {
+          "date": "19-11-2025",
+          "releases": {
+            "Inflow": "141",
+            "Inflow From Catchment": "0",
+            "Bund -B": "0",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.23",
+          "storage_tmc": "1.79",
+          "inflow_cusecs": "141",
+          "outflow_cusecs": "196"
+        },
+        {
+          "date": "20-11-2025",
+          "releases": {
+            "Inflow": "1,040",
+            "Inflow From Catchment": "0",
+            "Bund -B": "1,086",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "1,040",
+          "outflow_cusecs": "1,141"
+        },
+        {
+          "date": "21-11-2025",
+          "releases": {
+            "Inflow": "776",
+            "Inflow From Catchment": "0",
+            "Bund -B": "920",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "724.90",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "776",
+          "outflow_cusecs": "975"
+        },
+        {
+          "date": "22-11-2025",
+          "releases": {
+            "Inflow": "776",
+            "Inflow From Catchment": "0",
+            "Bund -B": "245",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "725.39",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "776",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "23-11-2025",
+          "releases": {
+            "Inflow": "698",
+            "Inflow From Catchment": "0",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "726.38",
+          "storage_tmc": "1.85",
+          "inflow_cusecs": "698",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "24-11-2025",
+          "releases": {
+            "Inflow": "719",
+            "Inflow From Catchment": "0",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "727.36",
+          "storage_tmc": "1.90",
+          "inflow_cusecs": "719",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "719",
+            "Inflow From Catchment": "0",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "728.35",
+          "storage_tmc": "1.95",
+          "inflow_cusecs": "719",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "26-11-2025",
+          "releases": {
+            "Inflow": "532",
+            "Inflow From Catchment": "0",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "729.00",
+          "storage_tmc": "1.99",
+          "inflow_cusecs": "532",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "27-11-2025",
+          "releases": {
+            "Inflow": "530",
+            "Inflow From Catchment": "0",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "729.66",
+          "storage_tmc": "2.03",
+          "inflow_cusecs": "530",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "28-11-2025",
+          "releases": {
+            "Inflow": "330",
+            "Inflow From Catchment": "0",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "729.99",
+          "storage_tmc": "2.04",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "29-11-2025",
+          "releases": {
+            "Inflow": "330",
+            "Inflow From Catchment": "0",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "730.31",
+          "storage_tmc": "2.06",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "30-11-2025",
+          "releases": {
+            "Inflow": "400",
+            "Inflow From Catchment": "20",
+            "Bund -B": "55",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "730.81",
+          "storage_tmc": "2.09",
+          "inflow_cusecs": "420",
+          "outflow_cusecs": "110"
+        },
+        {
+          "date": "01-12-2025",
+          "releases": {
+            "Inflow": "370",
+            "Inflow From Catchment": "0",
+            "Bund -B": "420",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "730.64",
+          "storage_tmc": "2.08",
+          "inflow_cusecs": "370",
+          "outflow_cusecs": "475"
+        },
+        {
+          "date": "02-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "323",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "730.05",
+          "storage_tmc": "2.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "378"
+        },
+        {
+          "date": "03-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "323",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "729.40",
+          "storage_tmc": "2.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "378"
+        },
+        {
+          "date": "04-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "463",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "728.58",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "518"
+        },
+        {
+          "date": "05-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "497",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "727.36",
+          "storage_tmc": "1.90",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "552"
+        },
+        {
+          "date": "07-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "249",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "726.71",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "304"
+        },
+        {
+          "date": "08-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "147",
+            "Losses": "15",
+            "Bund -A": "0",
+            "Cmp": "40"
+          },
+          "level_ft": "726.38",
+          "storage_tmc": "1.85",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "202"
+        },
+        {
+          "date": "09-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "105",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "80"
+          },
+          "level_ft": "725.72",
+          "storage_tmc": "1.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "203"
+        },
+        {
+          "date": "10-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "105",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "90"
+          },
+          "level_ft": "725.72",
+          "storage_tmc": "1.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "213"
+        },
+        {
+          "date": "11-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "101",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "90"
+          },
+          "level_ft": "725.39",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "209"
+        },
+        {
+          "date": "12-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "725.23",
+          "storage_tmc": "1.79",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "13-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "14-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "15-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "725.07",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "16-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "724.90",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "17-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "724.90",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "18-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "19-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "20-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "724.74",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "21-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "724.57",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "22-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "27",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "724.41",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "95"
+        },
+        {
+          "date": "23-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "10",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "37"
+          },
+          "level_ft": "724.31",
+          "storage_tmc": "1.74",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "65"
+        },
+        {
+          "date": "24-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "10",
+            "Losses": "15",
+            "Bund -A": "3",
+            "Cmp": "50"
+          },
+          "level_ft": "724.18",
+          "storage_tmc": "1.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "78"
+        },
+        {
+          "date": "25-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "100",
+            "Losses": "15",
+            "Bund -A": "5",
+            "Cmp": "90"
+          },
+          "level_ft": "723.82",
+          "storage_tmc": "1.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "210"
+        },
+        {
+          "date": "26-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "66",
+            "Losses": "15",
+            "Bund -A": "5",
+            "Cmp": "90"
+          },
+          "level_ft": "723.46",
+          "storage_tmc": "1.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "176"
+        },
+        {
+          "date": "27-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "15",
+            "Losses": "15",
+            "Bund -A": "5",
+            "Cmp": "50"
+          },
+          "level_ft": "723.33",
+          "storage_tmc": "1.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "85"
+        },
+        {
+          "date": "28-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "70",
+            "Losses": "15",
+            "Bund -A": "5",
+            "Cmp": "90"
+          },
+          "level_ft": "723.03",
+          "storage_tmc": "1.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "29-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "50",
+            "Losses": "15",
+            "Bund -A": "5",
+            "Cmp": "90"
+          },
+          "level_ft": "722.77",
+          "storage_tmc": "1.66",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "160"
+        },
+        {
+          "date": "30-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "50",
+            "Losses": "15",
+            "Bund -A": "5",
+            "Cmp": "88"
+          },
+          "level_ft": "722.51",
+          "storage_tmc": "1.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "88"
+        },
+        {
+          "date": "31-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -B": "20",
+            "Losses": "15",
+            "Bund -A": "5",
+            "Cmp": "78"
+          },
+          "level_ft": "722.31",
+          "storage_tmc": "1.64",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "118"
+        }
+      ],
+      "no_data": [
+        "06-12-2025"
+      ]
     }
   }
 }
