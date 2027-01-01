@@ -13,6 +13,25 @@ on:
         description: 'End date YYYYMMDD'
         required: false
         default: ''
+      only_dam:
+        description: 'Okka dam matrame (khali unte anni dams)'
+        required: false
+        type: choice
+        default: ''
+        options:
+          - ''
+          - Pincha
+          - Gandikota
+          - Buggavanka
+          - Veligallu
+          - Chitravathi
+          - Mylavaram
+          - Brahmamsagar
+          - Paidipalem
+          - Vamikonda Sagar
+          - Sarvaraya Sagar
+          - TGP SR-I
+          - TGP SR-II
 
 permissions:
   contents: write
@@ -30,9 +49,11 @@ jobs:
         env:
           START_DATE: ${{ inputs.start_date }}
           END_DATE: ${{ inputs.end_date }}
+          ONLY_DAM: ${{ inputs.only_dam }}
         run: |
           if [ -z "$START_DATE" ]; then unset START_DATE; fi
           if [ -z "$END_DATE" ]; then unset END_DATE; fi
+          if [ -z "$ONLY_DAM" ]; then unset ONLY_DAM; fi
           python dams_daily.py
       - name: Commit data
         run: |
