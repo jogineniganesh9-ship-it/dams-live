@@ -45,11 +45,7 @@ DATA_FROM = {
 ONLY_DAM = os.environ.get("ONLY_DAM", "").strip()
 DAMS_TO_RUN = [ONLY_DAM] if ONLY_DAM in DAMS else list(DAMS.keys())
 
-# Anni dams search chesthe anni check lu, okka dam ayithe fast
 STRICT = ONLY_DAM not in DAMS
-
-# Chivari ga teesukunna data, motham run ki gurthu untundhi.
-# Kottha dam data deenitho same unte adhi pazha dam dhi
 LAST_SIGNATURE = None
 
 def make_url(start, end):
@@ -393,8 +389,10 @@ def get_dam(driver, dam_name, search_name, target_dates):
     last_signature = None
     for i in range(wait_seconds):
         try:
-            body = driver.find_element(By.TAG_NAME, "body").text
-            # Debug: body text raw ga ela undho chupinchu
+            # Kanipinchina text kadhu, motham text.
+            # Modhati column dagina deenilo vasthundhi
+            body = driver.execute_script(
+                "return document.body.textContent") or ""
             if i == 3 and dam_name == "Pincha":
                 idx = body.find("Reservoir Details")
                 print("RAW BODY:", repr(body[max(0, idx-200):idx+1500]),
