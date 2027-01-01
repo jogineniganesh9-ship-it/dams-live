@@ -15242,6 +15242,1471 @@
       "no_data": [
         "06-12-2025"
       ]
+    },
+    "TGP SR-II": {
+      "search": "Subsidiary Reservoir -Ii",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-10-2025",
+          "releases": {
+            "Inflow": "2,201",
+            "Inflow From Catchment": "30",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,140"
+          },
+          "level_ft": "723.10",
+          "storage_tmc": "1.96",
+          "inflow_cusecs": "2,142",
+          "outflow_cusecs": "3,825"
+        },
+        {
+          "date": "02-10-2025",
+          "releases": {
+            "Inflow": "2,265",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,255"
+          },
+          "level_ft": "723.10",
+          "storage_tmc": "1.96",
+          "inflow_cusecs": "2,257",
+          "outflow_cusecs": "3,940"
+        },
+        {
+          "date": "03-10-2025",
+          "releases": {
+            "Inflow": "2,255",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,235"
+          },
+          "level_ft": "723.10",
+          "storage_tmc": "1.96",
+          "inflow_cusecs": "2,237",
+          "outflow_cusecs": "2,255"
+        },
+        {
+          "date": "04-10-2025",
+          "releases": {
+            "Inflow": "2,310",
+            "Inflow From Catchment": "40",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,250"
+          },
+          "level_ft": "723.33",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "2,252",
+          "outflow_cusecs": "2,270"
+        },
+        {
+          "date": "05-10-2025",
+          "releases": {
+            "Inflow": "2,245",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,235"
+          },
+          "level_ft": "723.33",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "2,237",
+          "outflow_cusecs": "2,255"
+        },
+        {
+          "date": "06-10-2025",
+          "releases": {
+            "Inflow": "2,245",
+            "Inflow From Catchment": "50",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,275"
+          },
+          "level_ft": "723.33",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "2,277",
+          "outflow_cusecs": "2,295"
+        },
+        {
+          "date": "07-10-2025",
+          "releases": {
+            "Inflow": "2,240",
+            "Inflow From Catchment": "70",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,240"
+          },
+          "level_ft": "723.42",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "2,242",
+          "outflow_cusecs": "2,260"
+        },
+        {
+          "date": "08-10-2025",
+          "releases": {
+            "Inflow": "2,115",
+            "Inflow From Catchment": "60",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,155"
+          },
+          "level_ft": "723.42",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "2,157",
+          "outflow_cusecs": "2,175"
+        },
+        {
+          "date": "09-10-2025",
+          "releases": {
+            "Inflow": "2,105",
+            "Inflow From Catchment": "60",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,145"
+          },
+          "level_ft": "723.42",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "2,147",
+          "outflow_cusecs": "2,165"
+        },
+        {
+          "date": "10-10-2025",
+          "releases": {
+            "Inflow": "2,095",
+            "Inflow From Catchment": "20",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,145"
+          },
+          "level_ft": "723.33",
+          "storage_tmc": "1.97",
+          "inflow_cusecs": "2,147",
+          "outflow_cusecs": "3,830"
+        },
+        {
+          "date": "11-10-2025",
+          "releases": {
+            "Inflow": "1,905",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,008"
+          },
+          "level_ft": "723.13",
+          "storage_tmc": "1.96",
+          "inflow_cusecs": "2,010",
+          "outflow_cusecs": "2,028"
+        },
+        {
+          "date": "12-10-2025",
+          "releases": {
+            "Inflow": "1,865",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,875"
+          },
+          "level_ft": "723.09",
+          "storage_tmc": "1.96",
+          "inflow_cusecs": "1,877",
+          "outflow_cusecs": "1,895"
+        },
+        {
+          "date": "13-10-2025",
+          "releases": {
+            "Inflow": "1,885",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,050"
+          },
+          "level_ft": "722.77",
+          "storage_tmc": "1.94",
+          "inflow_cusecs": "2,052",
+          "outflow_cusecs": "2,070"
+        },
+        {
+          "date": "14-10-2025",
+          "releases": {
+            "Inflow": "1,885",
+            "Inflow From Catchment": "30",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,960"
+          },
+          "level_ft": "722.70",
+          "storage_tmc": "1.94",
+          "inflow_cusecs": "1,962",
+          "outflow_cusecs": "1,980"
+        },
+        {
+          "date": "15-10-2025",
+          "releases": {
+            "Inflow": "1,885",
+            "Inflow From Catchment": "30",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,940"
+          },
+          "level_ft": "722.67",
+          "storage_tmc": "1.93",
+          "inflow_cusecs": "1,942",
+          "outflow_cusecs": "3,625"
+        },
+        {
+          "date": "16-10-2025",
+          "releases": {
+            "Inflow": "1,985",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,975"
+          },
+          "level_ft": "722.67",
+          "storage_tmc": "1.93",
+          "inflow_cusecs": "1,977",
+          "outflow_cusecs": "3,660"
+        },
+        {
+          "date": "17-10-2025",
+          "releases": {
+            "Inflow": "2,015",
+            "Inflow From Catchment": "20",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,015"
+          },
+          "level_ft": "722.67",
+          "storage_tmc": "1.93",
+          "inflow_cusecs": "2,017",
+          "outflow_cusecs": "2,035"
+        },
+        {
+          "date": "18-10-2025",
+          "releases": {
+            "Inflow": "2,015",
+            "Inflow From Catchment": "20",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,015"
+          },
+          "level_ft": "722.67",
+          "storage_tmc": "1.93",
+          "inflow_cusecs": "2,017",
+          "outflow_cusecs": "2,035"
+        },
+        {
+          "date": "19-10-2025",
+          "releases": {
+            "Inflow": "2,015",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,995"
+          },
+          "level_ft": "722.67",
+          "storage_tmc": "1.93",
+          "inflow_cusecs": "1,997",
+          "outflow_cusecs": "2,015"
+        },
+        {
+          "date": "20-10-2025",
+          "releases": {
+            "Inflow": "2,130",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,110"
+          },
+          "level_ft": "722.67",
+          "storage_tmc": "1.93",
+          "inflow_cusecs": "2,112",
+          "outflow_cusecs": "2,130"
+        },
+        {
+          "date": "21-10-2025",
+          "releases": {
+            "Inflow": "2,055",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,035"
+          },
+          "level_ft": "722.67",
+          "storage_tmc": "1.93",
+          "inflow_cusecs": "2,037",
+          "outflow_cusecs": "2,055"
+        },
+        {
+          "date": "22-10-2025",
+          "releases": {
+            "Inflow": "2,145",
+            "Inflow From Catchment": "30",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,070"
+          },
+          "level_ft": "722.80",
+          "storage_tmc": "1.95",
+          "inflow_cusecs": "2,072",
+          "outflow_cusecs": "3,755"
+        },
+        {
+          "date": "23-10-2025",
+          "releases": {
+            "Inflow": "2,148",
+            "Inflow From Catchment": "50",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,070"
+          },
+          "level_ft": "723.00",
+          "storage_tmc": "1.95",
+          "inflow_cusecs": "2,072",
+          "outflow_cusecs": "3,755"
+        },
+        {
+          "date": "24-10-2025",
+          "releases": {
+            "Inflow": "2,080",
+            "Inflow From Catchment": "40",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,090"
+          },
+          "level_ft": "723.03",
+          "storage_tmc": "1.95",
+          "inflow_cusecs": "2,092",
+          "outflow_cusecs": "3,775"
+        },
+        {
+          "date": "25-10-2025",
+          "releases": {
+            "Inflow": "1,885",
+            "Inflow From Catchment": "40",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,905"
+          },
+          "level_ft": "723.03",
+          "storage_tmc": "1.95",
+          "inflow_cusecs": "1,907",
+          "outflow_cusecs": "1,925"
+        },
+        {
+          "date": "26-10-2025",
+          "releases": {
+            "Inflow": "1,775",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,775"
+          },
+          "level_ft": "723.00",
+          "storage_tmc": "1.95",
+          "inflow_cusecs": "1,777",
+          "outflow_cusecs": "1,795"
+        },
+        {
+          "date": "27-10-2025",
+          "releases": {
+            "Inflow": "1,675",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,810"
+          },
+          "level_ft": "722.77",
+          "storage_tmc": "1.94",
+          "inflow_cusecs": "1,812",
+          "outflow_cusecs": "1,830"
+        },
+        {
+          "date": "28-10-2025",
+          "releases": {
+            "Inflow": "1,080",
+            "Inflow From Catchment": "60",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,450"
+          },
+          "level_ft": "722.10",
+          "storage_tmc": "1.91",
+          "inflow_cusecs": "1,452",
+          "outflow_cusecs": "1,470"
+        },
+        {
+          "date": "29-10-2025",
+          "releases": {
+            "Inflow": "950",
+            "Inflow From Catchment": "40",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,200"
+          },
+          "level_ft": "722.10",
+          "storage_tmc": "1.90",
+          "inflow_cusecs": "1,202",
+          "outflow_cusecs": "1,220"
+        },
+        {
+          "date": "30-10-2025",
+          "releases": {
+            "Inflow": "1,932",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "2,122"
+          },
+          "level_ft": "721.78",
+          "storage_tmc": "1.89",
+          "inflow_cusecs": "2,124",
+          "outflow_cusecs": "2,142"
+        },
+        {
+          "date": "31-10-2025",
+          "releases": {
+            "Inflow": "1,745",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,925"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "1,927",
+          "outflow_cusecs": "1,945"
+        },
+        {
+          "date": "01-11-2025",
+          "releases": {
+            "Inflow": "500",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,050"
+          },
+          "level_ft": "719.32",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "1,052",
+          "outflow_cusecs": "1,070"
+        },
+        {
+          "date": "02-11-2025",
+          "releases": {
+            "Inflow": "190",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "800"
+          },
+          "level_ft": "717.52",
+          "storage_tmc": "1.67",
+          "inflow_cusecs": "802",
+          "outflow_cusecs": "820"
+        },
+        {
+          "date": "03-11-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "750"
+          },
+          "level_ft": "718.18",
+          "storage_tmc": "1.70",
+          "inflow_cusecs": "752",
+          "outflow_cusecs": "770"
+        },
+        {
+          "date": "04-11-2025",
+          "releases": {
+            "Inflow": "50",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "605"
+          },
+          "level_ft": "717.20",
+          "storage_tmc": "1.65",
+          "inflow_cusecs": "607",
+          "outflow_cusecs": "625"
+        },
+        {
+          "date": "05-11-2025",
+          "releases": {
+            "Inflow": "20",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "495"
+          },
+          "level_ft": "716.54",
+          "storage_tmc": "1.62",
+          "inflow_cusecs": "497",
+          "outflow_cusecs": "515"
+        },
+        {
+          "date": "06-11-2025",
+          "releases": {
+            "Inflow": "1,251",
+            "Inflow From Catchment": "10",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "679"
+          },
+          "level_ft": "717.52",
+          "storage_tmc": "1.67",
+          "inflow_cusecs": "681",
+          "outflow_cusecs": "699"
+        },
+        {
+          "date": "07-11-2025",
+          "releases": {
+            "Inflow": "1,356",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "868"
+          },
+          "level_ft": "718.34",
+          "storage_tmc": "1.71",
+          "inflow_cusecs": "870",
+          "outflow_cusecs": "888"
+        },
+        {
+          "date": "08-11-2025",
+          "releases": {
+            "Inflow": "2,318",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,216"
+          },
+          "level_ft": "720.14",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "1,218",
+          "outflow_cusecs": "1,236"
+        },
+        {
+          "date": "09-11-2025",
+          "releases": {
+            "Inflow": "1,355",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "773"
+          },
+          "level_ft": "721.13",
+          "storage_tmc": "1.85",
+          "inflow_cusecs": "1,218",
+          "outflow_cusecs": "793"
+        },
+        {
+          "date": "10-11-2025",
+          "releases": {
+            "Inflow": "1,052",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "893"
+          },
+          "level_ft": "720.14",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "895",
+          "outflow_cusecs": "913"
+        },
+        {
+          "date": "11-11-2025",
+          "releases": {
+            "Inflow": "914",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,143"
+          },
+          "level_ft": "719.16",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "1,145",
+          "outflow_cusecs": "1,163"
+        },
+        {
+          "date": "12-11-2025",
+          "releases": {
+            "Inflow": "835",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,111"
+          },
+          "level_ft": "718.67",
+          "storage_tmc": "1.72",
+          "inflow_cusecs": "1,113",
+          "outflow_cusecs": "1,131"
+        },
+        {
+          "date": "13-11-2025",
+          "releases": {
+            "Inflow": "1,085",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,164"
+          },
+          "level_ft": "718.50",
+          "storage_tmc": "1.71",
+          "inflow_cusecs": "1,166",
+          "outflow_cusecs": "1,184"
+        },
+        {
+          "date": "14-11-2025",
+          "releases": {
+            "Inflow": "1,025",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "1,005"
+          },
+          "level_ft": "718.50",
+          "storage_tmc": "1.71",
+          "inflow_cusecs": "1,007",
+          "outflow_cusecs": "1,025"
+        },
+        {
+          "date": "15-11-2025",
+          "releases": {
+            "Inflow": "130",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "297"
+          },
+          "level_ft": "718.18",
+          "storage_tmc": "1.70",
+          "inflow_cusecs": "299",
+          "outflow_cusecs": "317"
+        },
+        {
+          "date": "16-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "718.17",
+          "storage_tmc": "1.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "17-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "718.17",
+          "storage_tmc": "1.70",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "18-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "718.17",
+          "storage_tmc": "1.70",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "19-11-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "718.17",
+          "storage_tmc": "1.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,685"
+        },
+        {
+          "date": "20-11-2025",
+          "releases": {
+            "Inflow": "1,076",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "719.98",
+          "storage_tmc": "1.79",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "21-11-2025",
+          "releases": {
+            "Inflow": "855",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.13",
+          "storage_tmc": "1.85",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "22-11-2025",
+          "releases": {
+            "Inflow": "245",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "23-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "24-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "25-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "26-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "27-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "28-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.46",
+          "storage_tmc": "1.87",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "29-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.62",
+          "storage_tmc": "1.88",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "30-11-2025",
+          "releases": {
+            "Inflow": "45",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "721.62",
+          "storage_tmc": "1.88",
+          "inflow_cusecs": "45",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "01-12-2025",
+          "releases": {
+            "Inflow": "410",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "722.28",
+          "storage_tmc": "1.91",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "02-12-2025",
+          "releases": {
+            "Inflow": "313",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "722.77",
+          "storage_tmc": "1.94",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "03-12-2025",
+          "releases": {
+            "Inflow": "313",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "723.10",
+          "storage_tmc": "1.96",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "04-12-2025",
+          "releases": {
+            "Inflow": "448",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "723.75",
+          "storage_tmc": "1.99",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "1,685"
+        },
+        {
+          "date": "05-12-2025",
+          "releases": {
+            "Inflow": "487",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "259"
+          },
+          "level_ft": "724.08",
+          "storage_tmc": "2.01",
+          "inflow_cusecs": "487",
+          "outflow_cusecs": "279"
+        },
+        {
+          "date": "07-12-2025",
+          "releases": {
+            "Inflow": "239",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "395"
+          },
+          "level_ft": "723.10",
+          "storage_tmc": "1.96",
+          "inflow_cusecs": "239",
+          "outflow_cusecs": "415"
+        },
+        {
+          "date": "08-12-2025",
+          "releases": {
+            "Inflow": "137",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "395"
+          },
+          "level_ft": "722.44",
+          "storage_tmc": "1.92",
+          "inflow_cusecs": "397",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "09-12-2025",
+          "releases": {
+            "Inflow": "95",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "395"
+          },
+          "level_ft": "721.78",
+          "storage_tmc": "1.89",
+          "inflow_cusecs": "95",
+          "outflow_cusecs": "2,080"
+        },
+        {
+          "date": "10-12-2025",
+          "releases": {
+            "Inflow": "95",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "376"
+          },
+          "level_ft": "721.13",
+          "storage_tmc": "1.85",
+          "inflow_cusecs": "378",
+          "outflow_cusecs": "396"
+        },
+        {
+          "date": "11-12-2025",
+          "releases": {
+            "Inflow": "91",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "178"
+          },
+          "level_ft": "720.80",
+          "storage_tmc": "1.85",
+          "inflow_cusecs": "180",
+          "outflow_cusecs": "1,863"
+        },
+        {
+          "date": "12-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "137"
+          },
+          "level_ft": "720.54",
+          "storage_tmc": "1.82",
+          "inflow_cusecs": "139",
+          "outflow_cusecs": "1,822"
+        },
+        {
+          "date": "13-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "720.54",
+          "storage_tmc": "1.82",
+          "inflow_cusecs": "12",
+          "outflow_cusecs": "30"
+        },
+        {
+          "date": "14-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "720.54",
+          "storage_tmc": "1.82",
+          "inflow_cusecs": "12",
+          "outflow_cusecs": "30"
+        },
+        {
+          "date": "15-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "720.54",
+          "storage_tmc": "1.82",
+          "inflow_cusecs": "12",
+          "outflow_cusecs": "1,695"
+        },
+        {
+          "date": "16-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "720.47",
+          "storage_tmc": "1.82",
+          "inflow_cusecs": "12",
+          "outflow_cusecs": "1,695"
+        },
+        {
+          "date": "17-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "720.47",
+          "storage_tmc": "1.82",
+          "inflow_cusecs": "12",
+          "outflow_cusecs": "1,695"
+        },
+        {
+          "date": "18-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "720.14",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "17",
+          "outflow_cusecs": "1,695"
+        },
+        {
+          "date": "19-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "720.14",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "12",
+          "outflow_cusecs": "1,695"
+        },
+        {
+          "date": "20-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "720.14",
+          "storage_tmc": "1.80",
+          "inflow_cusecs": "12",
+          "outflow_cusecs": "1,695"
+        },
+        {
+          "date": "21-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "719.98",
+          "storage_tmc": "1.79",
+          "inflow_cusecs": "17",
+          "outflow_cusecs": "1,695"
+        },
+        {
+          "date": "22-12-2025",
+          "releases": {
+            "Inflow": "17",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "10"
+          },
+          "level_ft": "719.91",
+          "storage_tmc": "1.79",
+          "inflow_cusecs": "12",
+          "outflow_cusecs": "1,695"
+        },
+        {
+          "date": "23-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "5"
+          },
+          "level_ft": "719.88",
+          "storage_tmc": "1.79",
+          "inflow_cusecs": "7",
+          "outflow_cusecs": "30"
+        },
+        {
+          "date": "24-12-2025",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.81",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "25-12-2025",
+          "releases": {
+            "Inflow": "90",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.81",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "26-12-2025",
+          "releases": {
+            "Inflow": "56",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.75",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "27-12-2025",
+          "releases": {
+            "Inflow": "5",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.69",
+          "storage_tmc": "1.78",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "28-12-2025",
+          "releases": {
+            "Inflow": "60",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "34"
+          },
+          "level_ft": "719.59",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "36",
+          "outflow_cusecs": "59"
+        },
+        {
+          "date": "29-12-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "34"
+          },
+          "level_ft": "719.49",
+          "storage_tmc": "1.77",
+          "inflow_cusecs": "36",
+          "outflow_cusecs": "59"
+        },
+        {
+          "date": "30-12-2025",
+          "releases": {
+            "Inflow": "40",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.42",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "31-12-2025",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.36",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "10",
+          "outflow_cusecs": "1,704"
+        }
+      ],
+      "no_data": [
+        "06-12-2025"
+      ]
     }
   }
 }
