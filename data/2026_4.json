@@ -9236,354 +9236,494 @@
       "clicked": true,
       "days": [
         {
+          "date": "01-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.76",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "02-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.48",
+          "storage_tmc": "3.51",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "03-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.45",
+          "storage_tmc": "3.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "04-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.29",
+          "storage_tmc": "3.48",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "05-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "888.12",
+          "storage_tmc": "3.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
           "date": "06-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "228",
-            "Brahmamsagar Reservoir-left Canal": "330",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "656.98",
-          "storage_tmc": "6.07",
+          "level_ft": "887.96",
+          "storage_tmc": "3.46",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "582"
+          "outflow_cusecs": "120"
         },
         {
           "date": "07-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "228",
-            "Brahmamsagar Reservoir-left Canal": "330",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "656.69",
-          "storage_tmc": "6.02",
+          "level_ft": "887.80",
+          "storage_tmc": "3.46",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "582"
+          "outflow_cusecs": "120"
         },
         {
           "date": "08-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "228",
-            "Brahmamsagar Reservoir-left Canal": "330",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "656.39",
-          "storage_tmc": "5.96",
+          "level_ft": "887.63",
+          "storage_tmc": "3.44",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "582"
+          "outflow_cusecs": "120"
         },
         {
           "date": "09-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "228",
-            "Brahmamsagar Reservoir-left Canal": "330",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "656.10",
-          "storage_tmc": "5.91",
+          "level_ft": "887.47",
+          "storage_tmc": "3.43",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "582"
+          "outflow_cusecs": "120"
         },
         {
           "date": "10-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "228",
-            "Brahmamsagar Reservoir-left Canal": "330",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "655.80",
-          "storage_tmc": "5.85",
+          "level_ft": "887.30",
+          "storage_tmc": "3.42",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "582"
+          "outflow_cusecs": "120"
         },
         {
           "date": "11-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "228",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "655.51",
-          "storage_tmc": "5.80",
+          "level_ft": "887.30",
+          "storage_tmc": "3.42",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "542"
+          "outflow_cusecs": "120"
         },
         {
           "date": "12-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "228",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "655.18",
-          "storage_tmc": "5.75",
+          "level_ft": "887.30",
+          "storage_tmc": "3.42",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "542"
+          "outflow_cusecs": "120"
         },
         {
           "date": "13-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "228",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "654.92",
-          "storage_tmc": "5.70",
+          "level_ft": "886.81",
+          "storage_tmc": "3.39",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "542"
+          "outflow_cusecs": "120"
         },
         {
           "date": "14-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "140",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "654.65",
-          "storage_tmc": "5.66",
+          "level_ft": "886.71",
+          "storage_tmc": "3.38",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "454"
+          "outflow_cusecs": "155"
         },
         {
           "date": "15-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "200",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "654.39",
-          "storage_tmc": "5.62",
+          "level_ft": "886.48",
+          "storage_tmc": "3.36",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "514"
+          "outflow_cusecs": "155"
         },
         {
           "date": "16-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "200",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "654.13",
-          "storage_tmc": "5.57",
+          "level_ft": "886.29",
+          "storage_tmc": "3.35",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "514"
+          "outflow_cusecs": "155"
         },
         {
           "date": "17-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "118",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "653.90",
-          "storage_tmc": "5.53",
+          "level_ft": "886.09",
+          "storage_tmc": "3.34",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "432"
+          "outflow_cusecs": "155"
         },
         {
           "date": "18-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "58",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "653.70",
-          "storage_tmc": "5.50",
+          "level_ft": "885.83",
+          "storage_tmc": "3.32",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "372"
+          "outflow_cusecs": "155"
         },
         {
           "date": "19-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "58",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "653.47",
-          "storage_tmc": "5.46",
+          "level_ft": "885.66",
+          "storage_tmc": "3.31",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "372"
+          "outflow_cusecs": "155"
         },
         {
           "date": "20-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "58",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "653.21",
-          "storage_tmc": "5.43",
+          "level_ft": "885.60",
+          "storage_tmc": "3.30",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "372"
+          "outflow_cusecs": "155"
         },
         {
           "date": "21-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "58",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "100",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "652.95",
-          "storage_tmc": "5.39",
+          "level_ft": "885.60",
+          "storage_tmc": "3.30",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "372"
+          "outflow_cusecs": "155"
         },
         {
           "date": "22-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "138",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "55",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "652.69",
-          "storage_tmc": "5.35",
+          "level_ft": "885.50",
+          "storage_tmc": "3.30",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "452"
+          "outflow_cusecs": "55"
         },
         {
           "date": "23-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "138",
-            "Brahmamsagar Reservoir-left Canal": "290",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "652.42",
-          "storage_tmc": "5.31",
+          "level_ft": "885.48",
+          "storage_tmc": "3.30",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "452"
+          "outflow_cusecs": "20"
         },
         {
           "date": "24-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "85",
-            "Brahmamsagar Reservoir-left Canal": "145",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "652.36",
-          "storage_tmc": "5.29",
+          "level_ft": "885.47",
+          "storage_tmc": "3.30",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "254"
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "25-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.45",
+          "storage_tmc": "3.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "26-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.43",
+          "storage_tmc": "3.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "27-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.42",
+          "storage_tmc": "3.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "28-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.40",
+          "storage_tmc": "3.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "29-10-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
+          },
+          "level_ft": "885.38",
+          "storage_tmc": "3.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
         },
         {
           "date": "30-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "58",
-            "Brahmamsagar Reservoir-left Canal": "50",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "652.09",
-          "storage_tmc": "5.22",
+          "level_ft": "885.37",
+          "storage_tmc": "3.29",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "132"
+          "outflow_cusecs": "20"
         },
         {
           "date": "31-10-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "188",
-            "Brahmamsagar Reservoir-left Canal": "280",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "651.80",
-          "storage_tmc": "5.18",
+          "level_ft": "885.35",
+          "storage_tmc": "3.29",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "492"
+          "outflow_cusecs": "20"
         },
         {
           "date": "01-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "188",
-            "Brahmamsagar Reservoir-left Canal": "280",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "651.57",
-          "storage_tmc": "5.13",
+          "level_ft": "885.33",
+          "storage_tmc": "3.29",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "492"
+          "outflow_cusecs": "20"
         },
         {
           "date": "02-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "188",
-            "Brahmamsagar Reservoir-left Canal": "280",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "651.27",
-          "storage_tmc": "5.09",
+          "level_ft": "885.32",
+          "storage_tmc": "3.29",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "492"
+          "outflow_cusecs": "20"
         },
         {
           "date": "03-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "188",
-            "Brahmamsagar Reservoir-left Canal": "280",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "651.01",
-          "storage_tmc": "5.04",
+          "level_ft": "885.30",
+          "storage_tmc": "3.29",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "492"
+          "outflow_cusecs": "20"
         },
         {
           "date": "04-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "58",
-            "Brahmamsagar Reservoir-left Canal": "65",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "650.95",
-          "storage_tmc": "5.03",
+          "level_ft": "885.29",
+          "storage_tmc": "3.29",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "147"
+          "outflow_cusecs": "20"
         },
         {
           "date": "05-11-2026",
@@ -9602,369 +9742,764 @@
         {
           "date": "06-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "169",
-            "Brahmamsagar Reservoir-left Canal": "80",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "650.75",
-          "storage_tmc": "4.99",
+          "level_ft": "885.25",
+          "storage_tmc": "3.29",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "273"
+          "outflow_cusecs": "20"
         },
         {
           "date": "07-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "169",
-            "Brahmamsagar Reservoir-left Canal": "80",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "650.59",
-          "storage_tmc": "4.97",
+          "level_ft": "885.24",
+          "storage_tmc": "3.28",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "273"
+          "outflow_cusecs": "20"
         },
         {
           "date": "08-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "169",
-            "Brahmamsagar Reservoir-left Canal": "250",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "650.36",
-          "storage_tmc": "4.93",
+          "level_ft": "885.22",
+          "storage_tmc": "3.28",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "443"
+          "outflow_cusecs": "20"
         },
         {
           "date": "09-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "169",
-            "Brahmamsagar Reservoir-left Canal": "250",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "20",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "0"
           },
-          "level_ft": "650.13",
-          "storage_tmc": "4.89",
+          "level_ft": "885.20",
+          "storage_tmc": "3.28",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "443"
+          "outflow_cusecs": "20"
         },
         {
           "date": "10-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "218",
-            "Brahmamsagar Reservoir-left Canal": "170",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "30",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "649.93",
-          "storage_tmc": "4.85",
+          "level_ft": "885.00",
+          "storage_tmc": "3.26",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "412"
+          "outflow_cusecs": "200"
         },
         {
           "date": "11-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "218",
-            "Brahmamsagar Reservoir-left Canal": "125",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "30",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "649.77",
-          "storage_tmc": "4.82",
+          "level_ft": "884.68",
+          "storage_tmc": "3.24",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "367"
+          "outflow_cusecs": "200"
         },
         {
           "date": "12-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "218",
-            "Brahmamsagar Reservoir-left Canal": "125",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "649.54",
-          "storage_tmc": "4.79",
+          "level_ft": "884.32",
+          "storage_tmc": "3.21",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "367"
+          "outflow_cusecs": "270"
         },
         {
           "date": "13-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "218",
-            "Brahmamsagar Reservoir-left Canal": "125",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "649.31",
-          "storage_tmc": "4.76",
+          "level_ft": "883.86",
+          "storage_tmc": "3.19",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "367"
+          "outflow_cusecs": "270"
         },
         {
           "date": "14-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "190",
-            "Brahmamsagar Reservoir-left Canal": "125",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "649.11",
-          "storage_tmc": "4.73",
+          "level_ft": "883.60",
+          "storage_tmc": "3.17",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "339"
+          "outflow_cusecs": "270"
         },
         {
           "date": "15-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "190",
-            "Brahmamsagar Reservoir-left Canal": "125",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "648.91",
-          "storage_tmc": "4.70",
+          "level_ft": "883.33",
+          "storage_tmc": "3.15",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "339"
+          "outflow_cusecs": "270"
         },
         {
           "date": "16-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "190",
-            "Brahmamsagar Reservoir-left Canal": "125",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "648.72",
-          "storage_tmc": "4.67",
+          "level_ft": "883.00",
+          "storage_tmc": "3.12",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "339"
+          "outflow_cusecs": "270"
         },
         {
           "date": "17-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "190",
-            "Brahmamsagar Reservoir-left Canal": "125",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "648.52",
-          "storage_tmc": "4.64",
+          "level_ft": "882.55",
+          "storage_tmc": "3.10",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "339"
+          "outflow_cusecs": "270"
+        },
+        {
+          "date": "18-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "882.19",
+          "storage_tmc": "3.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "270"
+        },
+        {
+          "date": "19-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "881.86",
+          "storage_tmc": "3.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "270"
+        },
+        {
+          "date": "20-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "881.50",
+          "storage_tmc": "3.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "270"
+        },
+        {
+          "date": "21-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "881.17",
+          "storage_tmc": "3.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "270"
+        },
+        {
+          "date": "22-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "880.81",
+          "storage_tmc": "2.98",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "270"
+        },
+        {
+          "date": "23-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "880.48",
+          "storage_tmc": "2.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "270"
+        },
+        {
+          "date": "24-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "50",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "880.15",
+          "storage_tmc": "2.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "270"
+        },
+        {
+          "date": "25-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "0",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "880.13",
+          "storage_tmc": "2.93",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "20"
+        },
+        {
+          "date": "26-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "60",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "879.97",
+          "storage_tmc": "2.93",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "27-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "60",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "879.86",
+          "storage_tmc": "2.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "28-11-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "60",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "879.63",
+          "storage_tmc": "2.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
         },
         {
           "date": "29-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "10",
-            "Brahmamsagar Reservoir-left Canal": "50",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "647.24",
-          "storage_tmc": "4.45",
+          "level_ft": "879.63",
+          "storage_tmc": "2.90",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "84"
+          "outflow_cusecs": "180"
         },
         {
           "date": "30-11-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "10",
-            "Brahmamsagar Reservoir-left Canal": "50",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "647.21",
-          "storage_tmc": "4.44",
+          "level_ft": "879.27",
+          "storage_tmc": "2.88",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "84"
+          "outflow_cusecs": "180"
         },
         {
           "date": "01-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "10",
-            "Brahmamsagar Reservoir-left Canal": "50",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "647.17",
-          "storage_tmc": "4.43",
+          "level_ft": "879.07",
+          "storage_tmc": "2.87",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "84"
+          "outflow_cusecs": "180"
         },
         {
           "date": "02-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "29",
-            "Brahmamsagar Reservoir-left Canal": "50",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "647.11",
-          "storage_tmc": "4.42",
+          "level_ft": "878.84",
+          "storage_tmc": "2.85",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "103"
+          "outflow_cusecs": "180"
         },
         {
           "date": "03-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "29",
-            "Brahmamsagar Reservoir-left Canal": "50",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "647.04",
-          "storage_tmc": "4.42",
+          "level_ft": "878.61",
+          "storage_tmc": "2.83",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "103"
+          "outflow_cusecs": "180"
         },
         {
           "date": "04-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "29",
-            "Brahmamsagar Reservoir-left Canal": "50",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "646.98",
-          "storage_tmc": "4.41",
+          "level_ft": "878.35",
+          "storage_tmc": "2.82",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "103"
+          "outflow_cusecs": "180"
         },
         {
           "date": "05-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "33",
-            "Brahmamsagar Reservoir-left Canal": "50",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "646.91",
-          "storage_tmc": "4.40",
+          "level_ft": "878.04",
+          "storage_tmc": "2.80",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "107"
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "06-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "877.92",
+          "storage_tmc": "2.79",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "07-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "160",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "877.69",
+          "storage_tmc": "2.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "08-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "60",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "877.53",
+          "storage_tmc": "2.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "09-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "210",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "877.20",
+          "storage_tmc": "2.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "10-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "210",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.87",
+          "storage_tmc": "2.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "12-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "240",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.35",
+          "storage_tmc": "2.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "260"
+        },
+        {
+          "date": "13-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "240",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.98",
+          "storage_tmc": "2.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "260"
+        },
+        {
+          "date": "14-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "240",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.79",
+          "storage_tmc": "2.66",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "260"
+        },
+        {
+          "date": "15-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "130",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.59",
+          "storage_tmc": "2.64",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
+        },
+        {
+          "date": "16-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "130",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "875.39",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "150"
         },
         {
           "date": "17-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "169",
-            "Brahmamsagar Reservoir-left Canal": "20",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "130",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "646.25",
-          "storage_tmc": "4.30",
+          "level_ft": "875.20",
+          "storage_tmc": "2.62",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "213"
+          "outflow_cusecs": "150"
         },
         {
           "date": "18-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "182",
-            "Brahmamsagar Reservoir-left Canal": "20",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "646.12",
-          "storage_tmc": "4.28",
+          "level_ft": "875.10",
+          "storage_tmc": "2.61",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "226"
+          "outflow_cusecs": "70"
         },
         {
           "date": "19-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "182",
-            "Brahmamsagar Reservoir-left Canal": "20",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "0",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "645.99",
-          "storage_tmc": "4.26",
+          "level_ft": "875.04",
+          "storage_tmc": "2.61",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "226"
+          "outflow_cusecs": "70"
         },
         {
           "date": "20-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "182",
-            "Brahmamsagar Reservoir-left Canal": "20",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "645.86",
-          "storage_tmc": "4.24",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "226"
+          "level_ft": "875.49",
+          "storage_tmc": "2.63",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "70"
         },
         {
           "date": "21-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "48",
-            "Brahmamsagar Reservoir-left Canal": "20",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "645.83",
-          "storage_tmc": "4.24",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "92"
+          "level_ft": "875.86",
+          "storage_tmc": "2.66",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "70"
         },
         {
           "date": "22-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "48",
-            "Brahmamsagar Reservoir-left Canal": "20",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "50",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "645.80",
-          "storage_tmc": "4.23",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "92"
+          "level_ft": "875.98",
+          "storage_tmc": "2.68",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "70"
         },
         {
           "date": "23-12-2026",
           "releases": {
-            "Brahmamsagar Reservoir-inflow_split": "0",
-            "Brahmamsagar Reservoir-drinking": "24",
-            "Brahmamsagar Reservoir-right Canal": "50",
-            "Brahmamsagar Reservoir-left Canal": "75",
-            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
           },
-          "level_ft": "645.73",
-          "storage_tmc": "4.21",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "149"
+          "level_ft": "875.98",
+          "storage_tmc": "2.69",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "24-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.25",
+          "storage_tmc": "2.70",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "25-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "150",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.51",
+          "storage_tmc": "2.70",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "26-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.64",
+          "storage_tmc": "2.71",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "27-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.77",
+          "storage_tmc": "2.72",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "28-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "876.70",
+          "storage_tmc": "2.73",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "29-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "877.03",
+          "storage_tmc": "2.74",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "30-12-2026",
+          "releases": {
+            "Paidipalem Balancing Reservoir-mcs": "0",
+            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
+            "Paidipalem Balancing Reservoir-head Sluice": "200",
+            "Paidipalem Balancing Reservoir-inflow_split": "330",
+            "Paidipalem Balancing Reservoir-ls": "20"
+          },
+          "level_ft": "877.17",
+          "storage_tmc": "2.75",
+          "inflow_cusecs": "330",
+          "outflow_cusecs": "220"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "11-12-2026",
+        "31-12-2026"
+      ]
     },
     "Vamikonda Sagar": {
       "search": "Vamikonda",
