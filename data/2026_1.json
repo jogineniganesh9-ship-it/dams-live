@@ -6579,6 +6579,1320 @@
         "04-02-2026",
         "13-03-2026"
       ]
+    },
+    "Mylavaram": {
+      "search": "Mylavaram",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "80",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "649.21",
+          "storage_tmc": "4.54",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "299"
+        },
+        {
+          "date": "02-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "80",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "649.02",
+          "storage_tmc": "4.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "299"
+        },
+        {
+          "date": "03-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "80",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "648.88",
+          "storage_tmc": "4.48",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "299"
+        },
+        {
+          "date": "04-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "80",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "648.72",
+          "storage_tmc": "4.45",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "299"
+        },
+        {
+          "date": "05-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "100",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "648.59",
+          "storage_tmc": "4.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "319"
+        },
+        {
+          "date": "06-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "140",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "648.43",
+          "storage_tmc": "4.39",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "359"
+        },
+        {
+          "date": "07-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "140",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "648.26",
+          "storage_tmc": "4.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "359"
+        },
+        {
+          "date": "08-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "100",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "648.06",
+          "storage_tmc": "4.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "319"
+        },
+        {
+          "date": "09-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "100",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "647.87",
+          "storage_tmc": "4.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "319"
+        },
+        {
+          "date": "10-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "120",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "647.67",
+          "storage_tmc": "4.25",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "339"
+        },
+        {
+          "date": "11-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "100",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "647.54",
+          "storage_tmc": "4.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "319"
+        },
+        {
+          "date": "12-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "100",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "647.44",
+          "storage_tmc": "4.20",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "319"
+        },
+        {
+          "date": "13-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "100",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "647.28",
+          "storage_tmc": "4.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "319"
+        },
+        {
+          "date": "14-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "100",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "647.11",
+          "storage_tmc": "4.13",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "319"
+        },
+        {
+          "date": "15-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "646.92",
+          "storage_tmc": "4.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "16-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "646.72",
+          "storage_tmc": "4.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "17-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "646.52",
+          "storage_tmc": "4.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "18-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "646.33",
+          "storage_tmc": "3.98",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "19-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "646.16",
+          "storage_tmc": "3.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "20-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "646.03",
+          "storage_tmc": "3.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "21-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "645.87",
+          "storage_tmc": "3.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "22-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "645.70",
+          "storage_tmc": "3.84",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "23-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "645.54",
+          "storage_tmc": "3.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "24-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "645.41",
+          "storage_tmc": "3.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "25-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "645.28",
+          "storage_tmc": "3.75",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "26-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "645.11",
+          "storage_tmc": "3.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "27-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-",
+            "Evaporation Losses": "55",
+            "Rtpp": "36",
+            "South Canal": "100",
+            "North Canal": "150",
+            "Drinking": "28",
+            "Spillway": "0"
+          },
+          "level_ft": "644.95",
+          "storage_tmc": "3.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "28-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55",
+            "Evaporation Losses": "-",
+            "Rtpp": "-",
+            "South Canal": "-",
+            "North Canal": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "644.78",
+          "storage_tmc": "3.66",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "29-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55",
+            "Evaporation Losses": "-",
+            "Rtpp": "-",
+            "South Canal": "-",
+            "North Canal": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "644.59",
+          "storage_tmc": "3.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "30-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55",
+            "Evaporation Losses": "-",
+            "Rtpp": "-",
+            "South Canal": "-",
+            "North Canal": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "644.42",
+          "storage_tmc": "3.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "31-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55",
+            "Evaporation Losses": "-",
+            "Rtpp": "-",
+            "South Canal": "-",
+            "North Canal": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "644.42",
+          "storage_tmc": "3.57",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "01-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "644.09",
+          "storage_tmc": "3.54",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "02-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "643.93",
+          "storage_tmc": "3.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "03-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "643.77",
+          "storage_tmc": "3.49",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "04-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "100",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "643.60",
+          "storage_tmc": "3.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "05-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-"
+          },
+          "level_ft": "643.44",
+          "storage_tmc": "3.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "06-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-"
+          },
+          "level_ft": "643.27",
+          "storage_tmc": "3.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "07-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "-",
+            "Mylavaram(pennar) Reservoir-rtpp": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "-",
+            "Mylavaram(pennar) Reservoir-drinking": "-",
+            "Mylavaram(pennar) Reservoir-spillway": "-",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "-"
+          },
+          "level_ft": "643.11",
+          "storage_tmc": "3.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "08-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "642.95",
+          "storage_tmc": "3.35",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "09-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "642.78",
+          "storage_tmc": "3.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "10-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "642.62",
+          "storage_tmc": "3.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "11-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "642.45",
+          "storage_tmc": "3.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "12-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "642.32",
+          "storage_tmc": "3.24",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "13-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "642.19",
+          "storage_tmc": "3.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "14-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.99",
+          "storage_tmc": "3.18",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "15-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.90",
+          "storage_tmc": "3.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "16-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.83",
+          "storage_tmc": "3.15",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "17-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.70",
+          "storage_tmc": "3.13",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "18-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.60",
+          "storage_tmc": "3.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "349"
+        },
+        {
+          "date": "19-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.54",
+          "storage_tmc": "3.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "229"
+        },
+        {
+          "date": "20-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.47",
+          "storage_tmc": "3.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "269"
+        },
+        {
+          "date": "21-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.37",
+          "storage_tmc": "3.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "22-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.27",
+          "storage_tmc": "3.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "369"
+        },
+        {
+          "date": "23-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.14",
+          "storage_tmc": "3.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "24-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "641.01",
+          "storage_tmc": "3.00",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "25-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.91",
+          "storage_tmc": "2.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "399"
+        },
+        {
+          "date": "26-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.78",
+          "storage_tmc": "2.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "27-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.68",
+          "storage_tmc": "2.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "28-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.58",
+          "storage_tmc": "2.93",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "01-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.49",
+          "storage_tmc": "2.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "02-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.39",
+          "storage_tmc": "2.89",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "03-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.29",
+          "storage_tmc": "2.87",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "04-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.19",
+          "storage_tmc": "2.85",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "05-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "640.09",
+          "storage_tmc": "2.84",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "06-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "639.99",
+          "storage_tmc": "2.82",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "07-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "639.90",
+          "storage_tmc": "2.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "429"
+        },
+        {
+          "date": "08-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "639.70",
+          "storage_tmc": "2.77",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "479"
+        },
+        {
+          "date": "09-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0"
+          },
+          "level_ft": "639.37",
+          "storage_tmc": "2.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "479"
+        },
+        {
+          "date": "15-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "290",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "170",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.91",
+          "storage_tmc": "2.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "16-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "290",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "170",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.61",
+          "storage_tmc": "2.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "17-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "100",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.29",
+          "storage_tmc": "2.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "379"
+        },
+        {
+          "date": "18-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "100",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.15",
+          "storage_tmc": "2.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "379"
+        },
+        {
+          "date": "19-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "100",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.02",
+          "storage_tmc": "2.24",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "379"
+        },
+        {
+          "date": "20-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "100",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "635.83",
+          "storage_tmc": "2.21",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "379"
+        },
+        {
+          "date": "21-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "635.70",
+          "storage_tmc": "2.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "22-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "635.30",
+          "storage_tmc": "2.13",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "23-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "634.97",
+          "storage_tmc": "2.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "24-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "634.71",
+          "storage_tmc": "2.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "25-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "200",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "634.45",
+          "storage_tmc": "2.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "479"
+        },
+        {
+          "date": "26-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "634.45",
+          "storage_tmc": "1.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "27-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "-",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.86",
+          "storage_tmc": "1.95",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "28-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "2,500",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "634.91",
+          "storage_tmc": "2.07",
+          "inflow_cusecs": "2,500",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "29-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "2,500",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "635.73",
+          "storage_tmc": "2.19",
+          "inflow_cusecs": "2,500",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "30-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "5,000",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "635.73",
+          "storage_tmc": "2.53",
+          "inflow_cusecs": "5,000",
+          "outflow_cusecs": "579"
+        },
+        {
+          "date": "31-03-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-north Canal": "300",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "5,000",
+            "Mylavaram(pennar) Reservoir-south Canal": "160",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "640.45",
+          "storage_tmc": "2.90",
+          "inflow_cusecs": "5,000",
+          "outflow_cusecs": "579"
+        }
+      ],
+      "no_data": [
+        "10-03-2026",
+        "11-03-2026",
+        "12-03-2026",
+        "13-03-2026",
+        "14-03-2026"
+      ]
     }
   }
 }
