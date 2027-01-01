@@ -5151,6 +5151,1434 @@
         }
       ],
       "no_data": []
+    },
+    "Chitravathi": {
+      "search": "Chitravati Balancing Reservoir",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "50",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.21",
+          "storage_tmc": "9.30",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "02-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.11",
+          "storage_tmc": "9.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "03-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.08",
+          "storage_tmc": "9.25",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "04-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.04",
+          "storage_tmc": "9.24",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "05-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "975.01",
+          "storage_tmc": "9.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "06-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.98",
+          "storage_tmc": "9.21",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "07-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.94",
+          "storage_tmc": "9.21",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "08-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.91",
+          "storage_tmc": "9.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "09-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.87",
+          "storage_tmc": "9.18",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "10-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "140",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.83",
+          "storage_tmc": "9.17",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "11-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "140",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.81",
+          "storage_tmc": "9.17",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "12-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "140",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.75",
+          "storage_tmc": "9.13",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "13-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "140",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.71",
+          "storage_tmc": "9.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "180"
+        },
+        {
+          "date": "14-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.10",
+          "storage_tmc": "9.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "15-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.10",
+          "storage_tmc": "9.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "16-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.10",
+          "storage_tmc": "9.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "17-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.55",
+          "storage_tmc": "9.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "18-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.52",
+          "storage_tmc": "9.04",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "19-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.48",
+          "storage_tmc": "9.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "20-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.45",
+          "storage_tmc": "9.02",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "21-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.42",
+          "storage_tmc": "9.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "22-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "Ucil": "2",
+            "Rmc": "50",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.39",
+          "storage_tmc": "9.00",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "90"
+        },
+        {
+          "date": "23-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "Ucil": "2",
+            "Rmc": "50",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.32",
+          "storage_tmc": "8.98",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "90"
+        },
+        {
+          "date": "24-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "Ucil": "2",
+            "Rmc": "50",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.29",
+          "storage_tmc": "8.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "90"
+        },
+        {
+          "date": "25-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "Ucil": "2",
+            "Rmc": "40",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.29",
+          "storage_tmc": "8.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "26-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "Ucil": "2",
+            "Rmc": "40",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.22",
+          "storage_tmc": "8.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "27-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "Ucil": "2",
+            "Rmc": "40",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "974.22",
+          "storage_tmc": "8.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "28-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "40",
+            "Ucil": "-",
+            "Rmc": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "974.22",
+          "storage_tmc": "8.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "29-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "40",
+            "Ucil": "-",
+            "Rmc": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "971.83",
+          "storage_tmc": "8.93",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "30-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "40",
+            "Ucil": "-",
+            "Rmc": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "974.16",
+          "storage_tmc": "8.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "31-01-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "40",
+            "Ucil": "-",
+            "Rmc": "-",
+            "Drinking": "-",
+            "Spillway": "-"
+          },
+          "level_ft": "974.12",
+          "storage_tmc": "8.91",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "01-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "40"
+          },
+          "level_ft": "974.09",
+          "storage_tmc": "8.90",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "02-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "40"
+          },
+          "level_ft": "974.06",
+          "storage_tmc": "8.89",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "03-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "40"
+          },
+          "level_ft": "973.99",
+          "storage_tmc": "8.87",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "05-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-"
+          },
+          "level_ft": "973.89",
+          "storage_tmc": "8.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "06-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-"
+          },
+          "level_ft": "973.89",
+          "storage_tmc": "8.83",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "07-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "River Sluice": "0",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-"
+          },
+          "level_ft": "973.83",
+          "storage_tmc": "8.82",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "08-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-inflow_split": "-",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "River Sluice": "0"
+          },
+          "level_ft": "973.83",
+          "storage_tmc": "8.81",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "09-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-inflow_split": "-",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "River Sluice": "0"
+          },
+          "level_ft": "973.80",
+          "storage_tmc": "8.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "10-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-inflow_split": "-",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "River Sluice": "0"
+          },
+          "level_ft": "973.76",
+          "storage_tmc": "8.79",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "80"
+        },
+        {
+          "date": "11-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-inflow_split": "-",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "River Sluice": "0"
+          },
+          "level_ft": "973.66",
+          "storage_tmc": "8.76",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "12-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-inflow_split": "-",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "River Sluice": "0"
+          },
+          "level_ft": "973.60",
+          "storage_tmc": "8.74",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "240"
+        },
+        {
+          "date": "13-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-inflow_split": "-",
+            "Chitravati Balancing Reservoir-drinking": "-",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "-",
+            "Chitravati Balancing Reservoir-spillway": "-",
+            "Chitravati Balancing Reservoir-ucil": "-",
+            "Chitravati Balancing Reservoir-rmc": "-",
+            "River Sluice": "0"
+          },
+          "level_ft": "973.53",
+          "storage_tmc": "8.71",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "240"
+        },
+        {
+          "date": "14-02-2026",
+          "releases": {
+            "Inflow": "-",
+            "Inflow From Catchment": "-",
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260",
+            "River Sluice": "-"
+          },
+          "level_ft": "973.47",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "15-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "973.47",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "16-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "973.34",
+          "storage_tmc": "8.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "17-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "973.34",
+          "storage_tmc": "8.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "18-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "280"
+          },
+          "level_ft": "973.12",
+          "storage_tmc": "8.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "19-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "973.11",
+          "storage_tmc": "8.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "20-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "973.01",
+          "storage_tmc": "8.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "21-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "270"
+          },
+          "level_ft": "972.91",
+          "storage_tmc": "8.51",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "310"
+        },
+        {
+          "date": "22-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "280"
+          },
+          "level_ft": "972.81",
+          "storage_tmc": "8.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "23-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "280"
+          },
+          "level_ft": "972.81",
+          "storage_tmc": "8.44",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "24-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "280"
+          },
+          "level_ft": "972.65",
+          "storage_tmc": "8.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "25-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "280"
+          },
+          "level_ft": "972.55",
+          "storage_tmc": "8.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "26-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "280"
+          },
+          "level_ft": "972.48",
+          "storage_tmc": "8.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "27-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "280"
+          },
+          "level_ft": "972.38",
+          "storage_tmc": "8.33",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "28-02-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "160"
+          },
+          "level_ft": "972.29",
+          "storage_tmc": "8.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "200"
+        },
+        {
+          "date": "01-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "250"
+          },
+          "level_ft": "972.19",
+          "storage_tmc": "8.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "290"
+        },
+        {
+          "date": "02-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "250"
+          },
+          "level_ft": "972.08",
+          "storage_tmc": "8.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "290"
+        },
+        {
+          "date": "03-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "250"
+          },
+          "level_ft": "971.99",
+          "storage_tmc": "8.20",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "290"
+        },
+        {
+          "date": "04-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "250"
+          },
+          "level_ft": "971.93",
+          "storage_tmc": "8.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "290"
+        },
+        {
+          "date": "05-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "250"
+          },
+          "level_ft": "971.83",
+          "storage_tmc": "8.15",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "290"
+        },
+        {
+          "date": "06-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "971.73",
+          "storage_tmc": "8.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "07-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "971.63",
+          "storage_tmc": "8.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "08-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "971.56",
+          "storage_tmc": "8.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "09-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "971.47",
+          "storage_tmc": "8.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "10-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "971.37",
+          "storage_tmc": "7.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "11-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "260"
+          },
+          "level_ft": "971.27",
+          "storage_tmc": "7.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "300"
+        },
+        {
+          "date": "12-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "180"
+          },
+          "level_ft": "971.17",
+          "storage_tmc": "7.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "14-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "180"
+          },
+          "level_ft": "971.04",
+          "storage_tmc": "7.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "15-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "180"
+          },
+          "level_ft": "970.91",
+          "storage_tmc": "7.85",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "16-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "970.84",
+          "storage_tmc": "7.82",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "17-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "330"
+          },
+          "level_ft": "970.71",
+          "storage_tmc": "7.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "370"
+        },
+        {
+          "date": "18-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "350"
+          },
+          "level_ft": "970.58",
+          "storage_tmc": "7.74",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "390"
+        },
+        {
+          "date": "19-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "970.51",
+          "storage_tmc": "7.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "20-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "970.42",
+          "storage_tmc": "7.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "21-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "970.35",
+          "storage_tmc": "7.66",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "22-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "50",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "970.29",
+          "storage_tmc": "7.64",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "23-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "50",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "970.22",
+          "storage_tmc": "7.63",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "24-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "50",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "970.15",
+          "storage_tmc": "7.61",
+          "inflow_cusecs": "50",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "25-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "970.06",
+          "storage_tmc": "7.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "26-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "969.99",
+          "storage_tmc": "7.55",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "27-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "969.89",
+          "storage_tmc": "7.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "28-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "969.79",
+          "storage_tmc": "7.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "29-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "969.69",
+          "storage_tmc": "7.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "30-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "969.60",
+          "storage_tmc": "7.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        },
+        {
+          "date": "31-03-2026",
+          "releases": {
+            "Chitravati Balancing Reservoir-inflow_split": "0",
+            "Chitravati Balancing Reservoir-drinking": "38",
+            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
+            "Chitravati Balancing Reservoir-spillway": "0",
+            "Chitravati Balancing Reservoir-ucil": "2",
+            "Chitravati Balancing Reservoir-rmc": "290"
+          },
+          "level_ft": "969.50",
+          "storage_tmc": "7.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "330"
+        }
+      ],
+      "no_data": [
+        "04-02-2026",
+        "13-03-2026"
+      ]
     }
   }
 }
