@@ -5698,6 +5698,1302 @@
         }
       ],
       "no_data": []
+    },
+    "Chitravathi": {
+      "search": "Chitravati Balancing Reservoir",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "190",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "966.54",
+          "storage_tmc": "6.53",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "02-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "190",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "966.70",
+          "storage_tmc": "6.57",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "03-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "190",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "966.86",
+          "storage_tmc": "6.62",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "04-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "190",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "967.22",
+          "storage_tmc": "6.72",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "05-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "190",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "967.52",
+          "storage_tmc": "6.81",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "06-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "190",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "967.85",
+          "storage_tmc": "6.90",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "07-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "190",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "968.18",
+          "storage_tmc": "7.01",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "08-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "190",
+            "Spillway": "0"
+          },
+          "level_ft": "968.50",
+          "storage_tmc": "7.11",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "09-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "190",
+            "Spillway": "0"
+          },
+          "level_ft": "968.83",
+          "storage_tmc": "7.21",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "10-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "190",
+            "Spillway": "0"
+          },
+          "level_ft": "969.00",
+          "storage_tmc": "7.26",
+          "inflow_cusecs": "940",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "11-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "190",
+            "Spillway": "0"
+          },
+          "level_ft": "969.16",
+          "storage_tmc": "7.31",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "12-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "190",
+            "Spillway": "0"
+          },
+          "level_ft": "969.32",
+          "storage_tmc": "7.37",
+          "inflow_cusecs": "1,410",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "13-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "190",
+            "Spillway": "0"
+          },
+          "level_ft": "968.16",
+          "storage_tmc": "7.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "230"
+        },
+        {
+          "date": "14-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "100",
+            "Spillway": "0"
+          },
+          "level_ft": "969.09",
+          "storage_tmc": "7.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "15-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "969.03",
+          "storage_tmc": "7.27",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "16-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "969.03",
+          "storage_tmc": "7.27",
+          "inflow_cusecs": "170",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "17-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "969.03",
+          "storage_tmc": "7.27",
+          "inflow_cusecs": "170",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "18-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "96.16",
+          "storage_tmc": "7.31",
+          "inflow_cusecs": "241",
+          "outflow_cusecs": "40",
+          "out_of_range": true
+        },
+        {
+          "date": "19-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "969.32",
+          "storage_tmc": "7.37",
+          "inflow_cusecs": "590",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "20-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "969.49",
+          "storage_tmc": "7.42",
+          "inflow_cusecs": "590",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "21-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "969.65",
+          "storage_tmc": "7.46",
+          "inflow_cusecs": "589",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "22-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "969.82",
+          "storage_tmc": "7.52",
+          "inflow_cusecs": "590",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "23-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "971.62",
+          "storage_tmc": "8.09",
+          "inflow_cusecs": "6,623",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "24-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "972.18",
+          "storage_tmc": "8.28",
+          "inflow_cusecs": "2,164",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "25-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "972.60",
+          "storage_tmc": "8.42",
+          "inflow_cusecs": "1,643",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "26-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "0",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "972.60",
+          "storage_tmc": "8.42",
+          "inflow_cusecs": "1,643",
+          "outflow_cusecs": "40"
+        },
+        {
+          "date": "27-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "972.97",
+          "storage_tmc": "8.54",
+          "inflow_cusecs": "127",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "28-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.13",
+          "storage_tmc": "8.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "29-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.26",
+          "storage_tmc": "8.63",
+          "inflow_cusecs": "630",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "30-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.36",
+          "storage_tmc": "8.67",
+          "inflow_cusecs": "340",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "31-10-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.39",
+          "storage_tmc": "8.68",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "01-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "100",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.43",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "140"
+        },
+        {
+          "date": "02-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.42",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "03-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.42",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "04-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.42",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "05-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.42",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "06-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.42",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "07-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.49",
+          "storage_tmc": "8.71",
+          "inflow_cusecs": "253",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "08-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.56",
+          "storage_tmc": "8.78",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "09-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.56",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "10-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.59",
+          "storage_tmc": "8.74",
+          "inflow_cusecs": "128",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "11-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.56",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "12-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.52",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "13-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.49",
+          "storage_tmc": "8.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "14-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.49",
+          "storage_tmc": "8.72",
+          "inflow_cusecs": "230",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "15-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.52",
+          "storage_tmc": "8.72",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "16-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.56",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "127",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "17-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.59",
+          "storage_tmc": "8.75",
+          "inflow_cusecs": "128",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "18-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.59",
+          "storage_tmc": "8.75",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "19-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.59",
+          "storage_tmc": "8.75",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "20-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.59",
+          "storage_tmc": "8.75",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "21-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "180",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.59",
+          "storage_tmc": "8.75",
+          "inflow_cusecs": "235",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "22-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "180",
+            "Spillway": "0"
+          },
+          "level_ft": "973.55",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "23-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "180",
+            "Spillway": "0"
+          },
+          "level_ft": "973.55",
+          "storage_tmc": "8.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "24-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "180",
+            "Spillway": "0"
+          },
+          "level_ft": "973.54",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "220"
+        },
+        {
+          "date": "25-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "280",
+            "Spillway": "0"
+          },
+          "level_ft": "973.54",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "280",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "26-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "280",
+            "Spillway": "0"
+          },
+          "level_ft": "973.52",
+          "storage_tmc": "8.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "27-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "280",
+            "Spillway": "0"
+          },
+          "level_ft": "973.47",
+          "storage_tmc": "8.65",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "28-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Drinking": "38",
+            "Rmc": "280",
+            "Spillway": "0"
+          },
+          "level_ft": "973.42",
+          "storage_tmc": "8.64",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "29-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "280",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.26",
+          "storage_tmc": "8.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "30-11-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "280",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.09",
+          "storage_tmc": "8.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "01-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "280",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.03",
+          "storage_tmc": "8.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "02-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "280",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "972.97",
+          "storage_tmc": "8.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "320"
+        },
+        {
+          "date": "03-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.10",
+          "storage_tmc": "8.58",
+          "inflow_cusecs": "520",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "04-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.06",
+          "storage_tmc": "8.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "05-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.10",
+          "storage_tmc": "8.58",
+          "inflow_cusecs": "180",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "06-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.10",
+          "storage_tmc": "8.58",
+          "inflow_cusecs": "180",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "07-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.26",
+          "storage_tmc": "8.64",
+          "inflow_cusecs": "600",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "08-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.43",
+          "storage_tmc": "8.69",
+          "inflow_cusecs": "630",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "09-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.52",
+          "storage_tmc": "8.72",
+          "inflow_cusecs": "254",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "10-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.56",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "11-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.59",
+          "storage_tmc": "8.80",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "12-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.62",
+          "storage_tmc": "8.81",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "13-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.62",
+          "storage_tmc": "8.81",
+          "inflow_cusecs": "185",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "14-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.62",
+          "storage_tmc": "8.81",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "15-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.59",
+          "storage_tmc": "8.80",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "16-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.56",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "17-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.52",
+          "storage_tmc": "8.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "18-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "130",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.52",
+          "storage_tmc": "8.67",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "170"
+        },
+        {
+          "date": "19-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.49",
+          "storage_tmc": "8.64",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "20-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.46",
+          "storage_tmc": "8.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "21-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.44",
+          "storage_tmc": "8.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "22-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.43",
+          "storage_tmc": "8.63",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "23-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.42",
+          "storage_tmc": "8.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "24-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.39",
+          "storage_tmc": "8.59",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "25-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.36",
+          "storage_tmc": "8.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "26-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.31",
+          "storage_tmc": "8.57",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "27-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.29",
+          "storage_tmc": "8.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "28-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.52",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "1,903",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "29-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.56",
+          "storage_tmc": "8.74",
+          "inflow_cusecs": "125",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "30-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.52",
+          "storage_tmc": "8.73",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        },
+        {
+          "date": "31-12-2024",
+          "releases": {
+            "River Sluice": "0",
+            "Ucil": "2",
+            "Rmc": "80",
+            "Drinking": "38",
+            "Spillway": "0"
+          },
+          "level_ft": "973.49",
+          "storage_tmc": "8.72",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
+        }
+      ],
+      "no_data": []
     }
   }
 }
