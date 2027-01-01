@@ -6453,937 +6453,1556 @@
       "clicked": true,
       "days": [
         {
+          "date": "01-10-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "0",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "630.48",
+          "storage_tmc": "1.48",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "169"
+        },
+        {
+          "date": "02-10-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "0",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "630.38",
+          "storage_tmc": "1.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "169"
+        },
+        {
+          "date": "03-10-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "0",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "630.18",
+          "storage_tmc": "1.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "169"
+        },
+        {
+          "date": "04-10-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "100",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "629.92",
+          "storage_tmc": "1.48",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "269"
+        },
+        {
+          "date": "05-10-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "100",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "629.66",
+          "storage_tmc": "1.45",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "269"
+        },
+        {
           "date": "06-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "100",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.65",
-          "storage_tmc": "3.33",
+          "level_ft": "629.46",
+          "storage_tmc": "1.43",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "269"
         },
         {
           "date": "07-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "100",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.62",
-          "storage_tmc": "3.33",
+          "level_ft": "629.23",
+          "storage_tmc": "1.41",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "269"
         },
         {
           "date": "08-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.58",
-          "storage_tmc": "3.32",
+          "level_ft": "629.07",
+          "storage_tmc": "1.39",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "219"
         },
         {
           "date": "09-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.55",
-          "storage_tmc": "3.31",
+          "level_ft": "628.94",
+          "storage_tmc": "1.38",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "219"
         },
         {
           "date": "10-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.52",
-          "storage_tmc": "3.31",
+          "level_ft": "628.81",
+          "storage_tmc": "1.36",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "219"
         },
         {
           "date": "11-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.49",
-          "storage_tmc": "3.30",
+          "level_ft": "628.67",
+          "storage_tmc": "1.35",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "219"
         },
         {
           "date": "12-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.45",
-          "storage_tmc": "3.30",
+          "level_ft": "628.54",
+          "storage_tmc": "1.34",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "219"
         },
         {
           "date": "13-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.39",
-          "storage_tmc": "3.29",
+          "level_ft": "628.41",
+          "storage_tmc": "1.33",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "219"
         },
         {
           "date": "14-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "50",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "50",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.36",
-          "storage_tmc": "3.28",
+          "level_ft": "628.28",
+          "storage_tmc": "1.31",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "219"
         },
         {
           "date": "15-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.32",
-          "storage_tmc": "3.27",
+          "level_ft": "628.12",
+          "storage_tmc": "1.30",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "16-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.29",
-          "storage_tmc": "3.27",
+          "level_ft": "628.02",
+          "storage_tmc": "1.29",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "17-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.26",
-          "storage_tmc": "3.26",
+          "level_ft": "627.89",
+          "storage_tmc": "1.28",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "18-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.19",
-          "storage_tmc": "3.25",
+          "level_ft": "627.79",
+          "storage_tmc": "1.27",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "19-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.16",
-          "storage_tmc": "3.24",
+          "level_ft": "627.69",
+          "storage_tmc": "1.26",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "20-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.09",
-          "storage_tmc": "3.23",
+          "level_ft": "627.56",
+          "storage_tmc": "1.24",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "21-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "-",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.09",
-          "storage_tmc": "3.23",
+          "level_ft": "627.56",
+          "storage_tmc": "1.24",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "22-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.03",
-          "storage_tmc": "3.22",
+          "level_ft": "627.26",
+          "storage_tmc": "1.21",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "23-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "953.00",
-          "storage_tmc": "3.21",
+          "level_ft": "627.07",
+          "storage_tmc": "1.19",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "24-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.97",
-          "storage_tmc": "3.21",
+          "level_ft": "626.90",
+          "storage_tmc": "1.18",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "25-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.94",
-          "storage_tmc": "3.20",
+          "level_ft": "626.77",
+          "storage_tmc": "1.16",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "26-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.90",
-          "storage_tmc": "3.19",
+          "level_ft": "626.64",
+          "storage_tmc": "1.15",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "27-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.87",
-          "storage_tmc": "3.19",
+          "level_ft": "626.44",
+          "storage_tmc": "1.13",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "28-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.80",
-          "storage_tmc": "3.18",
+          "level_ft": "626.38",
+          "storage_tmc": "1.12",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "29-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.77",
-          "storage_tmc": "3.17",
+          "level_ft": "626.25",
+          "storage_tmc": "1.11",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "30-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.74",
-          "storage_tmc": "3.16",
+          "level_ft": "626.12",
+          "storage_tmc": "1.10",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "31-10-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "15",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.71",
-          "storage_tmc": "3.16",
+          "level_ft": "625.98",
+          "storage_tmc": "1.09",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "189"
         },
         {
           "date": "01-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "40",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.67",
-          "storage_tmc": "3.15",
+          "level_ft": "625.79",
+          "storage_tmc": "1.07",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "214"
         },
         {
           "date": "02-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "40",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.63",
-          "storage_tmc": "3.15",
+          "level_ft": "625.49",
+          "storage_tmc": "1.04",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "214"
         },
         {
           "date": "03-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "40",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.63",
-          "storage_tmc": "3.15",
+          "level_ft": "625.46",
+          "storage_tmc": "1.03",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "214"
         },
         {
           "date": "04-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "20",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.57",
-          "storage_tmc": "3.13",
+          "level_ft": "625.33",
+          "storage_tmc": "1.02",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "194"
+        },
+        {
+          "date": "05-11-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "20",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "625.20",
+          "storage_tmc": "1.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "194"
         },
         {
           "date": "06-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "20",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.47",
-          "storage_tmc": "3.12",
+          "level_ft": "625.03",
+          "storage_tmc": "0.99",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "194"
         },
         {
           "date": "07-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "20",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.44",
-          "storage_tmc": "3.11",
+          "level_ft": "624.87",
+          "storage_tmc": "0.98",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "194"
         },
         {
           "date": "08-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "20",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.41",
-          "storage_tmc": "3.10",
+          "level_ft": "624.67",
+          "storage_tmc": "0.96",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "194"
         },
         {
           "date": "09-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "20",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.37",
-          "storage_tmc": "3.10",
+          "level_ft": "624.48",
+          "storage_tmc": "0.94",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "194"
         },
         {
           "date": "10-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "80",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.33",
-          "storage_tmc": "3.09",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "624.51",
+          "storage_tmc": "0.95",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "254"
         },
         {
           "date": "11-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "80",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.30",
-          "storage_tmc": "3.08",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "624.44",
+          "storage_tmc": "0.94",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "254"
         },
         {
           "date": "12-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "120",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.27",
-          "storage_tmc": "3.08",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "624.34",
+          "storage_tmc": "0.93",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "294"
         },
         {
           "date": "13-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "180",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.24",
-          "storage_tmc": "3.07",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "624.11",
+          "storage_tmc": "0.91",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "354"
         },
         {
           "date": "14-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "180",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.24",
-          "storage_tmc": "3.07",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "623.85",
+          "storage_tmc": "0.90",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "354"
         },
         {
           "date": "15-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "180",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.15",
-          "storage_tmc": "3.05",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "623.62",
+          "storage_tmc": "0.90",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "354"
         },
         {
           "date": "16-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "180",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.12",
-          "storage_tmc": "3.05",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "623.36",
+          "storage_tmc": "0.85",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "354"
         },
         {
           "date": "17-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "180",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.08",
-          "storage_tmc": "3.04",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "623.10",
+          "storage_tmc": "0.83",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "354"
         },
         {
           "date": "18-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "180",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "250",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "952.01",
-          "storage_tmc": "3.03",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "622.83",
+          "storage_tmc": "0.81",
+          "inflow_cusecs": "250",
+          "outflow_cusecs": "354"
         },
         {
           "date": "19-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "80",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "5,000",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.98",
-          "storage_tmc": "3.02",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "622.67",
+          "storage_tmc": "0.80",
+          "inflow_cusecs": "5,000",
+          "outflow_cusecs": "254"
         },
         {
           "date": "20-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "80",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "5,000",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.95",
-          "storage_tmc": "3.02",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "625.98",
+          "storage_tmc": "1.09",
+          "inflow_cusecs": "5,000",
+          "outflow_cusecs": "254"
         },
         {
           "date": "21-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "80",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "5,000",
+            "Mylavaram(pennar) Reservoir-south Canal": "55",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.91",
-          "storage_tmc": "3.01",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "629.07",
+          "storage_tmc": "1.39",
+          "inflow_cusecs": "5,000",
+          "outflow_cusecs": "254"
         },
         {
           "date": "22-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "631.69",
+            "Mylavaram(pennar) Reservoir-north Canal": "80",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "5,000",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.88",
-          "storage_tmc": "3.00",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "level_ft": "632.00",
+          "storage_tmc": "1.40",
+          "inflow_cusecs": "5,631.69",
+          "outflow_cusecs": "269"
         },
         {
           "date": "23-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "631.69",
+            "Mylavaram(pennar) Reservoir-north Canal": "80",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "5,000",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.81",
-          "storage_tmc": "2.99",
+          "level_ft": "636.81",
+          "storage_tmc": "2.35",
+          "inflow_cusecs": "5,631.69",
+          "outflow_cusecs": "269"
+        },
+        {
+          "date": "24-11-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "120",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "1,400",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "300",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "639.11",
+          "storage_tmc": "2.69",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "609"
+        },
+        {
+          "date": "25-11-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "120",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "1,400",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "300",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "639.24",
+          "storage_tmc": "2.71",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "609"
+        },
+        {
+          "date": "26-11-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "120",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "1,400",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "300",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "639.60",
+          "storage_tmc": "2.76",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "609"
+        },
+        {
+          "date": "27-11-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "120",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "1,400",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "350",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "640.26",
+          "storage_tmc": "2.87",
+          "inflow_cusecs": "1,400",
+          "outflow_cusecs": "659"
+        },
+        {
+          "date": "28-11-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "120",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "350",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "640.72",
+          "storage_tmc": "2.94",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "659"
         },
         {
           "date": "29-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "120",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "350",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.58",
-          "storage_tmc": "2.94",
+          "level_ft": "640.26",
+          "storage_tmc": "2.87",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "659"
         },
         {
           "date": "30-11-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "120",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "400",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.55",
-          "storage_tmc": "2.94",
+          "level_ft": "639.76",
+          "storage_tmc": "2.78",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "709"
         },
         {
           "date": "01-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "400",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.49",
-          "storage_tmc": "2.93",
+          "level_ft": "639.50",
+          "storage_tmc": "2.75",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "619"
         },
         {
           "date": "02-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.46",
-          "storage_tmc": "2.93",
+          "level_ft": "639.01",
+          "storage_tmc": "2.68",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "819"
         },
         {
           "date": "03-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.43",
-          "storage_tmc": "2.92",
+          "level_ft": "638.55",
+          "storage_tmc": "2.61",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "819"
         },
         {
           "date": "04-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "130",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "951.40",
-          "storage_tmc": "2.92",
+          "level_ft": "638.09",
+          "storage_tmc": "2.55",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "819"
         },
         {
           "date": "05-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "950.34",
-          "storage_tmc": "2.75",
+          "level_ft": "637.80",
+          "storage_tmc": "2.50",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "719"
+        },
+        {
+          "date": "06-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "637.40",
+          "storage_tmc": "2.44",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "719"
+        },
+        {
+          "date": "07-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "637.30",
+          "storage_tmc": "2.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "719"
+        },
+        {
+          "date": "08-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "637.20",
+          "storage_tmc": "2.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "719"
+        },
+        {
+          "date": "09-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "637.07",
+          "storage_tmc": "2.39",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "719"
+        },
+        {
+          "date": "10-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "500",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.88",
+          "storage_tmc": "2.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "719"
+        },
+        {
+          "date": "11-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "300",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.68",
+          "storage_tmc": "2.33",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "519"
+        },
+        {
+          "date": "12-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.48",
+          "storage_tmc": "2.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "339"
+        },
+        {
+          "date": "13-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "636.29",
+          "storage_tmc": "2.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "339"
+        },
+        {
+          "date": "15-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "635.89",
+          "storage_tmc": "2.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "339"
+        },
+        {
+          "date": "16-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "635.76",
+          "storage_tmc": "2.20",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "219"
         },
         {
           "date": "17-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "45",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "949.40",
-          "storage_tmc": "2.58",
+          "level_ft": "635.66",
+          "storage_tmc": "2.18",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "47"
+          "outflow_cusecs": "219"
         },
         {
           "date": "18-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "50",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "30",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "949.35",
-          "storage_tmc": "2.58",
+          "level_ft": "635.56",
+          "storage_tmc": "2.17",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "52"
+          "outflow_cusecs": "219"
         },
         {
           "date": "19-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "50",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "949.29",
-          "storage_tmc": "2.57",
+          "level_ft": "635.37",
+          "storage_tmc": "2.14",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "52"
+          "outflow_cusecs": "339"
         },
         {
           "date": "20-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "50",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "949.26",
-          "storage_tmc": "2.56",
+          "level_ft": "635.17",
+          "storage_tmc": "2.11",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "52"
+          "outflow_cusecs": "339"
         },
         {
           "date": "21-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "50",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "949.20",
-          "storage_tmc": "2.55",
+          "level_ft": "634.97",
+          "storage_tmc": "2.08",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "52"
+          "outflow_cusecs": "339"
         },
         {
           "date": "22-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "50",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "949.16",
-          "storage_tmc": "2.55",
+          "level_ft": "634.74",
+          "storage_tmc": "2.05",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "52"
+          "outflow_cusecs": "339"
         },
         {
           "date": "23-12-2026",
           "releases": {
-            "Chitravati Balancing Reservoir-inflow_split": "0",
-            "Chitravati Balancing Reservoir-drinking": "50",
-            "Chitravati Balancing Reservoir-inflow From Catchment": "0",
-            "Chitravati Balancing Reservoir-spillway": "0",
-            "Chitravati Balancing Reservoir-ucil": "2",
-            "Chitravati Balancing Reservoir-rmc": "0"
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
           },
-          "level_ft": "949.09",
-          "storage_tmc": "2.54",
+          "level_ft": "634.51",
+          "storage_tmc": "2.02",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "52"
+          "outflow_cusecs": "339"
+        },
+        {
+          "date": "24-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "150",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "634.25",
+          "storage_tmc": "2.00",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "339"
+        },
+        {
+          "date": "25-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "634.09",
+          "storage_tmc": "1.98",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "26-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.92",
+          "storage_tmc": "1.96",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "27-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.76",
+          "storage_tmc": "1.94",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "28-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.60",
+          "storage_tmc": "1.92",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "29-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.43",
+          "storage_tmc": "1.90",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "30-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.27",
+          "storage_tmc": "1.88",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Mylavaram(pennar) Reservoir-inflow From Catchment": "0",
+            "Mylavaram(pennar) Reservoir-north Canal": "35",
+            "Mylavaram(pennar) Reservoir-rtpp": "36",
+            "Mylavaram(pennar) Reservoir-inflow_split": "0",
+            "Mylavaram(pennar) Reservoir-south Canal": "70",
+            "Mylavaram(pennar) Reservoir-drinking": "28",
+            "Mylavaram(pennar) Reservoir-spillway": "0",
+            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+          },
+          "level_ft": "633.10",
+          "storage_tmc": "1.86",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "14-12-2026"
+      ]
     },
     "Brahmamsagar": {
       "search": "Brahmamsagar",
