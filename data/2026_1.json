@@ -13891,6 +13891,1484 @@
         }
       ],
       "no_data": []
+    },
+    "TGP SR-II": {
+      "search": "Subsidiary Reservoir -Ii",
+      "clicked": true,
+      "days": [
+        {
+          "date": "01-01-2026",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.29",
+          "storage_tmc": "1.76",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "1,704"
+        },
+        {
+          "date": "02-01-2026",
+          "releases": {
+            "Inflow": "10",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.23",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "03-01-2026",
+          "releases": {
+            "Inflow": "38",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.16",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "1,704"
+        },
+        {
+          "date": "04-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "10",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "719.09",
+          "storage_tmc": "1.75",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "05-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "35",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "718.96",
+          "storage_tmc": "1.74",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "79"
+        },
+        {
+          "date": "06-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "35",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "718.83",
+          "storage_tmc": "1.73",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "1,744"
+        },
+        {
+          "date": "07-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "35",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "718.70",
+          "storage_tmc": "1.72",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "1,744"
+        },
+        {
+          "date": "08-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "55",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "718.50",
+          "storage_tmc": "1.71",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "99"
+        },
+        {
+          "date": "09-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "50",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "718.34",
+          "storage_tmc": "1.71",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "94"
+        },
+        {
+          "date": "10-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "50",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "718.18",
+          "storage_tmc": "1.70",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "1,759"
+        },
+        {
+          "date": "11-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "50",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "718.01",
+          "storage_tmc": "1.69",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "1,759"
+        },
+        {
+          "date": "12-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "50",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "717.85",
+          "storage_tmc": "1.68",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "1,759"
+        },
+        {
+          "date": "13-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "50",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "717.68",
+          "storage_tmc": "1.67",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "1,759"
+        },
+        {
+          "date": "14-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "50",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "717.52",
+          "storage_tmc": "1.67",
+          "inflow_cusecs": "31",
+          "outflow_cusecs": "1,759"
+        },
+        {
+          "date": "15-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "50",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "29"
+          },
+          "level_ft": "717.35",
+          "storage_tmc": "1.66",
+          "inflow_cusecs": "25",
+          "outflow_cusecs": "1,759"
+        },
+        {
+          "date": "16-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "19"
+          },
+          "level_ft": "717.29",
+          "storage_tmc": "1.65",
+          "inflow_cusecs": "21",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "17-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "19"
+          },
+          "level_ft": "717.22",
+          "storage_tmc": "1.65",
+          "inflow_cusecs": "21",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "18-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "19"
+          },
+          "level_ft": "717.16",
+          "storage_tmc": "1.65",
+          "inflow_cusecs": "21",
+          "outflow_cusecs": "39"
+        },
+        {
+          "date": "19-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "5",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "19"
+          },
+          "level_ft": "717.09",
+          "storage_tmc": "1.65",
+          "inflow_cusecs": "21",
+          "outflow_cusecs": "1,704"
+        },
+        {
+          "date": "20-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "49",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "30"
+          },
+          "level_ft": "716.90",
+          "storage_tmc": "1.64",
+          "inflow_cusecs": "32",
+          "outflow_cusecs": "94"
+        },
+        {
+          "date": "21-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Irrigation": "49",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "30"
+          },
+          "level_ft": "716.77",
+          "storage_tmc": "1.63",
+          "inflow_cusecs": "32",
+          "outflow_cusecs": "1,759"
+        },
+        {
+          "date": "22-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Spbvr": "30",
+            "Irrigation": "49"
+          },
+          "level_ft": "716.60",
+          "storage_tmc": "1.62",
+          "inflow_cusecs": "32",
+          "outflow_cusecs": "94"
+        },
+        {
+          "date": "23-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Spbvr": "30",
+            "Irrigation": "49"
+          },
+          "level_ft": "716.44",
+          "storage_tmc": "1.61",
+          "inflow_cusecs": "32",
+          "outflow_cusecs": "1,759"
+        },
+        {
+          "date": "24-01-2026",
+          "releases": {
+            "Inflow": "25",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Spbvr": "24",
+            "Irrigation": "49"
+          },
+          "level_ft": "716.24",
+          "storage_tmc": "1.60",
+          "inflow_cusecs": "26",
+          "outflow_cusecs": "88"
+        },
+        {
+          "date": "25-01-2026",
+          "releases": {
+            "Inflow": "21",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Spbvr": "21",
+            "Irrigation": "49"
+          },
+          "level_ft": "716.09",
+          "storage_tmc": "1.59",
+          "inflow_cusecs": "26",
+          "outflow_cusecs": "85"
+        },
+        {
+          "date": "26-01-2026",
+          "releases": {
+            "Inflow": "21",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Spbvr": "21",
+            "Irrigation": "49"
+          },
+          "level_ft": "715.94",
+          "storage_tmc": "1.59",
+          "inflow_cusecs": "23",
+          "outflow_cusecs": "1,750"
+        },
+        {
+          "date": "27-01-2026",
+          "releases": {
+            "Inflow": "21",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Spbvr": "21",
+            "Irrigation": "49"
+          },
+          "level_ft": "715.80",
+          "storage_tmc": "1.58",
+          "inflow_cusecs": "23",
+          "outflow_cusecs": "1,750"
+        },
+        {
+          "date": "28-01-2026",
+          "releases": {
+            "Inflow": "21",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "49",
+            "Spbvr": "21",
+            "Irrigation": "-"
+          },
+          "level_ft": "715.65",
+          "storage_tmc": "1.57",
+          "inflow_cusecs": "23",
+          "outflow_cusecs": "1,750"
+        },
+        {
+          "date": "29-01-2026",
+          "releases": {
+            "Inflow": "21",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "49",
+            "Spbvr": "21",
+            "Irrigation": "-"
+          },
+          "level_ft": "715.50",
+          "storage_tmc": "1.57",
+          "inflow_cusecs": "23",
+          "outflow_cusecs": "1,750"
+        },
+        {
+          "date": "30-01-2026",
+          "releases": {
+            "Inflow": "21",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "49",
+            "Spbvr": "21",
+            "Irrigation": "-"
+          },
+          "level_ft": "715.35",
+          "storage_tmc": "1.56",
+          "inflow_cusecs": "21",
+          "outflow_cusecs": "85"
+        },
+        {
+          "date": "31-01-2026",
+          "releases": {
+            "Inflow": "21",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "49",
+            "Spbvr": "21",
+            "Irrigation": "-"
+          },
+          "level_ft": "715.21",
+          "storage_tmc": "1.55",
+          "inflow_cusecs": "21",
+          "outflow_cusecs": "85"
+        },
+        {
+          "date": "01-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14",
+            "Subsidiary Reservoir -Ii-irrigation": "15"
+          },
+          "level_ft": "715.12",
+          "storage_tmc": "1.55",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "44"
+        },
+        {
+          "date": "02-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14",
+            "Subsidiary Reservoir -Ii-irrigation": "15"
+          },
+          "level_ft": "715.04",
+          "storage_tmc": "1.54",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "1,709"
+        },
+        {
+          "date": "03-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14",
+            "Subsidiary Reservoir -Ii-irrigation": "15"
+          },
+          "level_ft": "714.96",
+          "storage_tmc": "1.54",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "44"
+        },
+        {
+          "date": "04-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14",
+            "Subsidiary Reservoir -Ii-irrigation": "32"
+          },
+          "level_ft": "714.88",
+          "storage_tmc": "1.53",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "1,726"
+        },
+        {
+          "date": "05-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14",
+            "Subsidiary Reservoir -Ii-irrigation": "-"
+          },
+          "level_ft": "714.73",
+          "storage_tmc": "1.53",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "1,726"
+        },
+        {
+          "date": "06-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14",
+            "Subsidiary Reservoir -Ii-irrigation": "-"
+          },
+          "level_ft": "714.62",
+          "storage_tmc": "1.52",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "1,726"
+        },
+        {
+          "date": "07-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14",
+            "Subsidiary Reservoir -Ii-irrigation": "-"
+          },
+          "level_ft": "714.24",
+          "storage_tmc": "1.52",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "61"
+        },
+        {
+          "date": "08-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "714.37",
+          "storage_tmc": "1.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "61"
+        },
+        {
+          "date": "09-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "714.27",
+          "storage_tmc": "1.51",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "1,726"
+        },
+        {
+          "date": "10-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "714.16",
+          "storage_tmc": "1.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,726"
+        },
+        {
+          "date": "11-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "714.04",
+          "storage_tmc": "1.50",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "61"
+        },
+        {
+          "date": "12-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "713.93",
+          "storage_tmc": "1.49",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "1,726"
+        },
+        {
+          "date": "13-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "713.81",
+          "storage_tmc": "1.49",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "61"
+        },
+        {
+          "date": "14-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "713.70",
+          "storage_tmc": "1.48",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "61"
+        },
+        {
+          "date": "15-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "14"
+          },
+          "level_ft": "713.59",
+          "storage_tmc": "1.48",
+          "inflow_cusecs": "16",
+          "outflow_cusecs": "61"
+        },
+        {
+          "date": "16-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.53",
+          "storage_tmc": "1.47",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "1,692"
+        },
+        {
+          "date": "17-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.48",
+          "storage_tmc": "1.47",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "27"
+        },
+        {
+          "date": "18-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.43",
+          "storage_tmc": "1.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "1,692"
+        },
+        {
+          "date": "19-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.38",
+          "storage_tmc": "1.47",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "27"
+        },
+        {
+          "date": "20-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.34",
+          "storage_tmc": "1.46",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "27"
+        },
+        {
+          "date": "21-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.29",
+          "storage_tmc": "1.46",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "27"
+        },
+        {
+          "date": "22-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.24",
+          "storage_tmc": "1.46",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "27"
+        },
+        {
+          "date": "23-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.19",
+          "storage_tmc": "1.46",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "27"
+        },
+        {
+          "date": "24-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.12",
+          "storage_tmc": "1.45",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "36"
+        },
+        {
+          "date": "25-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "713.06",
+          "storage_tmc": "1.46",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "1,701"
+        },
+        {
+          "date": "26-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "712.99",
+          "storage_tmc": "1.45",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "36"
+        },
+        {
+          "date": "27-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "712.93",
+          "storage_tmc": "1.44",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "1,701"
+        },
+        {
+          "date": "28-02-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "712.86",
+          "storage_tmc": "1.43",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "36"
+        },
+        {
+          "date": "01-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-inflow_split": "-",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "-",
+            "Subsidiary Reservoir -Ii-bund -D": "-",
+            "Subsidiary Reservoir -Ii-losses": "-",
+            "Subsidiary Reservoir -Ii-bund -C": "-",
+            "Subsidiary Reservoir -Ii-spbvr": "-",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "712.80",
+          "storage_tmc": "1.44",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "36"
+        },
+        {
+          "date": "02-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-inflow_split": "-",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "-",
+            "Subsidiary Reservoir -Ii-bund -D": "-",
+            "Subsidiary Reservoir -Ii-losses": "-",
+            "Subsidiary Reservoir -Ii-bund -C": "-",
+            "Subsidiary Reservoir -Ii-spbvr": "-",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "712.73",
+          "storage_tmc": "1.44",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "36"
+        },
+        {
+          "date": "03-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-inflow_split": "-",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "-",
+            "Subsidiary Reservoir -Ii-bund -D": "-",
+            "Subsidiary Reservoir -Ii-losses": "-",
+            "Subsidiary Reservoir -Ii-bund -C": "-",
+            "Subsidiary Reservoir -Ii-spbvr": "-",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "712.60",
+          "storage_tmc": "1.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "70"
+        },
+        {
+          "date": "04-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-inflow_split": "-",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "-",
+            "Subsidiary Reservoir -Ii-bund -D": "-",
+            "Subsidiary Reservoir -Ii-losses": "-",
+            "Subsidiary Reservoir -Ii-bund -C": "-",
+            "Subsidiary Reservoir -Ii-spbvr": "-",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "712.43",
+          "storage_tmc": "1.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "88"
+        },
+        {
+          "date": "05-03-2026",
+          "releases": {
+            "Inflow": "0",
+            "Inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-inflow_split": "-",
+            "Subsidiary Reservoir -Ii-irrigation": "-",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "-",
+            "Subsidiary Reservoir -Ii-bund -D": "-",
+            "Subsidiary Reservoir -Ii-losses": "-",
+            "Subsidiary Reservoir -Ii-bund -C": "-",
+            "Subsidiary Reservoir -Ii-spbvr": "-",
+            "Bund -D": "0",
+            "Losses": "15",
+            "Bund -C": "0",
+            "Spbvr": "0"
+          },
+          "level_ft": "712.27",
+          "storage_tmc": "1.41",
+          "inflow_cusecs": "2",
+          "outflow_cusecs": "88"
+        },
+        {
+          "date": "06-03-2026",
+          "releases": {
+            "Inflow": "-",
+            "Inflow From Catchment": "-",
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "73",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0",
+            "Bund -D": "-",
+            "Losses": "-",
+            "Bund -C": "-",
+            "Spbvr": "-"
+          },
+          "level_ft": "712.06",
+          "storage_tmc": "1.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "88"
+        },
+        {
+          "date": "07-03-2026",
+          "releases": {
+            "Inflow": "-",
+            "Inflow From Catchment": "-",
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "73",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0",
+            "Bund -D": "-",
+            "Losses": "-",
+            "Bund -C": "-",
+            "Spbvr": "-"
+          },
+          "level_ft": "711.98",
+          "storage_tmc": "1.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "88"
+        },
+        {
+          "date": "08-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "18",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.88",
+          "storage_tmc": "1.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "33"
+        },
+        {
+          "date": "09-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "2",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.84",
+          "storage_tmc": "1.39",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "17"
+        },
+        {
+          "date": "10-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "53",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.71",
+          "storage_tmc": "1.39",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "68"
+        },
+        {
+          "date": "11-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "36",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.61",
+          "storage_tmc": "1.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "51"
+        },
+        {
+          "date": "12-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "36",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.52",
+          "storage_tmc": "1.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "51"
+        },
+        {
+          "date": "13-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "36",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.52",
+          "storage_tmc": "1.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "51"
+        },
+        {
+          "date": "14-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "36",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.32",
+          "storage_tmc": "1.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "51"
+        },
+        {
+          "date": "15-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "36",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.22",
+          "storage_tmc": "1.37",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "51"
+        },
+        {
+          "date": "16-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "69",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "711.06",
+          "storage_tmc": "1.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "17-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "37",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.96",
+          "storage_tmc": "1.35",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "52"
+        },
+        {
+          "date": "18-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "67",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.79",
+          "storage_tmc": "1.35",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "19-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "67",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.63",
+          "storage_tmc": "1.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "20-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "10",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.58",
+          "storage_tmc": "1.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "25"
+        },
+        {
+          "date": "21-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "0",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.55",
+          "storage_tmc": "1.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "15"
+        },
+        {
+          "date": "22-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "10",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.50",
+          "storage_tmc": "1.33",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "25"
+        },
+        {
+          "date": "23-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "36",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.41",
+          "storage_tmc": "1.33",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "51"
+        },
+        {
+          "date": "24-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "36",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.27",
+          "storage_tmc": "1.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "51"
+        },
+        {
+          "date": "25-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "52",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.14",
+          "storage_tmc": "1.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "67"
+        },
+        {
+          "date": "26-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "52",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "710.01",
+          "storage_tmc": "1.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "67"
+        },
+        {
+          "date": "27-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "52",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "709.87",
+          "storage_tmc": "1.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "67"
+        },
+        {
+          "date": "28-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "69",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "709.71",
+          "storage_tmc": "1.30",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "29-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "69",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "709.55",
+          "storage_tmc": "1.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "30-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "35",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "709.45",
+          "storage_tmc": "1.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "50"
+        },
+        {
+          "date": "31-03-2026",
+          "releases": {
+            "Subsidiary Reservoir -Ii-inflow_split": "0",
+            "Subsidiary Reservoir -Ii-irrigation": "35",
+            "Subsidiary Reservoir -Ii-inflow From Catchment": "0",
+            "Subsidiary Reservoir -Ii-bund -D": "0",
+            "Subsidiary Reservoir -Ii-losses": "15",
+            "Subsidiary Reservoir -Ii-bund -C": "0",
+            "Subsidiary Reservoir -Ii-spbvr": "0"
+          },
+          "level_ft": "709.35",
+          "storage_tmc": "1.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "50"
+        }
+      ],
+      "no_data": []
     }
   }
 }
