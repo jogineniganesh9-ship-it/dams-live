@@ -389,14 +389,7 @@ def get_dam(driver, dam_name, search_name, target_dates):
     last_signature = None
     for i in range(wait_seconds):
         try:
-            # Kanipinchina text kadhu, motham text.
-            # Modhati column dagina deenilo vasthundhi
-            body = driver.execute_script(
-                "return document.body.textContent") or ""
-            if i == 3 and dam_name == "Pincha":
-                idx = body.find("Reservoir Details")
-                print("RAW BODY:", repr(body[max(0, idx-200):idx+1500]),
-                      flush=True)
+            body = driver.find_element(By.TAG_NAME, "body").text
             days = parse_trend_dom(driver) or parse_trend(body)
         except Exception:
             time.sleep(0.5)
