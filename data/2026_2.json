@@ -2693,18 +2693,16 @@
         {
           "date": "07-04-2026",
           "releases": {
-            "Mylavaram(pennar) Reservoir-north Canal": "300",
-            "Mylavaram(pennar) Reservoir-rtpp": "36",
-            "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "160",
-            "Mylavaram(pennar) Reservoir-drinking": "28",
-            "Mylavaram(pennar) Reservoir-spillway": "0",
-            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "148",
+            "Brahmamsagar Reservoir-left Canal": "225",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
           },
-          "level_ft": "641.77",
-          "storage_tmc": "3.14",
+          "level_ft": "680.05",
+          "storage_tmc": "10.91",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "579"
+          "outflow_cusecs": "397"
         },
         {
           "date": "08-04-2026",
@@ -2835,18 +2833,16 @@
         {
           "date": "17-04-2026",
           "releases": {
-            "Mylavaram(pennar) Reservoir-north Canal": "150",
-            "Mylavaram(pennar) Reservoir-rtpp": "36",
-            "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "160",
-            "Mylavaram(pennar) Reservoir-drinking": "28",
-            "Mylavaram(pennar) Reservoir-spillway": "0",
-            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "138",
+            "Brahmamsagar Reservoir-left Canal": "95",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
           },
-          "level_ft": "639.76",
-          "storage_tmc": "2.78",
+          "level_ft": "679.42",
+          "storage_tmc": "10.76",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "429"
+          "outflow_cusecs": "257"
         },
         {
           "date": "18-04-2026",
@@ -2867,21 +2863,1002 @@
         {
           "date": "19-04-2026",
           "releases": {
-            "Mylavaram(pennar) Reservoir-north Canal": "100",
-            "Mylavaram(pennar) Reservoir-rtpp": "36",
-            "Mylavaram(pennar) Reservoir-inflow_split": "0",
-            "Mylavaram(pennar) Reservoir-south Canal": "160",
-            "Mylavaram(pennar) Reservoir-drinking": "28",
-            "Mylavaram(pennar) Reservoir-spillway": "0",
-            "Mylavaram(pennar) Reservoir-evaporation Losses": "55"
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "90",
+            "Brahmamsagar Reservoir-left Canal": "95",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
           },
-          "level_ft": "639.27",
-          "storage_tmc": "2.71",
+          "level_ft": "679.26",
+          "storage_tmc": "10.72",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "379"
+          "outflow_cusecs": "209"
+        },
+        {
+          "date": "20-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "90",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "679.16",
+          "storage_tmc": "10.70",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "254"
+        },
+        {
+          "date": "21-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "90",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "679.10",
+          "storage_tmc": "10.68",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "254"
+        },
+        {
+          "date": "22-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "90",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "679.00",
+          "storage_tmc": "10.66",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "254"
+        },
+        {
+          "date": "23-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "90",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.93",
+          "storage_tmc": "10.64",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "254"
+        },
+        {
+          "date": "24-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.80",
+          "storage_tmc": "10.62",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "25-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.74",
+          "storage_tmc": "10.60",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "26-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.67",
+          "storage_tmc": "10.58",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "27-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.57",
+          "storage_tmc": "10.56",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "28-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "140",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.47",
+          "storage_tmc": "10.54",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "224"
+        },
+        {
+          "date": "29-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "60",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.44",
+          "storage_tmc": "10.53",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "144"
+        },
+        {
+          "date": "30-04-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.41",
+          "storage_tmc": "10.52",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "119"
+        },
+        {
+          "date": "01-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.34",
+          "storage_tmc": "10.51",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "119"
+        },
+        {
+          "date": "02-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "60",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.31",
+          "storage_tmc": "10.50",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "119"
+        },
+        {
+          "date": "03-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "28",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.28",
+          "storage_tmc": "10.49",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "87"
+        },
+        {
+          "date": "05-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "41",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.21",
+          "storage_tmc": "10.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "06-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "41",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.18",
+          "storage_tmc": "10.47",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "07-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "41",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.14",
+          "storage_tmc": "10.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "08-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "41",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.11",
+          "storage_tmc": "10.45",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "100"
+        },
+        {
+          "date": "09-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.08",
+          "storage_tmc": "10.44",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "107"
+        },
+        {
+          "date": "10-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.05",
+          "storage_tmc": "10.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "107"
+        },
+        {
+          "date": "11-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "678.01",
+          "storage_tmc": "10.43",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "107"
+        },
+        {
+          "date": "12-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.98",
+          "storage_tmc": "10.42",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "107"
+        },
+        {
+          "date": "13-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "35",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.95",
+          "storage_tmc": "10.41",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "107"
+        },
+        {
+          "date": "14-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.91",
+          "storage_tmc": "10.40",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "102"
+        },
+        {
+          "date": "15-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.85",
+          "storage_tmc": "10.39",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "102"
+        },
+        {
+          "date": "16-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.82",
+          "storage_tmc": "10.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "102"
+        },
+        {
+          "date": "17-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "48",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.78",
+          "storage_tmc": "10.38",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "102"
+        },
+        {
+          "date": "18-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "158",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.72",
+          "storage_tmc": "10.36",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "212"
+        },
+        {
+          "date": "19-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "178",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.62",
+          "storage_tmc": "10.34",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "232"
+        },
+        {
+          "date": "20-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "128",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.55",
+          "storage_tmc": "10.32",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "182"
+        },
+        {
+          "date": "21-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "128",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.49",
+          "storage_tmc": "10.31",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "182"
+        },
+        {
+          "date": "22-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "128",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.42",
+          "storage_tmc": "10.29",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "182"
+        },
+        {
+          "date": "23-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "128",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.36",
+          "storage_tmc": "10.28",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "182"
+        },
+        {
+          "date": "24-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "128",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.29",
+          "storage_tmc": "10.26",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "182"
+        },
+        {
+          "date": "25-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.26",
+          "storage_tmc": "10.25",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "92"
+        },
+        {
+          "date": "26-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "40",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.23",
+          "storage_tmc": "10.25",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "27-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "40",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.19",
+          "storage_tmc": "10.24",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "84"
+        },
+        {
+          "date": "28-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.16",
+          "storage_tmc": "10.23",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "29-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.13",
+          "storage_tmc": "10.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "30-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.09",
+          "storage_tmc": "10.22",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "31-05-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.06",
+          "storage_tmc": "10.21",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "01-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.03",
+          "storage_tmc": "10.20",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "02-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.03",
+          "storage_tmc": "10.20",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "03-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "677.00",
+          "storage_tmc": "10.19",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "04-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "10",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.96",
+          "storage_tmc": "10.18",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "54"
+        },
+        {
+          "date": "05-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "10",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.96",
+          "storage_tmc": "10.18",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "54"
+        },
+        {
+          "date": "06-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "10",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.93",
+          "storage_tmc": "10.17",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "54"
+        },
+        {
+          "date": "07-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "10",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.93",
+          "storage_tmc": "10.17",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "54"
+        },
+        {
+          "date": "08-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.90",
+          "storage_tmc": "10.16",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "09-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.87",
+          "storage_tmc": "10.15",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "10-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.83",
+          "storage_tmc": "10.15",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "11-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.80",
+          "storage_tmc": "10.14",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "12-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.77",
+          "storage_tmc": "10.13",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "13-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.73",
+          "storage_tmc": "10.13",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "14-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.70",
+          "storage_tmc": "10.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "15-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.70",
+          "storage_tmc": "10.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "16-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.67",
+          "storage_tmc": "10.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "17-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.64",
+          "storage_tmc": "10.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "18-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.60",
+          "storage_tmc": "10.09",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "19-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.57",
+          "storage_tmc": "10.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "20-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.54",
+          "storage_tmc": "10.08",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "21-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "20",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.50",
+          "storage_tmc": "10.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "82"
+        },
+        {
+          "date": "22-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.47",
+          "storage_tmc": "10.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "92"
+        },
+        {
+          "date": "23-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "38",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.44",
+          "storage_tmc": "10.05",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "92"
+        },
+        {
+          "date": "24-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "40",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.41",
+          "storage_tmc": "10.04",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "94"
+        },
+        {
+          "date": "25-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "31",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.37",
+          "storage_tmc": "10.04",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "85"
+        },
+        {
+          "date": "26-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "31",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.34",
+          "storage_tmc": "10.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "85"
+        },
+        {
+          "date": "28-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "69",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.27",
+          "storage_tmc": "10.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "123"
+        },
+        {
+          "date": "29-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "89",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.24",
+          "storage_tmc": "10.00",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "143"
+        },
+        {
+          "date": "30-06-2026",
+          "releases": {
+            "Brahmamsagar Reservoir-inflow_split": "0",
+            "Brahmamsagar Reservoir-drinking": "24",
+            "Brahmamsagar Reservoir-right Canal": "119",
+            "Brahmamsagar Reservoir-left Canal": "30",
+            "Brahmamsagar Reservoir-inflow From Catchment": "0"
+          },
+          "level_ft": "676.14",
+          "storage_tmc": "9.99",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "173"
         }
       ],
-      "no_data": []
+      "no_data": [
+        "04-05-2026",
+        "27-06-2026"
+      ]
     },
     "Paidipalem": {
       "search": "Paidipalem",
