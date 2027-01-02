@@ -1664,14 +1664,14 @@
           "date": "01-04-2019",
           "releases": {
             "Inflow": "-",
-            "Gkli": "220",
-            "Gnss Main Canal": "80",
-            "Mylavaram Reservoir": "0"
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
-          "level_ft": "663.75",
-          "storage_tmc": "2.60",
+          "level_ft": "561.15",
+          "storage_tmc": "0.01",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "300"
+          "outflow_cusecs": "0"
         },
         {
           "date": "02-04-2019",
@@ -1755,14 +1755,14 @@
           "date": "08-04-2019",
           "releases": {
             "Inflow": "-",
-            "Gkli": "220",
-            "Gnss Main Canal": "80",
-            "Mylavaram Reservoir": "0"
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
-          "level_ft": "663.52",
-          "storage_tmc": "2.54",
+          "level_ft": "560.66",
+          "storage_tmc": "0.01",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "300"
+          "outflow_cusecs": "0"
         },
         {
           "date": "09-04-2019",
@@ -1846,14 +1846,14 @@
           "date": "15-04-2019",
           "releases": {
             "Inflow": "-",
-            "Gkli": "220",
-            "Gnss Main Canal": "80",
-            "Mylavaram Reservoir": "0"
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
-          "level_ft": "663.25",
-          "storage_tmc": "2.46",
+          "level_ft": "560.07",
+          "storage_tmc": "0.01",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "300"
+          "outflow_cusecs": "0"
         },
         {
           "date": "16-04-2019",
@@ -1937,14 +1937,14 @@
           "date": "22-04-2019",
           "releases": {
             "Inflow": "-",
-            "Gkli": "220",
-            "Gnss Main Canal": "80",
-            "Mylavaram Reservoir": "0"
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
-          "level_ft": "663.19",
-          "storage_tmc": "2.44",
+          "level_ft": "559.58",
+          "storage_tmc": "0.01",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "300"
+          "outflow_cusecs": "0"
         },
         {
           "date": "23-04-2019",
@@ -2054,14 +2054,14 @@
           "date": "01-05-2019",
           "releases": {
             "Inflow": "-",
-            "Gkli": "220",
-            "Gnss Main Canal": "80",
-            "Mylavaram Reservoir": "0"
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
-          "level_ft": "662.76",
-          "storage_tmc": "2.31",
+          "level_ft": "558.86",
+          "storage_tmc": "0.01",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "300"
+          "outflow_cusecs": "0"
         },
         {
           "date": "02-05-2019",
@@ -2145,14 +2145,14 @@
           "date": "08-05-2019",
           "releases": {
             "Inflow": "-",
-            "Gkli": "220",
-            "Gnss Main Canal": "80",
-            "Mylavaram Reservoir": "0"
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
-          "level_ft": "662.60",
-          "storage_tmc": "2.27",
+          "level_ft": "558.27",
+          "storage_tmc": "0.01",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "300"
+          "outflow_cusecs": "0"
         },
         {
           "date": "09-05-2019",
@@ -2327,14 +2327,14 @@
           "date": "22-05-2019",
           "releases": {
             "Inflow": "-",
-            "Gkli": "220",
-            "Gnss Main Canal": "80",
-            "Mylavaram Reservoir": "0"
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
-          "level_ft": "658.99",
-          "storage_tmc": "1.41",
+          "level_ft": "557.22",
+          "storage_tmc": "0.01",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "300"
+          "outflow_cusecs": "0"
         },
         {
           "date": "23-05-2019",
@@ -2455,9 +2455,16 @@
         },
         {
           "date": "01-06-2019",
-          "releases": {},
-          "level_ft": "658.33",
-          "storage_tmc": "1.28"
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "556.40",
+          "storage_tmc": "0.01",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "02-06-2019",
@@ -2566,8 +2573,8 @@
         {
           "date": "15-06-2019",
           "releases": {},
-          "level_ft": "657.68",
-          "storage_tmc": "1.16",
+          "level_ft": "555.25",
+          "storage_tmc": "0.00",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
@@ -2622,8 +2629,8 @@
         {
           "date": "22-06-2019",
           "releases": {},
-          "level_ft": "657.61",
-          "storage_tmc": "1.15",
+          "level_ft": "554.66",
+          "storage_tmc": "0.00",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         },
