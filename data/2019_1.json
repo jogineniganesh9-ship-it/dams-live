@@ -1898,6 +1898,19 @@
       "clicked": true,
       "days": [
         {
+          "date": "01-01-2019",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "567.06",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
+        },
+        {
           "date": "02-01-2019",
           "releases": {
             "Inflow": "-",
@@ -8799,10 +8812,10 @@
         }
       ],
       "no_data": [
+        "15-02-2019",
         "21-01-2019",
         "24-01-2019",
-        "30-01-2019",
-        "15-02-2019"
+        "30-01-2019"
       ]
     }
   }
