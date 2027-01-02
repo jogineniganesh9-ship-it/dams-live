@@ -9424,101 +9424,45 @@
         },
         {
           "date": "08-07-2026",
-          "releases": {
-            "Paidipalem Balancing Reservoir-mcs": "15",
-            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
-            "Paidipalem Balancing Reservoir-head Sluice": "0",
-            "Paidipalem Balancing Reservoir-inflow_split": "0",
-            "Paidipalem Balancing Reservoir-ls": "0"
-          },
+          "releases": {},
           "level_ft": "878.89",
-          "storage_tmc": "2.88",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "storage_tmc": "2.88"
         },
         {
           "date": "09-07-2026",
-          "releases": {
-            "Paidipalem Balancing Reservoir-mcs": "15",
-            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
-            "Paidipalem Balancing Reservoir-head Sluice": "0",
-            "Paidipalem Balancing Reservoir-inflow_split": "0",
-            "Paidipalem Balancing Reservoir-ls": "0"
-          },
+          "releases": {},
           "level_ft": "878.89",
-          "storage_tmc": "2.88",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "15"
+          "storage_tmc": "2.88"
         },
         {
           "date": "10-07-2026",
-          "releases": {
-            "Paidipalem Balancing Reservoir-mcs": "15",
-            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
-            "Paidipalem Balancing Reservoir-head Sluice": "150",
-            "Paidipalem Balancing Reservoir-inflow_split": "0",
-            "Paidipalem Balancing Reservoir-ls": "0"
-          },
+          "releases": {},
           "level_ft": "878.86",
-          "storage_tmc": "2.86",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "165"
+          "storage_tmc": "2.86"
         },
         {
           "date": "11-07-2026",
-          "releases": {
-            "Paidipalem Balancing Reservoir-mcs": "15",
-            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
-            "Paidipalem Balancing Reservoir-head Sluice": "150",
-            "Paidipalem Balancing Reservoir-inflow_split": "0",
-            "Paidipalem Balancing Reservoir-ls": "0"
-          },
+          "releases": {},
           "level_ft": "878.84",
-          "storage_tmc": "2.85",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "165"
+          "storage_tmc": "2.85"
         },
         {
           "date": "12-07-2026",
-          "releases": {
-            "Paidipalem Balancing Reservoir-mcs": "15",
-            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
-            "Paidipalem Balancing Reservoir-head Sluice": "150",
-            "Paidipalem Balancing Reservoir-inflow_split": "0",
-            "Paidipalem Balancing Reservoir-ls": "0"
-          },
+          "releases": {},
           "level_ft": "878.81",
-          "storage_tmc": "2.84",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "165"
+          "storage_tmc": "2.84"
         },
         {
           "date": "13-07-2026",
-          "releases": {
-            "Paidipalem Balancing Reservoir-mcs": "15",
-            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
-            "Paidipalem Balancing Reservoir-head Sluice": "150",
-            "Paidipalem Balancing Reservoir-inflow_split": "0",
-            "Paidipalem Balancing Reservoir-ls": "0"
-          },
+          "releases": {},
           "level_ft": "878.77",
-          "storage_tmc": "2.83",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "165"
+          "storage_tmc": "2.83"
         },
         {
           "date": "14-07-2026",
-          "releases": {
-            "Paidipalem Balancing Reservoir-mcs": "15",
-            "Paidipalem Balancing Reservoir-inflow From Catchment": "0",
-            "Paidipalem Balancing Reservoir-head Sluice": "150",
-            "Paidipalem Balancing Reservoir-inflow_split": "0",
-            "Paidipalem Balancing Reservoir-ls": "0"
-          },
+          "releases": {},
           "level_ft": "878.74",
-          "storage_tmc": "2.81",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "165"
+          "storage_tmc": "2.81"
         },
         {
           "date": "16-07-2026",
@@ -10586,7 +10530,9 @@
         }
       ],
       "no_data": [
-        "06-07-2026"
+        "06-07-2026",
+        "15-07-2026",
+        "19-07-2026"
       ]
     },
     "Vamikonda Sagar": {
