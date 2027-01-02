@@ -4326,6 +4326,21 @@
           "storage_tmc": "0.06",
           "inflow_cusecs": "0",
           "outflow_cusecs": "3"
+        },
+        {
+          "date": "31-12-2026",
+          "releases": {
+            "Buggavanka Reservoir-losses": "3",
+            "Buggavanka Reservoir-inflow_split": "0",
+            "Buggavanka Reservoir-inflow From Catchment": "0",
+            "Buggavanka Reservoir-left Canal": "0",
+            "Buggavanka Reservoir-spillway": "0",
+            "Buggavanka Reservoir-right Canal": "0"
+          },
+          "level_ft": "574.60",
+          "storage_tmc": "0.06",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "3"
         }
       ],
       "no_data": []
