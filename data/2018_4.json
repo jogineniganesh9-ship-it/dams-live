@@ -2318,6 +2318,20 @@
           "outflow_cusecs": "0"
         },
         {
+          "date": "01-12-2018",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "1865.25",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0",
+          "out_of_range": true
+        },
+        {
           "date": "02-12-2018",
           "releases": {
             "Inflow": "-",
@@ -2667,6 +2681,20 @@
           "storage_tmc": "0.03",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
+        },
+        {
+          "date": "31-12-2018",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "1860.63",
+          "storage_tmc": "0.03",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0",
+          "out_of_range": true
         }
       ],
       "no_data": [
@@ -8854,8 +8882,8 @@
         "01-10-2018",
         "07-10-2018",
         "15-10-2018",
-        "21-10-2018",
         "15-12-2018",
+        "21-10-2018",
         "21-12-2018",
         "31-12-2018"
       ]
