@@ -886,16 +886,11 @@
         },
         {
           "date": "08-01-2020",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
-          },
-          "level_ft": "679.20",
-          "storage_tmc": "10.09",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "releases": {},
+          "level_ft": "583.79",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "-",
+          "outflow_cusecs": "-"
         },
         {
           "date": "09-01-2020",
@@ -948,15 +943,10 @@
         {
           "date": "15-01-2020",
           "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Gnss Main Canal": "700",
-            "Mylavaram Reservoir": "1,700"
+            "Inflow": ""
           },
-          "level_ft": "678.71",
-          "storage_tmc": "9.75",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "190"
+          "level_ft": "582.48",
+          "storage_tmc": "0.12"
         },
         {
           "date": "16-01-2020",
@@ -1006,18 +996,28 @@
         {
           "date": "22-01-2020",
           "releases": {
-            "Inflow": "-"
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
           "level_ft": "581.50",
-          "storage_tmc": "0.12"
+          "storage_tmc": "0.12",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "23-01-2020",
           "releases": {
-            "Inflow": "-"
+            "Inflow": "-",
+            "Left Canal": "0",
+            "Right Canal": "0",
+            "Spillway": "0"
           },
           "level_ft": "581.33",
-          "storage_tmc": "0.11"
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         },
         {
           "date": "24-01-2020",
@@ -1044,6 +1044,85 @@
           "storage_tmc": "0.11",
           "inflow_cusecs": "0",
           "outflow_cusecs": "50"
+        },
+        {
+          "date": "26-01-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "10",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "1904.66",
+          "storage_tmc": "0.11",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10",
+          "out_of_range": true
+        },
+        {
+          "date": "28-01-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "10",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.41",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "29-01-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "10",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.35",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "30-01-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "10",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.18",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "31-01-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "10",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "580.02",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
+        },
+        {
+          "date": "01-02-2020",
+          "releases": {
+            "Inflow": "-",
+            "Left Canal": "10",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "579.86",
+          "storage_tmc": "0.10",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "10"
         },
         {
           "date": "02-02-2020",
@@ -1310,6 +1389,14 @@
           "storage_tmc": "0.07",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
+        },
+        {
+          "date": "27-03-2020",
+          "releases": {},
+          "level_ft": "575.79",
+          "storage_tmc": "0.07",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "0"
         }
       ],
       "no_data": [
@@ -1344,6 +1431,7 @@
         "24-03-2020",
         "25-03-2020",
         "26-03-2020",
+        "28-03-2020",
         "29-02-2020",
         "29-03-2020",
         "30-03-2020",
