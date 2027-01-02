@@ -5,44 +5,16 @@
       "clicked": true,
       "days": [
         {
-          "date": "16-09-2019",
-          "releases": {},
-          "level_ft": "978.35",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {},
-          "level_ft": "979.59",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "159",
-          "outflow_cusecs": "0"
-        },
-        {
-          "date": "18-09-2019",
-          "releases": {},
-          "level_ft": "980.09",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "66",
-          "outflow_cusecs": "0"
-        },
-        {
-          "date": "19-09-2019",
-          "releases": {},
-          "level_ft": "983.17",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "66",
-          "outflow_cusecs": "0"
-        },
-        {
-          "date": "20-09-2019",
-          "releases": {},
-          "level_ft": "989.70",
-          "storage_tmc": "0.23",
-          "inflow_cusecs": "66",
-          "outflow_cusecs": "0"
+          "date": "17-03-2022",
+          "releases": {
+            "Left Canal": "12",
+            "Right Canal": "0",
+            "Spillway": "0"
+          },
+          "level_ft": "960.00",
+          "storage_tmc": "0.00",
+          "inflow_cusecs": "40",
+          "outflow_cusecs": "12"
         }
       ],
       "no_data": []
@@ -50,111 +22,17 @@
     "Gandikota": {
       "search": "Gandikota",
       "clicked": true,
-      "days": [
-        {
-          "date": "16-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Mylavaramreservoir": "1,700",
-            "Gnssmaincanal": "700"
-          },
-          "level_ft": "681.10",
-          "storage_tmc": "11.55",
-          "inflow_cusecs": "20,000",
-          "outflow_cusecs": "30,000"
-        },
-        {
-          "date": "18-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Mylavaramreservoir": "1,700",
-            "Gnssmaincanal": "700"
-          },
-          "level_ft": "681.17",
-          "storage_tmc": "11.60",
-          "inflow_cusecs": "10,200",
-          "outflow_cusecs": "17,130"
-        },
-        {
-          "date": "19-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Mylavaramreservoir": "1,700",
-            "Gnssmaincanal": "700"
-          },
-          "level_ft": "681.27",
-          "storage_tmc": "11.68",
-          "inflow_cusecs": "11,000",
-          "outflow_cusecs": "16,630"
-        },
-        {
-          "date": "20-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Gkli": "660",
-            "Mylavaramreservoir": "1,700",
-            "Gnssmaincanal": "700"
-          },
-          "level_ft": "681.27",
-          "storage_tmc": "11.68",
-          "inflow_cusecs": "11,000",
-          "outflow_cusecs": "16,630"
-        }
-      ],
+      "days": [],
       "no_data": [
-        "17-09-2019"
+        "17-03-2022"
       ]
     },
     "Buggavanka": {
       "search": "Buggavanka",
       "clicked": true,
-      "days": [
-        {
-          "date": "16-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Leftcanal": "40",
-            "Rightcanal": "10",
-            "Spillway": "0"
-          },
-          "level_ft": "588.62",
-          "storage_tmc": "0.19",
-          "inflow_cusecs": "27",
-          "outflow_cusecs": "50"
-        },
-        {
-          "date": "18-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Leftcanal": "40",
-            "Rightcanal": "10",
-            "Spillway": "0"
-          },
-          "level_ft": "588.35",
-          "storage_tmc": "0.19",
-          "inflow_cusecs": "27",
-          "outflow_cusecs": "50"
-        },
-        {
-          "date": "20-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Leftcanal": "40",
-            "Rightcanal": "10",
-            "Spillway": "0"
-          },
-          "level_ft": "590.16",
-          "storage_tmc": "0.21",
-          "inflow_cusecs": "632",
-          "outflow_cusecs": "50"
-        }
-      ],
+      "days": [],
       "no_data": [
-        "17-09-2019",
-        "19-09-2019"
+        "17-03-2022"
       ]
     },
     "Veligallu": {
@@ -162,72 +40,16 @@
       "clicked": true,
       "days": [
         {
-          "date": "16-09-2019",
+          "date": "17-03-2022",
           "releases": {
             "Inflow": "-",
             "Lmc": "0",
             "Rmc": "0",
             "Drinking": "0",
-            "Spillway": "0"
+            "Spillway": "20"
           },
-          "level_ft": "1339.34",
-          "storage_tmc": "1.13",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Lmc": "0",
-            "Rmc": "0",
-            "Drinking": "0",
-            "Spillway": "0"
-          },
-          "level_ft": "1339.30",
-          "storage_tmc": "1.12",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
-        },
-        {
-          "date": "18-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Lmc": "0",
-            "Rmc": "0",
-            "Drinking": "0",
-            "Spillway": "0"
-          },
-          "level_ft": "1339.34",
-          "storage_tmc": "1.13",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
-        },
-        {
-          "date": "19-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Lmc": "0",
-            "Rmc": "0",
-            "Drinking": "0",
-            "Spillway": "0"
-          },
-          "level_ft": "1339.34",
-          "storage_tmc": "1.13",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "0"
-        },
-        {
-          "date": "20-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Lmc": "0",
-            "Rmc": "0",
-            "Drinking": "0",
-            "Spillway": "0"
-          },
-          "level_ft": "1339.30",
-          "storage_tmc": "1.12",
+          "level_ft": "1377.39",
+          "storage_tmc": "4.57",
           "inflow_cusecs": "0",
           "outflow_cusecs": "0"
         }
@@ -239,74 +61,17 @@
       "clicked": true,
       "days": [
         {
-          "date": "16-09-2019",
+          "date": "17-03-2022",
           "releases": {
-            "Inflow": "-",
             "Ucil": "2",
-            "Rmc": "0",
+            "Rmc": "80",
             "Drinking": "38",
-            "Spillway": "300"
+            "Spillway": "0"
           },
-          "level_ft": "942.45",
-          "storage_tmc": "1.60",
-          "inflow_cusecs": "1,562",
-          "outflow_cusecs": "340"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Ucil": "2",
-            "Rmc": "0",
-            "Drinking": "38",
-            "Spillway": "250"
-          },
-          "level_ft": "950.49",
-          "storage_tmc": "2.77",
-          "inflow_cusecs": "1,658",
-          "outflow_cusecs": "290"
-        },
-        {
-          "date": "18-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Ucil": "2",
-            "Rmc": "106",
-            "Drinking": "38",
-            "Spillway": "250"
-          },
-          "level_ft": "943.57",
-          "storage_tmc": "1.75",
-          "inflow_cusecs": "1,425",
-          "outflow_cusecs": "396"
-        },
-        {
-          "date": "19-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Ucil": "2",
-            "Rmc": "125",
-            "Drinking": "38",
-            "Spillway": "250"
-          },
-          "level_ft": "949.44",
-          "storage_tmc": "2.60",
-          "inflow_cusecs": "1,244",
-          "outflow_cusecs": "415"
-        },
-        {
-          "date": "20-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Ucil": "2",
-            "Rmc": "207",
-            "Drinking": "38",
-            "Spillway": "250"
-          },
-          "level_ft": "945.37",
-          "storage_tmc": "1.98",
-          "inflow_cusecs": "1,558",
-          "outflow_cusecs": "497"
+          "level_ft": "975.58",
+          "storage_tmc": "9.46",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "120"
         }
       ],
       "no_data": []
@@ -316,44 +81,12 @@
       "clicked": true,
       "days": [
         {
-          "date": "16-09-2019",
+          "date": "17-03-2022",
           "releases": {},
-          "level_ft": "658.46",
-          "storage_tmc": "7.38",
-          "inflow_cusecs": "5,530",
-          "outflow_cusecs": "2,522"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {},
-          "level_ft": "658.46",
-          "storage_tmc": "7.38",
-          "inflow_cusecs": "10,408",
-          "outflow_cusecs": "3,200"
-        },
-        {
-          "date": "18-09-2019",
-          "releases": {},
-          "level_ft": "658.46",
-          "storage_tmc": "7.38",
-          "inflow_cusecs": "16,756",
-          "outflow_cusecs": "17,334"
-        },
-        {
-          "date": "19-09-2019",
-          "releases": {},
-          "level_ft": "658.46",
-          "storage_tmc": "7.38",
-          "inflow_cusecs": "16,756",
-          "outflow_cusecs": "17,334"
-        },
-        {
-          "date": "20-09-2019",
-          "releases": {},
-          "level_ft": "658.46",
-          "storage_tmc": "7.38",
-          "inflow_cusecs": "16,756",
-          "outflow_cusecs": "17,334"
+          "level_ft": "608.61",
+          "storage_tmc": "0.14",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "55"
         }
       ],
       "no_data": []
@@ -363,69 +96,16 @@
       "clicked": true,
       "days": [
         {
-          "date": "16-09-2019",
+          "date": "17-03-2022",
           "releases": {
-            "Inflow": "-",
-            "Rightcanal": "0",
-            "Leftcanal": "0",
+            "Left Canal": "206",
+            "Right Canal": "138",
             "Drinking": "4"
           },
-          "level_ft": "633.37",
-          "storage_tmc": "2.62",
+          "level_ft": "697.27",
+          "storage_tmc": "15.43",
           "inflow_cusecs": "0",
-          "outflow_cusecs": "4"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Rightcanal": "17",
-            "Leftcanal": "0",
-            "Drinking": "4"
-          },
-          "level_ft": "633.37",
-          "storage_tmc": "2.62",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "21"
-        },
-        {
-          "date": "18-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Rightcanal": "19",
-            "Leftcanal": "0",
-            "Drinking": "4"
-          },
-          "level_ft": "633.37",
-          "storage_tmc": "2.62",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "23"
-        },
-        {
-          "date": "19-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Rightcanal": "19",
-            "Leftcanal": "0",
-            "Drinking": "4"
-          },
-          "level_ft": "633.37",
-          "storage_tmc": "2.62",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "23"
-        },
-        {
-          "date": "20-09-2019",
-          "releases": {
-            "Inflow": "-",
-            "Rightcanal": "19",
-            "Leftcanal": "0",
-            "Drinking": "4"
-          },
-          "level_ft": "633.37",
-          "storage_tmc": "2.62",
-          "inflow_cusecs": "0",
-          "outflow_cusecs": "23"
+          "outflow_cusecs": "348"
         }
       ],
       "no_data": []
@@ -433,21 +113,9 @@
     "Paidipalem": {
       "search": "Paidipalem",
       "clicked": true,
-      "days": [
-        {
-          "date": "18-09-2019",
-          "releases": {},
-          "level_ft": "861.54",
-          "storage_tmc": "1.75",
-          "inflow_cusecs": "880",
-          "outflow_cusecs": "20"
-        }
-      ],
+      "days": [],
       "no_data": [
-        "16-09-2019",
-        "17-09-2019",
-        "19-09-2019",
-        "20-09-2019"
+        "17-03-2022"
       ]
     },
     "Vamikonda Sagar": {
@@ -455,127 +123,47 @@
       "clicked": true,
       "days": [
         {
-          "date": "16-09-2019",
+          "date": "17-03-2022",
           "releases": {},
-          "level_ft": "640.47",
-          "storage_tmc": "0.58",
-          "inflow_cusecs": "290",
-          "outflow_cusecs": "62"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {},
-          "level_ft": "641.24",
-          "storage_tmc": "0.61",
-          "inflow_cusecs": "290",
-          "outflow_cusecs": "37"
+          "level_ft": "654.38",
+          "storage_tmc": "1.55",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "33"
         }
       ],
-      "no_data": [
-        "18-09-2019",
-        "19-09-2019",
-        "20-09-2019"
-      ]
+      "no_data": []
     },
     "Sarvaraya Sagar": {
       "search": "Sarvaraja Sagar",
       "clicked": true,
       "days": [
         {
-          "date": "16-09-2019",
-          "releases": {},
-          "level_ft": "634.67",
-          "storage_tmc": "0.84",
-          "inflow_cusecs": "500",
-          "outflow_cusecs": "56"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {},
-          "level_ft": "635.49",
-          "storage_tmc": "0.88",
-          "inflow_cusecs": "500",
-          "outflow_cusecs": "66"
-        }
-      ],
-      "no_data": [
-        "18-09-2019",
-        "19-09-2019",
-        "20-09-2019"
-      ]
-    },
-    "TGP SR-I": {
-      "search": "Subsidiary Reservoir -I",
-      "clicked": true,
-      "days": [
-        {
-          "date": "16-09-2019",
-          "releases": {},
-          "level_ft": "718.02",
-          "storage_tmc": "1.42",
-          "inflow_cusecs": "1,309",
-          "outflow_cusecs": "888"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {},
-          "level_ft": "718.78",
-          "storage_tmc": "1.46",
-          "inflow_cusecs": "1,481",
-          "outflow_cusecs": "1,071"
-        },
-        {
-          "date": "18-09-2019",
-          "releases": {},
-          "level_ft": "720.05",
-          "storage_tmc": "1.52",
-          "inflow_cusecs": "1,865",
-          "outflow_cusecs": "1,299"
-        },
-        {
-          "date": "19-09-2019",
-          "releases": {},
-          "level_ft": "720.85",
-          "storage_tmc": "1.56",
-          "inflow_cusecs": "1,865",
-          "outflow_cusecs": "1,299"
-        },
-        {
-          "date": "20-09-2019",
-          "releases": {},
-          "level_ft": "721.65",
-          "storage_tmc": "1.60",
-          "inflow_cusecs": "1,865",
-          "outflow_cusecs": "1,299"
+          "date": "17-03-2022",
+          "releases": {
+            "Lmc": "0"
+          },
+          "level_ft": "633.43",
+          "storage_tmc": "0.78",
+          "inflow_cusecs": "0",
+          "outflow_cusecs": "33"
         }
       ],
       "no_data": []
     },
+    "TGP SR-I": {
+      "search": "Subsidiary Reservoir -I",
+      "clicked": true,
+      "days": [],
+      "no_data": [
+        "17-03-2022"
+      ]
+    },
     "TGP SR-II": {
       "search": "Subsidiary Reservoir -Ii",
       "clicked": true,
-      "days": [
-        {
-          "date": "16-09-2019",
-          "releases": {},
-          "level_ft": "615.19",
-          "storage_tmc": "0.00",
-          "inflow_cusecs": "921",
-          "outflow_cusecs": "660"
-        },
-        {
-          "date": "17-09-2019",
-          "releases": {},
-          "level_ft": "615.19",
-          "storage_tmc": "0.00",
-          "inflow_cusecs": "1,289",
-          "outflow_cusecs": "895"
-        }
-      ],
+      "days": [],
       "no_data": [
-        "18-09-2019",
-        "19-09-2019",
-        "20-09-2019"
+        "17-03-2022"
       ]
     }
   }
